@@ -1,0 +1,28 @@
+# Données des lecteurs : ne jamais publier
+donnees/
+*.db
+*.db-*
+lecteurs*.csv
+
+# Clés et secrets
+*.pem
+*.key
+.env
+
+# Document de tiers (voir les liens officiels dans conf/references.yaml)
+resources/references/
+
+# Outils et modèles sans rapport avec le corpus
+confModele/
+conf/mantis.py
+conf/tableur.py
+conf/book_structure.yaml
+conf/reference.docx
+conf/modele.template.dsfr.bak.html
+
+# Fichiers de travail
+.claude/
+.veille/
+tempo.md
+*.log
+__pycache__/

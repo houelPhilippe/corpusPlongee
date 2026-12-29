@@ -1,0 +1,57 @@
+# =====================================================================
+#  Journal des nouveautes, destine aux LECTEURS du site.
+#
+#  On y note chaque modification au fur et a mesure, dans la version
+#  « a venir » (la premiere de la liste). Une phrase courte par
+#  modification, du point de vue du lecteur : ce qu'il peut lire ou
+#  faire de nouveau, pas le detail technique.
+#
+#  POUR NOTER UNE MODIFICATION : remplacer les crochets [] de la bonne
+#  rubrique par une liste, une ligne par modification. Exemple :
+#
+#     ajouts:
+#       - "Nouvelle fiche : **titre de la fiche**."
+#       - "Un schéma de plus dans la fiche 07."
+#
+#  Rubriques :
+#     ajouts:        nouvelles fiches, nouveaux schemas, nouvelles fonctions
+#     modifications: contenu ou presentation qui change
+#     corrections:   erreurs corrigees
+#
+#  LE JOUR DE LA PUBLICATION :
+#     1. donner son numero a la version « a venir » et remplir sa date ;
+#     2. mettre le meme numero a la ligne « version » de
+#        conf/bibliotheque.yaml ;
+#     3. ajouter en tete de liste une nouvelle version « a venir », vide.
+#
+#  Une version dont la date est vide n'est pas publiee : l'affichage
+#  devra l'ignorer.
+#
+#  Ce fichier n'est PAS encore lu par la generation du site. Il le sera
+#  en ajoutant  --metadata-file=conf/nouveautes.yaml  a la commande de
+#  index.md, avec un bloc correspondant dans le gabarit de l'accueil.
+# =====================================================================
+nouveautes:
+
+  - version: "à venir"
+    date: ""
+    resume: ""
+    ajouts: []
+    modifications: []
+    corrections: []
+
+  - version: "1.0.0"
+    date: "29 décembre 2026"
+    resume: "Première version en ligne du corpus, consacrée à la préparation du PA20 (niveau 2 FSGT)."
+    ajouts:
+      - "29 documents : le parcours complet du niveau 2 FSGT, puis une fiche par compétence et par thème de théorie."
+      - "Une page d'accueil avec une recherche sur toute la bibliothèque."
+      - "Un bouton « Plein écran » sur la page d'accueil, comme dans les fiches (touche F)."
+      - "Une connexion avec son adresse mail, demandée à la première visite puis mémorisée par le navigateur. Recevoir des mails au sujet du corpus reste facultatif."
+      - "Un avatar à personnaliser (dessin, couleur ou photo), en haut à droite une fois connecté."
+      - "Dans toutes les fiches et sur la page d'accueil, les sigles soulignés en pointillés affichent leur signification au survol ou au toucher."
+      - "Deux animations dans la fiche de la compétence 05 (lâcher et reprendre l'embout) : le déroulé de l'exercice, et les étapes pour s'entraîner."
+      - "Quatre animations dans la fiche de la compétence 06 (remonter en expirant) : pourquoi il faut expirer en remontant, pourquoi l'embout reste en bouche, pourquoi le gilet est vide, et le déroulé de l'exercice."
+    modifications:
+      - "Le plein écran reste actif quand on passe d'un document à l'autre, jusqu'à ce qu'on reclique sur le bouton."
+    corrections: []

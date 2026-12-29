@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Pression, compressibilité des gaz, sons et lumière</title>
+  <desc id="d">Une colonne d'eau de la surface à 40 m. À chaque palier de 10 m, un ballon orange rétrécit : 1 bar et 1 L en surface, 2 bars et 0,5 L à 10 m, 3 bars et 0,33 L à 20 m, 4 bars et 0,25 L à 30 m, 5 bars et 0,2 L à 40 m. À droite, quatre repères : plus 1 bar tous les 10 m, pression fois volume constant, le son va 4 fois plus vite, le rouge disparaît.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".4" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22 V0 H0 Z" fill="#eef8f8"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+
+  <!-- Les paliers de 10 m -->
+  <g stroke="#ffffff" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="6 6">
+    <path d="M118 66 H330"/>
+    <path d="M118 110 H330"/>
+    <path d="M118 154 H330"/>
+    <path d="M118 198 H330"/>
+  </g>
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">
+    <text x="110" y="17" fill="#0b6466">0 m</text>
+    <text x="110" y="70" fill="#0b6466">10 m</text>
+    <text x="110" y="114" fill="#ffffff">20 m</text>
+    <text x="110" y="158" fill="#ffffff">30 m</text>
+    <text x="110" y="202" fill="#ffffff">40 m</text>
+  </g>
+
+  <!-- Les ballons : le volume diminue quand la pression augmente -->
+  <g fill="#ffb43b" stroke="#083d40" stroke-width="2">
+    <circle cx="160" cy="24" r="20"/>
+    <circle cx="160" cy="66" r="14"/>
+    <circle cx="160" cy="110" r="11.5"/>
+    <circle cx="160" cy="154" r="10"/>
+    <circle cx="160" cy="198" r="9"/>
+  </g>
+  <g fill="#ffffff" opacity=".7">
+    <circle cx="153" cy="17" r="4"/>
+    <circle cx="155" cy="61" r="3"/>
+    <circle cx="156" cy="106" r="2.5"/>
+    <circle cx="157" cy="151" r="2"/>
+    <circle cx="157" cy="195" r="2"/>
+  </g>
+
+  <!-- Pression et volume a chaque palier -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+    <text x="192" y="17" fill="#0b6466">1 bar · 1 L</text>
+    <text x="192" y="60" fill="#0b6466">2 bars · 0,5 L</text>
+    <text x="192" y="104" fill="#ffffff">3 bars · 0,33 L</text>
+    <text x="192" y="148" fill="#ffffff">4 bars · 0,25 L</text>
+    <text x="192" y="192" fill="#ffffff">5 bars · 0,2 L</text>
+  </g>
+
+  <!-- Les repères -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11.5" fill="#0b6466" text-anchor="middle">
+    <rect x="350" y="46" width="180" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="440" y="63">+1 BAR TOUS LES 10 m</text>
+    <rect x="350" y="82" width="180" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="440" y="99">PRESSION × VOLUME = CTE</text>
+    <rect x="350" y="118" width="180" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="440" y="135">SON 4 × PLUS RAPIDE</text>
+    <rect x="350" y="154" width="180" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="440" y="171">LE <tspan fill="#c0392b">ROUGE</tspan> DISPARAÎT</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Planifier, organiser et évoluer de façon autonome</title>
+  <desc id="d">En bas, le trajet de la plongée : un aller et un retour, guidés par un compas. En haut, la palanquée de deux plongeurs tient le palier entre 6 et 3 m ; l'un d'eux tient la ligne d'un parachute de palier orange qui dépasse de la surface. À droite, quatre repères : briefing avec le DP, suivre ses paramètres, garder la palanquée, palier avec parachute.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".4" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22 V0 H0 Z" fill="#eef8f8"/>
+
+  <!-- Le parachute de palier, qui depasse de la surface -->
+  <rect x="246" y="2" width="13" height="36" rx="6.5" fill="#ffb43b" stroke="#083d40" stroke-width="2"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M252 38 L240 80" stroke="#083d40" stroke-width="1.5"/>
+
+  <!-- La zone du palier, entre 3 et 6 m -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0b6466" text-anchor="end">
+    <text x="76" y="64">3 m</text>
+    <text x="76" y="112">6 m</text>
+  </g>
+  <path d="M82 60 H330" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M82 108 H330" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- La palanquee au palier -->
+  <g transform="translate(130 34) scale(.4)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M156 134 L116 128 L90 136" fill="none" stroke="#083d40" stroke-width="11"/>
+    <path d="M92 136 L70 122 L72 148 Z" fill="#083d40"/>
+    <rect x="164" y="102" width="70" height="18" rx="8" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <rect x="150" y="116" width="98" height="32" rx="16" fill="#083d40"/>
+    <circle cx="262" cy="126" r="17" fill="#083d40"/>
+    <rect x="268" y="116" width="13" height="12" rx="3" fill="#ffb43b"/>
+  </g>
+  <path d="M226 90 L240 80" stroke="#083d40" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(94 46) scale(.4)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M156 134 L116 128 L90 136" fill="none" stroke="#083d40" stroke-width="11"/>
+    <path d="M92 136 L70 122 L72 148 Z" fill="#083d40"/>
+    <rect x="164" y="102" width="70" height="18" rx="8" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <rect x="150" y="116" width="98" height="32" rx="16" fill="#083d40"/>
+    <circle cx="262" cy="126" r="17" fill="#083d40"/>
+    <rect x="268" y="116" width="13" height="12" rx="3" fill="#ffb43b"/>
+  </g>
+
+  <!-- Le trajet : aller et retour -->
+  <path d="M100 160 H282" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <polygon points="296,160 282,153 282,167" fill="#ffffff"/>
+  <path d="M290 196 H114" stroke="#ffb43b" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <polygon points="100,196 114,189 114,203" fill="#ffb43b"/>
+  <path d="M300 166 Q316 178 300 190" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="4 5" stroke-linecap="round"/>
+
+  <!-- Le compas -->
+  <circle cx="308" cy="128" r="13" fill="#eef8f8" stroke="#083d40" stroke-width="2"/>
+  <polygon points="308,117 312,128 308,139 304,128" fill="#ffb43b" stroke="#083d40" stroke-width="1"/>
+  <polygon points="308,117 312,128 304,128" fill="#083d40"/>
+
+  <!-- Les legendes du dessin -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing=".5">
+    <text x="190" y="152" fill="#083d40" text-anchor="middle">CAP ALLER</text>
+    <text x="196" y="216" fill="#ffffff" text-anchor="middle">CAP RETOUR</text>
+    <text x="272" y="52" fill="#083d40">PARACHUTE</text>
+  </g>
+
+  <!-- Les reperes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="46" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="64.5">BRIEFING AVEC LE DP</text>
+    <rect x="354" y="86" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="104.5">SUIVRE SES PARAMÈTRES</text>
+    <rect x="354" y="126" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="144.5">GARDER LA PALANQUÉE</text>
+    <rect x="354" y="166" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="184.5">PALIER AVEC PARACHUTE</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

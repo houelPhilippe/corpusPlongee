@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Interpréter les signes conventionnels, en évolution</title>
+  <desc id="d">Deux plongeurs nagent côte à côte vers la droite. Le premier tend la main devant le masque de son équipier et lui demande « OK ? » ; l'équipier répond « OK » de la main. Une flèche en pointillé montre qu'ils continuent d'avancer. À droite, quatre repères : attirer l'attention, signe devant le masque, attendre la réponse, lire avant de répondre.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".4" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22 V0 H0 Z" fill="#eef8f8"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+
+  <!-- L'equipier, en haut, qui repond OK -->
+  <g transform="translate(76 34) scale(.6)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M156 134 L116 128 L90 136" fill="none" stroke="#083d40" stroke-width="11"/>
+    <path d="M92 136 L70 122 L72 148 Z" fill="#083d40"/>
+    <rect x="164" y="102" width="70" height="18" rx="8" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <rect x="150" y="116" width="98" height="32" rx="16" fill="#083d40"/>
+    <circle cx="262" cy="126" r="17" fill="#083d40"/>
+    <rect x="268" y="116" width="13" height="12" rx="3" fill="#ffb43b"/>
+  </g>
+  <!-- Son bras et sa main : OK -->
+  <path d="M206 112 L214 96 L224 88" fill="none" stroke="#083d40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#083d40" stroke-width="2.5" stroke-linecap="round">
+    <circle cx="229" cy="84" r="5"/>
+    <path d="M232 79 L237 70 M229 78 L231 68 M226 79 L224 70"/>
+  </g>
+
+  <!-- Le plongeur, en bas, qui demande OK ? -->
+  <g transform="translate(48 92) scale(.6)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M156 134 L116 128 L90 136" fill="none" stroke="#083d40" stroke-width="11"/>
+    <path d="M92 136 L70 122 L72 148 Z" fill="#083d40"/>
+    <rect x="164" y="102" width="70" height="18" rx="8" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <rect x="150" y="116" width="98" height="32" rx="16" fill="#083d40"/>
+    <circle cx="262" cy="126" r="17" fill="#083d40"/>
+    <rect x="268" y="116" width="13" height="12" rx="3" fill="#ffb43b"/>
+  </g>
+  <!-- Son bras tendu vers le masque de l'equipier, main en OK -->
+  <path d="M190 172 L232 150 L254 124" fill="none" stroke="#083d40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#ffb43b" stroke-width="3" stroke-linecap="round">
+    <circle cx="260" cy="118" r="5.5"/>
+    <path d="M265 114 L274 109 M265 118 L276 117 M264 122 L274 126"/>
+  </g>
+
+  <!-- La question et la reponse -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing=".5">
+    <text x="282" y="126" fill="#083d40">OK ?</text>
+    <text x="242" y="74" fill="#083d40">OK</text>
+  </g>
+
+  <!-- Ils continuent d'avancer -->
+  <path d="M92 208 H286" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <polygon points="300,208 286,201 286,215" fill="#ffffff"/>
+  <text x="196" y="230" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing=".5" fill="#ffffff" text-anchor="middle">EN ÉVOLUTION</text>
+
+  <!-- Les reperes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="46" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="64.5">ATTIRER L'ATTENTION</text>
+    <rect x="354" y="86" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="104.5">SIGNE DEVANT LE MASQUE</text>
+    <rect x="354" y="126" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="144.5">ATTENDRE LA RÉPONSE</text>
+    <rect x="354" y="166" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="184.5">LIRE AVANT DE RÉPONDRE</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

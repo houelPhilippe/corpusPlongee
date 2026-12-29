@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Gilet stabilisateur</title>
+  <desc id="d">Un gilet stabilisateur vu de face, avec ses parties légendées : la purge rapide sur l'épaule droite du plongeur, les sangles d'épaule et leurs boucles, l'inflateur au bout du tuyau annelé sur l'épaule gauche, la sangle ventrale et les poches à lest.</desc>
+
+  <!-- Le gilet -->
+  <path d="M150 22 Q180 66 210 22 L244 26 Q252 70 262 100 Q272 160 266 206 Q264 222 246 222 L114 222 Q96 222 94 206 Q88 160 98 100 Q108 70 116 26 Z" fill="#083d40"/>
+  <path d="M180 46 V222" stroke="#0b6466" stroke-width="2"/>
+
+  <!-- Sangles d'epaule et boucles -->
+  <g stroke-linecap="round">
+    <path d="M132 26 L138 150" stroke="#4a5a5f" stroke-width="12"/>
+    <path d="M228 26 L222 150" stroke="#4a5a5f" stroke-width="12"/>
+  </g>
+  <g stroke="#083d40" stroke-width="1.5">
+    <rect x="127" y="74" width="22" height="14" rx="3" fill="#c9d3d5"/>
+    <rect x="211" y="74" width="22" height="14" rx="3" fill="#c9d3d5"/>
+  </g>
+
+  <!-- Sangle ventrale -->
+  <rect x="96" y="154" width="168" height="16" rx="4" fill="#4a5a5f"/>
+  <rect x="168" y="151" width="24" height="22" rx="4" fill="#c9d3d5" stroke="#083d40" stroke-width="1.5"/>
+
+  <!-- Poches a lest -->
+  <g stroke="#083d40" stroke-width="1.5">
+    <rect x="106" y="180" width="62" height="36" rx="7" fill="#0b6466"/>
+    <rect x="192" y="180" width="62" height="36" rx="7" fill="#0b6466"/>
+    <rect x="124" y="174" width="26" height="9" rx="4" fill="#ffb43b"/>
+    <rect x="210" y="174" width="26" height="9" rx="4" fill="#ffb43b"/>
+  </g>
+
+  <!-- Purge rapide, epaule droite du plongeur -->
+  <g stroke="#083d40" stroke-width="1.5">
+    <path d="M120 34 L108 64" fill="none" stroke="#4a5a5f" stroke-width="2.5"/>
+    <circle cx="121" cy="30" r="7" fill="#c9d3d5"/>
+    <rect x="101" y="62" width="14" height="10" rx="5" fill="#ffb43b"/>
+  </g>
+
+  <!-- Tuyau annele et inflateur, epaule gauche du plongeur -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M238 30 C276 34 290 70 284 128" stroke="#4a5a5f" stroke-width="12"/>
+    <path d="M238 30 C276 34 290 70 284 128" stroke="#c9d3d5" stroke-width="12" stroke-dasharray="2 4" stroke-linecap="butt"/>
+  </g>
+  <g stroke="#083d40" stroke-width="1.5">
+    <rect x="274" y="126" width="20" height="38" rx="6" fill="#c9d3d5"/>
+    <circle cx="284" cy="138" r="5" fill="#ffb43b"/>
+    <circle cx="284" cy="153" r="5" fill="#4a5a5f"/>
+  </g>
+
+  <!-- Les fils de legende -->
+  <g fill="none" stroke="#083d40" stroke-width="2">
+    <path d="M121 23 V10 H336 L346 34 H354"/>
+    <path d="M233 81 H354"/>
+    <path d="M294 145 L330 126 H354"/>
+    <path d="M264 162 L330 172 H354"/>
+    <path d="M254 208 L330 218 H354"/>
+  </g>
+  <g fill="#ffffff" stroke="#083d40" stroke-width="1.5">
+    <circle cx="121" cy="23" r="3.5"/>
+    <circle cx="233" cy="81" r="3.5"/>
+    <circle cx="294" cy="145" r="3.5"/>
+    <circle cx="264" cy="162" r="3.5"/>
+    <circle cx="254" cy="208" r="3.5"/>
+  </g>
+
+  <!-- Les legendes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="20" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="38.5">PURGE RAPIDE</text>
+    <rect x="354" y="66" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="84.5">SANGLES D'ÉPAULE</text>
+    <rect x="354" y="112" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="130.5">INFLATEUR</text>
+    <rect x="354" y="158" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="176.5">SANGLE VENTRALE</text>
+    <rect x="354" y="204" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="222.5">POCHES À LEST</text>
+  </g>
+</svg>

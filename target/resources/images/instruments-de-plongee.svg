@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Ordinateur de plongée, manomètre et parachute de palier</title>
+  <desc id="d">Les instruments du plongeur autonome, légendés. Un ordinateur de plongée porté au poignet, dont l'écran affiche la profondeur, 18,4 m, et la durée de plongée, 32 min. Un manomètre, qui indique la pression d'air restante dans le bloc. Un parachute de palier orange, relié par un fil à son dévidoir.</desc>
+
+  <!-- L'ordinateur de plongee -->
+  <g stroke="#083d40" stroke-linejoin="round">
+    <rect x="74" y="6" width="42" height="28" rx="4" fill="#4a5a5f" stroke-width="1.5"/>
+    <rect x="74" y="106" width="42" height="34" rx="4" fill="#4a5a5f" stroke-width="1.5"/>
+    <g fill="#083d40" stroke="none"><circle cx="95" cy="122" r="2.5"/><circle cx="95" cy="132" r="2.5"/></g>
+    <rect x="38" y="46" width="8" height="14" rx="2" fill="#c9d3d5" stroke-width="1.5"/>
+    <rect x="38" y="80" width="8" height="14" rx="2" fill="#c9d3d5" stroke-width="1.5"/>
+    <rect x="144" y="46" width="8" height="14" rx="2" fill="#c9d3d5" stroke-width="1.5"/>
+    <rect x="144" y="80" width="8" height="14" rx="2" fill="#c9d3d5" stroke-width="1.5"/>
+    <rect x="44" y="26" width="102" height="88" rx="18" fill="#083d40" stroke-width="2"/>
+    <rect x="56" y="38" width="78" height="64" rx="6" fill="#d9f0f1" stroke="none"/>
+  </g>
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" fill="#083d40" text-anchor="middle">
+    <text x="95" y="68" font-size="19" font-weight="700">18,4 m</text>
+    <path d="M62 76 H128" stroke="#7fc4c6" stroke-width="1.2"/>
+    <text x="95" y="93" font-size="11" font-weight="600">32 min</text>
+  </g>
+
+  <!-- Le manometre et son flexible -->
+  <path d="M200 232 C200 252 150 250 112 252" fill="none" stroke="#4a5a5f" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="200" cy="196" r="36" fill="#083d40"/>
+  <circle cx="200" cy="196" r="29" fill="#ffffff"/>
+  <path d="M183.0 213.0 A24 24 0 0 1 176.0 196.0" fill="none" stroke="#ffb43b" stroke-width="5"/>
+  <g stroke="#083d40" stroke-linecap="round">
+    <path d="M181.6 214.4 L186.6 209.4" stroke-width="1.8"/>
+    <path d="M176.0 205.9 L179.7 204.4" stroke-width="1"/>
+    <path d="M174.0 196.0 L181.0 196.0" stroke-width="1.8"/>
+    <path d="M176.0 186.1 L179.7 187.6" stroke-width="1"/>
+    <path d="M181.6 177.6 L186.6 182.6" stroke-width="1.8"/>
+    <path d="M190.1 172.0 L191.6 175.7" stroke-width="1"/>
+    <path d="M200.0 170.0 L200.0 177.0" stroke-width="1.8"/>
+    <path d="M209.9 172.0 L208.4 175.7" stroke-width="1"/>
+    <path d="M218.4 177.6 L213.4 182.6" stroke-width="1.8"/>
+    <path d="M224.0 186.1 L220.3 187.6" stroke-width="1"/>
+    <path d="M226.0 196.0 L219.0 196.0" stroke-width="1.8"/>
+    <path d="M224.0 205.9 L220.3 204.4" stroke-width="1"/>
+    <path d="M218.4 214.4 L213.4 209.4" stroke-width="1.8"/>
+  </g>
+  <text x="200" y="215" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="7" font-weight="700" fill="#083d40" text-anchor="middle" letter-spacing=".5">BAR</text>
+  <path d="M197.3 201.3 L209.5 177.3" stroke="#083d40" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="200" cy="196" r="3.5" fill="#083d40"/>
+
+  <!-- Le parachute de palier et son devidoir -->
+  <g stroke="#083d40" stroke-linejoin="round">
+    <path d="M286 34 Q286 16 300 16 Q314 16 314 34 V124 Q314 132 306 132 H294 Q286 132 286 124 Z" fill="#ffb43b" stroke-width="2"/>
+    <rect x="286.5" y="42" width="27" height="7" fill="#ffffff" stroke="none"/>
+    <rect x="286.5" y="54" width="27" height="3" fill="#ffffff" stroke="none"/>
+    <rect x="294" y="130" width="12" height="7" rx="2" fill="#4a5a5f" stroke-width="1.5"/>
+  </g>
+  <path d="M300 137 V140" stroke="#083d40" stroke-width="1.5"/>
+  <g stroke="#083d40" stroke-width="1.5">
+    <rect x="296" y="164" width="8" height="12" rx="2" fill="#4a5a5f"/>
+    <circle cx="300" cy="153" r="13" fill="#4a5a5f"/>
+    <circle cx="300" cy="153" r="9" fill="none" stroke="#c9d3d5" stroke-dasharray="2 2"/>
+    <circle cx="300" cy="153" r="4" fill="#c9d3d5"/>
+  </g>
+
+  <!-- Les fils de legende -->
+  <g fill="none" stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <path d="M146 40 L156 8 H336 L346 54 H354"/>
+    <path d="M314 86 L330 104 H354"/>
+    <path d="M313 153 H354"/>
+    <path d="M236 200 L330 204 H354"/>
+  </g>
+  <g fill="#ffffff" stroke="#083d40" stroke-width="1.5">
+    <circle cx="146" cy="40" r="3.5"/>
+    <circle cx="314" cy="86" r="3.5"/>
+    <circle cx="313" cy="153" r="3.5"/>
+    <circle cx="236" cy="200" r="3.5"/>
+  </g>
+
+  <!-- Les legendes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="40" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="58.5">ORDINATEUR DE PLONGÉE</text>
+    <rect x="354" y="90" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="108.5">PARACHUTE DE PALIER</text>
+    <rect x="354" y="140" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="158.5">DÉVIDOIR ET SON FIL</text>
+    <rect x="354" y="190" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="208.5">MANOMÈTRE</text>
+  </g>
+</svg>

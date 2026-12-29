@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
+  <title>info-cours-plongee</title>
+  <id>tag:editeur-markdown,2026:info-cours-plongee/</id>
+  <updated>2026-11-20T17:09:47.740581500+00:00</updated>
+  <link rel="self" href="flux.xml"/>
+  <link rel="alternate" type="text/html" href="index.html"/>
+  <author><name>info-cours-plongee</name></author>
+  <generator>Éditeur Markdown</generator>
+</feed>

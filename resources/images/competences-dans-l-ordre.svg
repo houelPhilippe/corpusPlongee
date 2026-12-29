@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Compétences à acquérir, dans l'ordre</title>
+  <desc id="d">Un parcours qui descend de la surface vers le fond, jalonné d'étapes numérotées : les premières sont validées, la quatrième est en cours, les suivantes restent à acquérir, jusqu'au niveau visé.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".25" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="fleche" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+  <path d="M0 26 Q25 18 50 26 T100 26 T150 26 T200 26 T250 26 T300 26 T350 26 T400 26 T450 26 T500 26 T550 26 T600 26 V0 H0 Z" fill="#eef8f8"/>
+  <path d="M0 26 Q25 18 50 26 T100 26 T150 26 T200 26 T250 26 T300 26 T350 26 T400 26 T450 26 T500 26 T550 26 T600 26" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+
+  <!-- Le parcours, de la surface vers le fond (resserre au centre :
+       la vignette rogne les bords) -->
+  <g transform="translate(45 12) scale(0.85)">
+  <path d="M60 66 C95 66 105 94 140 94 S185 122 220 122 S265 150 300 150 S345 178 380 178 S425 200 460 200" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <path d="M470 204 L512 204" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" marker-end="url(#fleche)"/>
+
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle">
+    <!-- Etapes validees -->
+    <g transform="translate(60 66)">
+      <circle r="21" fill="#0b6466" stroke="#ffffff" stroke-width="3"/>
+      <path d="M-8 0 L-2.5 6 L9 -6.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(140 94)">
+      <circle r="21" fill="#0b6466" stroke="#ffffff" stroke-width="3"/>
+      <path d="M-8 0 L-2.5 6 L9 -6.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(220 122)">
+      <circle r="21" fill="#0b6466" stroke="#ffffff" stroke-width="3"/>
+      <path d="M-8 0 L-2.5 6 L9 -6.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Etape en cours, et les bulles qui en montent -->
+    <g fill="none" stroke="#ffffff" stroke-width="2" opacity=".9">
+      <circle cx="306" cy="108" r="4"/>
+      <circle cx="296" cy="86" r="5.5"/>
+      <circle cx="309" cy="62" r="3.5"/>
+      <circle cx="300" cy="44" r="6"/>
+    </g>
+    <g transform="translate(300 150)">
+      <circle r="31" fill="#ffb43b" opacity=".35"/>
+      <circle r="23" fill="#ffffff" stroke="#ffb43b" stroke-width="4"/>
+      <text y="8" font-size="22" fill="#0b4f52">4</text>
+    </g>
+
+    <!-- Etapes a venir -->
+    <g transform="translate(380 178)">
+      <circle r="21" fill="#0b4f52" fill-opacity=".35" stroke="#ffffff" stroke-width="3" stroke-dasharray="5 4"/>
+      <text y="7" font-size="19" fill="#ffffff">5</text>
+    </g>
+    <g transform="translate(460 200)">
+      <circle r="21" fill="#0b4f52" fill-opacity=".35" stroke="#ffffff" stroke-width="3" stroke-dasharray="5 4"/>
+      <text y="7" font-size="19" fill="#ffffff">6</text>
+    </g>
+
+    <!-- Le niveau vise -->
+    <g transform="translate(548 200)">
+      <circle r="27" fill="#ffffff"/>
+      <circle r="21" fill="none" stroke="#ffb43b" stroke-width="3"/>
+      <path d="M0 -12 L3.5 -3.7 L12.4 -3.7 L5.2 1.6 L7.9 10.2 L0 5 L-7.9 10.2 L-5.2 1.6 L-12.4 -3.7 L-3.5 -3.7 Z" fill="#ffb43b"/>
+    </g>
+  </g>
+  </g>
+</svg>

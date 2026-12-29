@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Masque, tuba et palmes</title>
+  <desc id="d">L'équipement de base du plongeur, légendé. Un tuba orange en forme de J, avec son embout. Un masque vu de face, avec ses deux vitres, sa jupe souple qui couvre le nez et sa sangle. En bas, une palme vue de côté : le chausson où entre le pied, puis la voilure.</desc>
+
+  <!-- Le tuba -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 40 V138 Q30 160 52 160 H62" stroke="#083d40" stroke-width="15"/>
+    <path d="M30 40 V138 Q30 160 52 160 H62" stroke="#ffb43b" stroke-width="10"/>
+  </g>
+  <rect x="22" y="30" width="16" height="12" rx="4" fill="#4a5a5f" stroke="#083d40" stroke-width="1.5"/>
+  <g stroke="#083d40" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="60" y="151" width="18" height="18" rx="4" fill="#4a5a5f"/>
+    <rect x="76" y="146" width="7" height="28" rx="3" fill="#083d40"/>
+  </g>
+
+  <!-- La sangle du masque, derriere -->
+  <path d="M72 72 C40 14 230 14 198 72" fill="none" stroke="#4a5a5f" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Le masque -->
+  <g stroke="#083d40" stroke-linejoin="round">
+    <rect x="62" y="64" width="12" height="16" rx="3" fill="#c9d3d5" stroke-width="1.5"/>
+    <rect x="196" y="64" width="12" height="16" rx="3" fill="#c9d3d5" stroke-width="1.5"/>
+    <!-- Jupe souple -->
+    <path d="M84 46 H186 Q200 46 200 60 V96 Q200 114 182 114 H156 Q146 114 141 104 L135 96 L129 104 Q124 114 114 114 H88 Q70 114 70 96 V60 Q70 46 84 46 Z" fill="#c9d3d5" stroke-width="2"/>
+    <!-- Cerclage -->
+    <path d="M88 52 H182 Q194 52 194 64 V92 Q194 108 178 108 H158 Q150 108 145 100 L135 88 L125 100 Q120 108 112 108 H92 Q76 108 76 92 V64 Q76 52 88 52 Z" fill="#083d40" stroke-width="0"/>
+    <!-- Vitres -->
+    <path d="M90 58 H128 Q132 58 132 62 V80 L122 96 Q118 102 110 102 H94 Q84 102 84 92 V64 Q84 58 90 58 Z" fill="#d9f0f1" stroke-width="0"/>
+    <path d="M180 58 H142 Q138 58 138 62 V80 L148 96 Q152 102 160 102 H176 Q186 102 186 92 V64 Q186 58 180 58 Z" fill="#d9f0f1" stroke-width="0"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M94 74 L106 64 M96 84 L114 68"/>
+    <path d="M150 74 L162 64 M152 84 L170 68"/>
+  </g>
+
+  <!-- La palme -->
+  <g stroke="#083d40" stroke-linejoin="round">
+    <path d="M108 196 L318 182 Q326 214 318 246 L108 232 Z" fill="#0b6466" stroke-width="2"/>
+    <path d="M110 198 L318 184 M110 230 L318 244" fill="none" stroke-width="4"/>
+    <path d="M124 207 L312 200 M124 214 L314 214 M124 221 L312 228" fill="none" stroke="#7fc4c6" stroke-width="1.5" opacity=".7"/>
+    <path d="M30 214 Q30 192 56 190 L114 193 V235 L56 238 Q30 236 30 214 Z" fill="#083d40" stroke-width="2"/>
+    <ellipse cx="46" cy="214" rx="8" ry="15" fill="#4a5a5f" stroke-width="1.5"/>
+  </g>
+
+  <!-- Les fils de legende -->
+  <g fill="none" stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <path d="M30 30 V12 H336 L346 34 H354"/>
+    <path d="M200 80 H354"/>
+    <path d="M83 150 L330 126 H354"/>
+    <path d="M92 191 L330 172 H354"/>
+    <path d="M302 214 L330 218 H354"/>
+  </g>
+  <g fill="#ffffff" stroke="#083d40" stroke-width="1.5">
+    <circle cx="30" cy="30" r="3.5"/>
+    <circle cx="200" cy="80" r="3.5"/>
+    <circle cx="83" cy="150" r="3.5"/>
+    <circle cx="92" cy="191" r="3.5"/>
+    <circle cx="302" cy="214" r="3.5"/>
+  </g>
+
+  <!-- Les legendes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="20" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="38.5">TUBA</text>
+    <rect x="354" y="66" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="84.5">MASQUE (VITRES, JUPE)</text>
+    <rect x="354" y="112" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="130.5">EMBOUT DU TUBA</text>
+    <rect x="354" y="158" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="176.5">CHAUSSON DE LA PALME</text>
+    <rect x="354" y="204" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="222.5">VOILURE DE LA PALME</text>
+  </g>
+</svg>

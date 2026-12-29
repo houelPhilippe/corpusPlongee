@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">La lumière sous l'eau : absorption des couleurs et effet du masque</title>
+  <desc id="d">À gauche, cinq bandes de couleur descendent de la surface vers 40 m et s'effacent avec la profondeur : le rouge disparaît vers 5 m, l'orange vers 15 m, le jaune vers 25 m, le vert au-delà de 30 à 40 m ; le bleu reste. Une lampe rend les vraies couleurs. À droite, vu à travers le masque, un poisson paraît plus gros d'environ un tiers et plus proche, aux trois quarts de sa distance réelle. Valeurs approximatives : elles varient avec la clarté de l'eau.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".4" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Chaque couleur s'efface a sa profondeur -->
+    <linearGradient id="rouge" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="65">
+      <stop offset="0" stop-color="#d94a3a"/><stop offset=".4" stop-color="#d94a3a"/><stop offset="1" stop-color="#d94a3a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="orange" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="115">
+      <stop offset="0" stop-color="#f08a24"/><stop offset=".6" stop-color="#f08a24"/><stop offset="1" stop-color="#f08a24" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="jaune" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="165">
+      <stop offset="0" stop-color="#f2d230"/><stop offset=".7" stop-color="#f2d230"/><stop offset="1" stop-color="#f2d230" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vert" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="235">
+      <stop offset="0" stop-color="#3fa34d"/><stop offset=".6" stop-color="#3fa34d"/><stop offset="1" stop-color="#3fa34d" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Un poisson tourne vers la gauche -->
+    <g id="poisson">
+      <path d="M17 0 L31 -11 L31 11 Z"/>
+      <ellipse cx="0" cy="0" rx="21" ry="11"/>
+    </g>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="290" fill="url(#eau)"/>
+  <rect width="600" height="290" fill="url(#lumiere)"/>
+  <path d="M0 40 Q25 32 50 40 T100 40 T150 40 T200 40 T250 40 T300 40 T350 40 T400 40 T450 40 T500 40 T550 40 T600 40 V0 H0 Z" fill="#eef8f8"/>
+  <path d="M0 40 Q25 32 50 40 T100 40 T150 40 T200 40 T250 40 T300 40 T350 40 T400 40 T450 40 T500 40 T550 40 T600 40" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+
+  <!-- ===== A gauche : les couleurs disparaissent ===== -->
+  <g stroke="#ffffff" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="6 6">
+    <path d="M86 90 H330"/>
+    <path d="M86 140 H330"/>
+    <path d="M86 190 H330"/>
+    <path d="M86 240 H330"/>
+  </g>
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">
+    <text x="78" y="44" fill="#0b6466">0 m</text>
+    <text x="78" y="94" fill="#0b6466">10 m</text>
+    <text x="78" y="144" fill="#0b6466">20 m</text>
+    <text x="78" y="194" fill="#ffffff">30 m</text>
+    <text x="78" y="244" fill="#ffffff">40 m</text>
+  </g>
+
+  <g>
+    <rect x="100" y="40" width="28" height="25" fill="url(#rouge)"/>
+    <rect x="144" y="40" width="28" height="75" fill="url(#orange)"/>
+    <rect x="188" y="40" width="28" height="125" fill="url(#jaune)"/>
+    <rect x="232" y="40" width="28" height="195" fill="url(#vert)"/>
+    <rect x="276" y="40" width="28" height="200" fill="#2e6fd1"/>
+  </g>
+
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
+    <text x="114" y="28" fill="#c0392b">ROUGE</text>
+    <text x="158" y="28" fill="#c9661a">ORANGE</text>
+    <text x="202" y="28" fill="#a68a00">JAUNE</text>
+    <text x="246" y="28" fill="#2d7a38">VERT</text>
+    <text x="290" y="28" fill="#2457a6">BLEU</text>
+  </g>
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="114" y="80" fill="#0b6466">≈ 5 m</text>
+    <text x="158" y="130" fill="#0b6466">≈ 15 m</text>
+    <text x="202" y="180" fill="#ffffff">≈ 25 m</text>
+    <text x="246" y="250" fill="#ffffff">30-40 m</text>
+    <text x="290" y="254" fill="#ffffff">reste</text>
+  </g>
+
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11.5" fill="#0b6466" text-anchor="middle">
+    <rect x="96" y="260" width="212" height="24" rx="12" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="202" y="276">UNE LAMPE REND LES COULEURS</text>
+  </g>
+
+  <!-- Separation -->
+  <path d="M344 56 V270" stroke="#ffffff" stroke-opacity=".6" stroke-width="1.5"/>
+
+  <!-- ===== A droite : a travers le masque ===== -->
+  <text x="472" y="28" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#0b6466">À TRAVERS LE MASQUE</text>
+
+  <!-- Le masque, de profil, et l'oeil -->
+  <g stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <path d="M362 104 H392 Q400 104 400 112 V158 Q400 166 392 166 H362 Z" fill="#083d40"/>
+    <rect x="394" y="110" width="8" height="50" rx="2" fill="#d9f0f1"/>
+  </g>
+  <circle cx="376" cy="134" r="6" fill="#ffffff"/>
+  <circle cx="378" cy="134" r="3" fill="#083d40"/>
+
+  <!-- Le poisson reel, plus loin et plus petit -->
+  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 3">
+    <use href="#poisson" transform="translate(556 104)"/>
+  </g>
+  <circle cx="545" cy="101" r="2" fill="#ffffff"/>
+  <!-- L'image percue, plus proche et plus grosse -->
+  <g fill="#ffb43b" stroke="#083d40" stroke-width="1.5">
+    <use href="#poisson" transform="translate(520 150) scale(1.33)"/>
+  </g>
+  <circle cx="505" cy="146" r="2.6" fill="#083d40"/>
+
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">
+    <text x="556" y="84" text-anchor="middle" fill="#0b6466">réel</text>
+    <text x="520" y="182" text-anchor="middle" fill="#ffffff">perçu</text>
+  </g>
+
+  <!-- Les distances -->
+  <g stroke-width="2" fill="none">
+    <path d="M402 204 H556 M402 198 V210 M556 198 V210" stroke="#ffffff"/>
+    <path d="M402 226 H520 M402 220 V232 M520 220 V232" stroke="#ffb43b"/>
+  </g>
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">
+    <text x="479" y="197" text-anchor="middle" fill="#ffffff">distance réelle</text>
+    <text x="526" y="230" fill="#ffb43b">≈ 3/4</text>
+  </g>
+
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11.5" fill="#0b6466" text-anchor="middle">
+    <rect x="362" y="260" width="222" height="24" rx="12" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="473" y="276">PLUS GROS (≈ +1/3), PLUS PROCHE</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMTVhNGM4Yy1lNTk3LTRmZmYtOTI2Ny1kNzhhZjExM2IzZGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMxxNFckPkiba+NZ6FO+QLEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNzRhNjZiZS05NTg1LTQ1NjgtODNmZi05MjgwMjc5YTMwYmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNohaobbE48rX2U4Jnp1pq/ywAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggoqlNBUAaWetuh/f65jPWpcJnXG5RzeymFRzD6gYQJGCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaP/7qlUvo08mcNIqnoUHWAEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFy4oy+Mq3mLdjreT6RK5eabER6SOkKSKz40QbgvTVTTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR1PZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmExNWE0YzhjLWU1OTctNGZmZi05MjY3LWQ3OGFmMTEzYjNkZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI4OTgwODRlLTBmNGEtNGJmNS1iYTI2LWM4YWE3M2NlNDQ2NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCiqU0FQBpZ626H9/rmM9alwmdcblHN7KYVHMPqBhAkYKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggfo+3rt6RnfeM3cG9f5e++ucYdFADeskNmG0MJuZpDcaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggpenfqQEeroMz4NjKlrchKrKrQgZqwv8UBGfuCjaOsdJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFS4U+JgrLTIdLMc9/owqB+y73dc6mG26NtjFs35cwMsMnlNMP44ybgdzakIaZUooNQLDl8rhN/kw3VaMCEBwqE=</c2pa:manifest></metadata></svg>

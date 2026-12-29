@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Combinaison de plongée</title>
+  <desc id="d">Une combinaison humide en néoprène vue de face, avec ses parties légendées : la cagoule, la fermeture éclair, le néoprène de 5 à 7 mm d'épaisseur, les manchons qui limitent l'entrée d'eau aux poignets et aux chevilles, et les genouillères de renfort.</desc>
+
+  <!-- La combinaison -->
+  <path d="M140 48 L160 48 Q180 50 196 58 Q210 64 214 80 L228 148 L212 152 L190 96 L186 150 L184 240 L158 240 L152 162 L148 162 L142 240 L116 240 L114 150 L110 96 L88 152 L72 148 L86 80 Q90 64 104 58 Q120 50 140 48 Z" fill="#083d40" stroke="#083d40" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Panneaux lateraux -->
+  <path d="M110 98 L114 150 L122 150 L119 98 Z M190 98 L186 150 L178 150 L181 98 Z" fill="#0b6466"/>
+  <path d="M100 66 Q92 76 90 92 M200 66 Q208 76 210 92" fill="none" stroke="#0b6466" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Fermeture eclair -->
+  <path d="M150 52 V132" stroke="#c9d3d5" stroke-width="3" stroke-dasharray="2 2"/>
+  <rect x="146" y="50" width="8" height="12" rx="2" fill="#ffb43b" stroke="#083d40" stroke-width="1"/>
+
+  <!-- Manchons aux poignets et aux chevilles -->
+  <g stroke="#4a5a5f" stroke-width="7" stroke-linecap="butt">
+    <path d="M210 141 L227 137 M90 141 L73 137"/>
+    <path d="M116 232 H142 M158 232 H184"/>
+  </g>
+
+  <!-- Genouilleres -->
+  <g fill="#4a5a5f" stroke="#083d40" stroke-width="1.5">
+    <rect x="118" y="186" width="23" height="22" rx="6"/>
+    <rect x="159" y="186" width="23" height="22" rx="6"/>
+  </g>
+
+  <!-- La cagoule -->
+  <path d="M128 44 Q122 6 150 4 Q178 6 172 44 Q162 54 150 54 Q138 54 128 44 Z" fill="#083d40" stroke="#083d40" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="150" cy="28" rx="12" ry="15" fill="#d9f0f1"/>
+
+  <!-- Les fils de legende : liseré blanc pour rester visibles sur le neoprene fonce -->
+  <g fill="none" stroke-linejoin="round">
+    <g stroke="#ffffff" stroke-width="5">
+      <path d="M172 26 L330 34 H354"/>
+      <path d="M150 80 H354"/>
+      <path d="M184 124 L330 126 H354"/>
+      <path d="M227 138 L330 172 H354"/>
+      <path d="M182 197 L330 218 H354"/>
+    </g>
+    <g stroke="#083d40" stroke-width="2">
+      <path d="M172 26 L330 34 H354"/>
+      <path d="M150 80 H354"/>
+      <path d="M184 124 L330 126 H354"/>
+      <path d="M227 138 L330 172 H354"/>
+      <path d="M182 197 L330 218 H354"/>
+    </g>
+  </g>
+  <g fill="#ffffff" stroke="#083d40" stroke-width="1.5">
+    <circle cx="172" cy="26" r="3.5"/>
+    <circle cx="150" cy="80" r="3.5"/>
+    <circle cx="184" cy="124" r="3.5"/>
+    <circle cx="227" cy="138" r="3.5"/>
+    <circle cx="182" cy="197" r="3.5"/>
+  </g>
+
+  <!-- Les legendes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="20" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="38.5">CAGOULE</text>
+    <rect x="354" y="66" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="84.5">FERMETURE ÉCLAIR</text>
+    <rect x="354" y="112" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="130.5">NÉOPRÈNE 5 À 7 MM</text>
+    <rect x="354" y="158" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="176.5">MANCHONS D'ÉTANCHÉITÉ</text>
+    <rect x="354" y="204" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="222.5">GENOUILLÈRES</text>
+  </g>
+</svg>

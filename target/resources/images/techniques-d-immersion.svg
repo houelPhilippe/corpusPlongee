@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Maîtriser les techniques d'immersion</title>
+  <desc id="d">Deux immersions capelées côte à côte. À gauche, le canard : le plongeur part tête en bas, palmes hors de l'eau, le long d'une flèche orange. À droite, le phoque : le plongeur s'enfonce à la verticale en expirant, le long d'une flèche vers le bas. En bas, la ligne du palier à 3 m rappelle le lestage normal.</desc>
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4fbfb"/>
+      <stop offset="1" stop-color="#d9f0f1"/>
+    </linearGradient>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9dadb"/>
+      <stop offset=".4" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".5" cy="0" r=".8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="pointe-o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#ffb43b"/>
+    </marker>
+    <marker id="pointe-v" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#ffffff"/>
+    </marker>
+    <!-- Un plongeur, de profil, tourne vers la droite -->
+    <g id="plongeur">
+      <path d="M-50 -3 L-76 -15 L-72 3 Z" fill="#083d40"/>
+      <path d="M-50 5 L-77 10 L-67 21 Z" fill="#083d40"/>
+      <path d="M-18 -2 L-52 -4 M-18 5 L-52 6" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+      <rect x="-16" y="-19" width="40" height="11" rx="5.5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+      <rect x="-24" y="-9" width="54" height="19" rx="9.5" fill="#083d40"/>
+      <path d="M18 4 L42 13" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="38" cy="-2" r="10" fill="#083d40"/>
+      <rect x="40" y="-7" width="9" height="7" rx="2" fill="#ffb43b"/>
+    </g>
+  </defs>
+
+  <!-- Le ciel, l'eau, la surface -->
+  <rect width="600" height="260" fill="url(#ciel)"/>
+  <path d="M0 62 Q25 54 50 62 T100 62 T150 62 T200 62 T250 62 T300 62 T350 62 T400 62 T450 62 T500 62 T550 62 T600 62 V260 H0 Z" fill="url(#eau)"/>
+  <rect y="62" width="600" height="198" fill="url(#lumiere)"/>
+
+  <!-- Separation discrete entre les deux techniques -->
+  <path d="M290 80 V188" stroke="#ffffff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+
+  <!-- Le canard : bascule du buste, jambes levees, depart tete en bas -->
+  <path d="M104 58 C128 26 152 50 150 96 V186" fill="none" stroke="#ffb43b" stroke-width="3.5" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#pointe-o)"/>
+  <ellipse cx="190" cy="64" rx="22" ry="4.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity=".8"/>
+  <use href="#plongeur" transform="translate(190 112) rotate(90) scale(.8)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2" opacity=".9">
+    <circle cx="212" cy="150" r="3.5"/>
+    <circle cx="218" cy="130" r="5"/>
+    <circle cx="212" cy="108" r="3"/>
+  </g>
+
+  <!-- Le phoque : descente verticale en expirant -->
+  <use href="#plongeur" transform="translate(380 140) rotate(-90) scale(.72 -.72)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2" opacity=".95">
+    <circle cx="384" cy="98" r="3"/>
+    <circle cx="390" cy="86" r="4"/>
+    <circle cx="383" cy="74" r="5"/>
+  </g>
+  <path d="M430 84 V184" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" marker-end="url(#pointe-v)"/>
+
+  <!-- Le palier a 3 m : le lestage normal -->
+  <path d="M90 208 H520" stroke="#ffffff" stroke-opacity=".8" stroke-width="2.5" stroke-dasharray="10 7" stroke-linecap="round"/>
+
+  <!-- Les mots -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="1">
+    <text x="150" y="38" font-size="14" fill="#b8730f" text-anchor="middle">CANARD</text>
+    <text x="405" y="38" font-size="14" fill="#0b6466" text-anchor="middle">PHOQUE</text>
+    <text x="518" y="200" font-size="12" fill="#ffffff" text-anchor="end">PALIER 3 m</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

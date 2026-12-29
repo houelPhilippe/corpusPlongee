@@ -1,0 +1,431 @@
+<!--
+  Gréage et dégréage du bloc — animation pas à pas.
+  Extrait HTML inséré tel quel dans la page du document par conf/include-html.lua
+  (bloc ```{.include file="../resources/html/greage-degreage-bloc.html"}```).
+  Ce n'est pas une page complète : pas de <html>, <head> ni <body>, et tout le
+  CSS est limité au conteneur .gd pour ne pas toucher à la page hôte.
+  Les couleurs reprennent les jetons de la liseuse (--raised, --ink, --accent…)
+  et suivent donc son thème (clair, sépia, sombre).
+  Disposition : les trois blocs sont empilés — scène, étape, note.
+-->
+<style>
+  .gd {
+    --gd-surface: var(--raised, #ffffff);
+    --gd-ink: var(--ink, #1b2528);
+    --gd-muted: var(--ink-muted, #4a5a5f);
+    --gd-line: var(--rule, #d5dcde);
+    --gd-accent: var(--accent, #0b6466);
+    --gd-on-accent: var(--on-accent, #ffffff);
+    --gd-accent-soft: var(--accent-soft, #d5eaea);
+    --gd-warn: var(--c-warning, #a14f00);
+    --gd-cyl: #7f95a0;
+    --gd-cyl-dark: #5f7681;
+    --gd-bcd: #2f4953;
+    --gd-bcd-pad: #3d5b67;
+    --gd-steel: #56666d;
+    --gd-hose: #22343a;
+    --gd-brass: #c79a2e;
+    --gd-brass-dark: #a67f22;
+    --gd-octo: #f2b705;
+    --gd-face: #fdfefe;
+    --gd-needle: #c0392b;
+    display: flex; flex-direction: column; gap: 12px;
+    max-width: 760px; margin: 24px auto;
+    font-family: var(--font-sans, "IBM Plex Sans", system-ui, "Segoe UI", sans-serif);
+    color: var(--gd-ink); line-height: 1.5;
+  }
+  :root[data-liseuse="dark"] .gd { --gd-bcd: #4f7686; --gd-bcd-pad: #5f8898; --gd-steel: #8ea0a7; --gd-hose: #a9bcc2; --gd-face: #1d333c; --gd-needle: #ff7a66; --gd-cyl: #8da3ae; --gd-cyl-dark: #6c838e; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-liseuse="light"]):not([data-liseuse="sepia"]) .gd { --gd-bcd: #4f7686; --gd-bcd-pad: #5f8898; --gd-steel: #8ea0a7; --gd-hose: #a9bcc2; --gd-face: #1d333c; --gd-needle: #ff7a66; --gd-cyl: #8da3ae; --gd-cyl-dark: #6c838e; }
+  }
+  .gd *, .gd *::before, .gd *::after { box-sizing: border-box; }
+  .gd .gd-card { margin: 0; background: var(--gd-surface); border: 1px solid var(--gd-line); border-radius: 12px; }
+
+  /* 1. La scène */
+  .gd .gd-stage { padding: 10px; }
+  .gd .gd-stage svg { display: block; width: 100%; height: auto; }
+
+  /* 2. L'étape : phase et numéro, titre, une phrase, un point à vérifier, les boutons */
+  .gd .gd-step { padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; }
+  .gd .gd-meta { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--gd-accent); font-variant-numeric: tabular-nums; }
+  .gd .gd-title { margin: 0; font-size: 21px; font-weight: 700; line-height: 1.25; }
+  .gd .gd-text { margin: 0; }
+  .gd .gd-check { margin: 0; padding-left: 10px; border-left: 3px solid var(--gd-warn); color: var(--gd-muted); font-size: 15px; }
+  .gd .gd-check b { color: var(--gd-warn); }
+
+  .gd .gd-track { list-style: none; margin: 4px 0 0; padding: 0; display: flex; gap: 3px; }
+  .gd .gd-track li { flex: 1 1 0; margin: 0; padding: 0; }
+  .gd .gd-track li.gd-gap { margin-left: 10px; }
+  .gd .gd-track button { display: block; width: 100%; height: 8px; min-height: 0; padding: 0; margin: 0; border: 0; border-radius: 4px; background: var(--gd-line); cursor: pointer; }
+  .gd .gd-track button.gd-done { background: var(--gd-accent-soft); }
+  .gd .gd-track button[aria-current="step"] { background: var(--gd-accent); }
+  .gd .gd-track-legend { display: flex; justify-content: space-between; margin: 0; font-size: 12px; color: var(--gd-muted); }
+
+  .gd .gd-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+  .gd .gd-controls button {
+    font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; margin: 0;
+    border: 1px solid var(--gd-line); background: var(--gd-surface); color: var(--gd-ink);
+    border-radius: 8px; padding: 6px 14px; min-height: 40px;
+  }
+  .gd .gd-controls button:hover:not(:disabled) { border-color: var(--gd-accent); }
+  .gd .gd-controls button:disabled { opacity: .45; cursor: not-allowed; }
+  .gd .gd-controls button.gd-primary { background: var(--gd-accent); border-color: var(--gd-accent); color: var(--gd-on-accent); }
+  .gd button:focus-visible { outline: 3px solid var(--focus, var(--gd-accent)); outline-offset: 2px; }
+
+  /* 3. La note */
+  .gd .gd-note { padding: 12px 16px; font-size: 14px; color: var(--gd-muted); }
+  .gd .gd-note a { color: var(--gd-accent); }
+
+  /* Dessin de la scène */
+  .gd .floor { stroke: var(--gd-line); stroke-width: 2; }
+  .gd .cyl { fill: var(--gd-cyl); }
+  .gd .cyl-dark { fill: var(--gd-cyl-dark); }
+  .gd .cyl-shine { fill: #ffffff; opacity: .25; }
+  .gd .cyl-text { fill: #ffffff; font-size: 11px; font-weight: 700; text-anchor: middle; opacity: .9; }
+  .gd .band { fill: var(--gd-accent); opacity: .85; }
+  .gd .bcd { fill: var(--gd-bcd); }
+  .gd .bcd-pad { fill: var(--gd-bcd-pad); }
+  .gd .brass { fill: var(--gd-brass); }
+  .gd .brass-dark { fill: var(--gd-brass-dark); }
+  .gd .reg { fill: var(--gd-steel); }
+  .gd .hose { fill: none; stroke: var(--gd-hose); stroke-width: 5; stroke-linecap: round; }
+  .gd .hose-octo { fill: none; stroke: var(--gd-octo); stroke-width: 5; stroke-linecap: round; }
+  .gd .hose-infl { fill: none; stroke: var(--gd-steel); stroke-width: 6; stroke-linecap: round; }
+  .gd .mouth { fill: var(--gd-hose); }
+  .gd .octo { fill: var(--gd-octo); }
+  .gd .gauge-face { fill: var(--gd-face); stroke: var(--gd-steel); stroke-width: 4; }
+  .gd .tick { stroke: var(--gd-ink); stroke-width: 1.5; }
+  .gd .needle { stroke: var(--gd-needle); stroke-width: 2.5; stroke-linecap: round; }
+  .gd .hub { fill: var(--gd-ink); }
+  .gd .readout { font-weight: 700; font-size: 20px; fill: var(--gd-ink); text-anchor: middle; font-variant-numeric: tabular-nums; }
+  .gd .lbl { font-size: 13px; fill: var(--gd-muted); font-weight: 600; }
+  .gd .lead { stroke: var(--gd-muted); stroke-width: 1; }
+  .gd .ring { fill: none; stroke: var(--gd-accent); stroke-width: 3; vector-effect: non-scaling-stroke; animation: gd-pulse 1.6s ease-in-out infinite; }
+  .gd .bub { fill: none; stroke: var(--gd-accent); stroke-width: 1.8; opacity: 0; }
+
+  .gd .slide { transition: transform .9s cubic-bezier(.3,.7,.2,1), opacity .6s; }
+  .gd .slide.off { transform: translateX(-150px); opacity: 0; }
+  .gd .slide-reg { transition: transform .9s cubic-bezier(.3,.7,.2,1), opacity .6s; }
+  .gd .slide-reg.off { transform: translateX(-110px); opacity: 0; }
+  .gd .fade { transition: opacity .6s .5s; }
+  .gd .fade.off { opacity: 0; transition-delay: 0s; }
+  .gd .strapR { transform-origin: 326px 183px; transition: transform .6s ease; }
+  .gd .strapR.loose { transform: translate(6px, 26px) rotate(26deg); }
+  .gd .knob { transform-origin: 354px 81px; transition: transform .9s cubic-bezier(.4,.1,.2,1); }
+  .gd .knob.open { transform: rotate(-270deg); }
+  .gd .needle-g { transition: transform 1.2s cubic-bezier(.4,.1,.2,1); }
+  .gd .ring-g { transition: transform .7s cubic-bezier(.3,.7,.2,1); }
+
+  .gd svg.bubbling .bub { animation: gd-rise 1.8s ease-out infinite; }
+  .gd svg.bubbling .bub:nth-child(2) { animation-delay: .5s; }
+  .gd svg.bubbling .bub:nth-child(3) { animation-delay: 1s; }
+  .gd svg.bubbling .bub:nth-child(4) { animation-delay: .3s; }
+  .gd svg.bubbling .bub:nth-child(5) { animation-delay: .8s; }
+
+  @keyframes gd-pulse { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: .35; } }
+  @keyframes gd-rise {
+    0% { opacity: 0; transform: translateY(8px); }
+    20% { opacity: .85; }
+    100% { opacity: 0; transform: translateY(-34px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gd .slide, .gd .slide-reg, .gd .fade, .gd .strapR, .gd .knob, .gd .needle-g, .gd .ring-g { transition-duration: .01s; transition-delay: 0s; }
+    .gd .ring { animation: none; }
+    .gd svg.bubbling .bub { animation: none; opacity: .7; }
+  }
+  @media print {
+    .gd .gd-controls, .gd .gd-track, .gd .gd-track-legend { display: none; }
+  }
+</style>
+
+<div class="gd" id="gd" role="group" aria-label="Gréage et dégréage du bloc, étape par étape">
+
+  <!-- 1. La scène -->
+  <figure class="gd-card gd-stage">
+    <svg id="gd-scene" viewBox="0 0 640 410" role="img" aria-label="Vue de côté d'un bloc de plongée avec son gilet, son détendeur et son manomètre, montés ou démontés étape par étape">
+      <line class="floor" x1="30" y1="392" x2="610" y2="392"/>
+
+      <!-- Gilet, derrière le bloc -->
+      <g id="gd-bcd" class="slide off">
+        <rect class="bcd" x="250" y="140" width="140" height="205" rx="26"/>
+        <rect class="bcd" x="256" y="116" width="22" height="40" rx="8"/>
+        <rect class="bcd" x="362" y="116" width="22" height="40" rx="8"/>
+        <rect class="bcd-pad" x="262" y="296" width="116" height="30" rx="10"/>
+        <text class="lbl" x="238" y="254" text-anchor="end">Gilet</text>
+        <line class="lead" x1="242" y1="250" x2="256" y2="250"/>
+      </g>
+
+      <!-- Bloc et robinet -->
+      <g>
+        <rect class="cyl-dark" x="282" y="378" width="76" height="14" rx="4"/>
+        <rect class="cyl" x="285" y="110" width="70" height="282" rx="30"/>
+        <rect class="cyl-shine" x="296" y="130" width="9" height="230" rx="4"/>
+        <rect class="band" x="285" y="300" width="70" height="10"/>
+        <text class="cyl-text" x="320" y="214">12 L</text>
+        <text class="cyl-text" x="320" y="230">200 bar</text>
+        <rect class="cyl-dark" x="308" y="94" width="24" height="22" rx="3"/>
+        <rect class="brass" x="298" y="64" width="44" height="34" rx="6"/>
+        <rect class="brass-dark" x="288" y="73" width="12" height="16" rx="2"/>
+        <g id="gd-knob" class="knob">
+          <circle class="brass-dark" cx="354" cy="81" r="14"/>
+          <rect class="brass" x="338" y="77" width="32" height="8" rx="4"/>
+        </g>
+        <text class="lbl" id="gd-valve" x="395" y="96">Robinet fermé</text>
+        <line class="lead" x1="369" y1="86" x2="392" y2="92"/>
+        <text class="lbl" x="412" y="304">Bloc</text>
+        <line class="lead" x1="357" y1="300" x2="406" y2="300"/>
+      </g>
+
+      <!-- Sangle, devant le bloc -->
+      <g id="gd-strap" class="slide off">
+        <rect class="cyl-dark" x="250" y="176" width="76" height="14" rx="3"/>
+        <g id="gd-strapR" class="strapR loose">
+          <rect class="cyl-dark" x="326" y="176" width="64" height="14" rx="3"/>
+        </g>
+        <rect class="brass" x="320" y="171" width="14" height="24" rx="3"/>
+        <text class="lbl" x="412" y="187">Sangle</text>
+        <line class="lead" x1="394" y1="183" x2="406" y2="183"/>
+      </g>
+
+      <!-- Premier étage -->
+      <g id="gd-reg" class="slide-reg off">
+        <rect class="reg" x="236" y="62" width="54" height="36" rx="8"/>
+        <rect class="reg" x="286" y="70" width="12" height="20" rx="2"/>
+        <circle class="mouth" cx="252" cy="62" r="4"/>
+        <circle class="mouth" cx="270" cy="62" r="4"/>
+        <text class="lbl" x="226" y="58" text-anchor="end">Premier étage</text>
+        <line class="lead" x1="228" y1="62" x2="238" y2="70"/>
+      </g>
+
+      <!-- Flexibles, deuxième étage et octopus -->
+      <g id="gd-hoses" class="fade off">
+        <path class="hose" d="M270,66 C270,10 470,0 480,112"/>
+        <circle class="reg" cx="480" cy="112" r="17"/>
+        <circle class="brass" cx="480" cy="112" r="6"/>
+        <rect class="mouth" x="470" y="124" width="20" height="14" rx="6"/>
+        <text class="lbl" x="480" y="156" text-anchor="middle">Deuxième étage</text>
+        <path class="hose-octo" d="M280,66 C285,30 540,20 545,195"/>
+        <circle class="octo" cx="545" cy="195" r="15"/>
+        <rect class="mouth" x="536" y="206" width="18" height="12" rx="5"/>
+        <text class="lbl" x="545" y="240" text-anchor="middle">Octopus</text>
+      </g>
+
+      <!-- Flexible d'inflateur -->
+      <g id="gd-infl" class="fade off">
+        <path class="hose-infl" d="M244,92 C214,100 224,124 264,126"/>
+        <rect class="brass" x="260" y="120" width="12" height="12" rx="3"/>
+      </g>
+
+      <!-- Manomètre -->
+      <g id="gd-gauge" class="fade off">
+        <path class="hose" d="M246,94 C190,120 150,190 150,244"/>
+        <circle class="gauge-face" cx="150" cy="276" r="34"/>
+        <g id="gd-ticks"></g>
+        <g id="gd-needle" class="needle-g" style="transform: translate(150px, 276px) rotate(-120deg)">
+          <line class="needle" x1="0" y1="6" x2="0" y2="-26"/>
+        </g>
+        <circle class="hub" cx="150" cy="276" r="3.5"/>
+        <text class="readout" id="gd-readout" x="150" y="334">0 bar</text>
+        <text class="lbl" x="150" y="354" text-anchor="middle">Manomètre</text>
+      </g>
+
+      <!-- Bulles : test des détendeurs, purge -->
+      <g>
+        <circle class="bub" cx="488" cy="92" r="3.5"/>
+        <circle class="bub" cx="496" cy="82" r="2.5"/>
+        <circle class="bub" cx="482" cy="76" r="3"/>
+        <circle class="bub" cx="551" cy="176" r="3"/>
+        <circle class="bub" cx="544" cy="166" r="2.5"/>
+      </g>
+
+      <!-- Repère de l'étape -->
+      <g id="gd-ring" class="ring-g" style="transform: translate(320px, 250px) scale(2.4)">
+        <circle class="ring" r="30"/>
+      </g>
+    </svg>
+  </figure>
+
+  <!-- 2. L'étape en cours -->
+  <section class="gd-card gd-step">
+    <div aria-live="polite">
+      <p class="gd-meta" id="gd-meta">Gréage · étape 1 / 13</p>
+      <p class="gd-title" id="gd-title"></p>
+      <p class="gd-text" id="gd-text"></p>
+    </div>
+    <p class="gd-check"><b>À vérifier :</b> <span id="gd-check"></span></p>
+    <div class="gd-controls">
+      <button id="gd-prev" type="button">← Précédent</button>
+      <button id="gd-next" type="button" class="gd-primary">Suivant →</button>
+      <button id="gd-play" type="button">Lecture auto</button>
+    </div>
+    <ol class="gd-track" id="gd-track" aria-label="Aller à une étape"></ol>
+    <p class="gd-track-legend" aria-hidden="true"><span>Gréage</span><span>Dégréage</span></p>
+  </section>
+
+  <!-- 3. La note -->
+  <p class="gd-card gd-note">Ces étapes sont des repères généraux de plongée, pas un extrait du manuel FSGT. Le manuel demande de savoir gréer et dégréer son bloc, octopus compris, et de vérifier son matériel et celui de ses équipiers, sans imposer d'ordre de montage. Confirme l'ordre avec ton instructeur. Source : <a href="https://plongee-fsgt.org/manuels-et-livrets/">manuels et livrets FSGT Plongée</a>.</p>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById("gd");
+  if (!root) return;
+
+  var GREAGE = 8; // les 8 premières étapes sont le gréage, les 5 suivantes le dégréage
+  var steps = [
+    { t: "Contrôler le bloc",
+      x: "Lis les marquages du bloc : volume, pression de service, dates de contrôle. Le robinet est fermé.",
+      c: "dates de contrôle valides.",
+      s: { bcd: 0, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 250, 2.4] },
+    { t: "Placer le gilet",
+      x: "Pose le gilet dos contre le bloc, robinet au-dessus. Passe la sangle sans la serrer.",
+      c: "le gilet est centré sur le bloc.",
+      s: { bcd: 1, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 235, 3.2] },
+    { t: "Serrer la sangle",
+      x: "Serre la sangle et ferme la boucle, puis soulève l'ensemble par la poignée du gilet.",
+      c: "le bloc ne glisse pas et ne tourne pas.",
+      s: { bcd: 1, tight: 1, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 183, 1.9] },
+    { t: "Monter le détendeur",
+      x: "Retire le bouchon, contrôle le joint, puis fixe le premier étage sur le robinet (DIN vissé ou étrier serré).",
+      c: "le premier étage est en butée et l'octopus est facile à repérer.",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [265, 80, 1.5] },
+    { t: "Brancher l'inflateur et le manomètre",
+      x: "Branche le flexible d'inflateur sur le gilet. Le manomètre est sur la sortie haute pression.",
+      c: "les raccords tiennent, le manomètre indique 0 bar.",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 0, bub: 0 }, ring: [245, 96, 1.4] },
+    { t: "Ouvrir le robinet",
+      x: "Ouvre lentement et complètement, manomètre tenu à l'écart du visage.",
+      c: "pas de sifflement.",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 0 }, ring: [354, 81, 1.1] },
+    { t: "Lire la pression",
+      x: "Lis la pression : environ 200 bar pour un bloc plein. Observe l'aiguille quelques secondes.",
+      c: "l'aiguille ne retombe pas (sinon, fuite).",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 0 }, ring: [150, 276, 1.4] },
+    { t: "Tester l'ensemble",
+      x: "Respire dans le détendeur puis dans l'octopus. Gonfle le gilet et teste les purges.",
+      c: "respiration facile, aucune fuite.",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 1 }, ring: [480, 112, 1.3] },
+    { t: "Fermer le robinet",
+      x: "Ferme le robinet complètement, sans forcer en fin de course.",
+      c: "robinet fermé avant toute purge.",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 200, bub: 0 }, ring: [354, 81, 1.1] },
+    { t: "Purger le détendeur",
+      x: "Appuie sur la purge du deuxième étage jusqu'à vider le circuit.",
+      c: "le manomètre indique 0 bar.",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 0, bub: 1 }, ring: [480, 112, 1.3] },
+    { t: "Débrancher l'inflateur",
+      x: "Débranche le flexible d'inflateur du gilet, sans tirer sur les flexibles.",
+      c: "les raccords se libèrent sans effort.",
+      s: { bcd: 1, tight: 1, reg: 1, infl: 0, gauge: 1, valve: 0, psi: 0, bub: 0 }, ring: [245, 110, 1.4] },
+    { t: "Démonter le détendeur",
+      x: "Retire le premier étage du robinet et remets tout de suite le bouchon de protection.",
+      c: "bouchon en place et sec avant le rinçage.",
+      s: { bcd: 1, tight: 1, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [265, 80, 1.5] },
+    { t: "Retirer le gilet et ranger",
+      x: "Desserre la sangle, retire le gilet, rince à l'eau douce et laisse sécher à l'ombre.",
+      c: "matériel rincé, sec, bloc posé de façon stable.",
+      s: { bcd: 0, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 235, 3.2] }
+  ];
+
+  var $ = function (id) { return document.getElementById("gd-" + id); };
+  var svg = $("scene");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var current = 0, timer = null, shownPsi = 0, tweenId = null;
+
+  // Graduations du manomètre (0 à 250 bar, de -120° à +120°)
+  [-120, -72, -24, 24, 72, 120].forEach(function (a) {
+    var l = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    l.setAttribute("class", "tick");
+    l.setAttribute("x1", 0); l.setAttribute("y1", -26);
+    l.setAttribute("x2", 0); l.setAttribute("y2", -30);
+    l.setAttribute("transform", "translate(150 276) rotate(" + a + ")");
+    $("ticks").appendChild(l);
+  });
+
+  // Barre de progression : un segment cliquable par étape
+  var track = $("track");
+  steps.forEach(function (st, i) {
+    var li = document.createElement("li");
+    if (i === GREAGE) li.className = "gd-gap";
+    var b = document.createElement("button");
+    b.type = "button";
+    b.dataset.i = i;
+    b.setAttribute("aria-label", "Étape " + (i + 1) + " : " + st.t);
+    b.title = (i + 1) + ". " + st.t;
+    b.addEventListener("click", function () { stop(); go(i); });
+    li.appendChild(b);
+    track.appendChild(li);
+  });
+
+  function setPressure(target) {
+    if (tweenId) cancelAnimationFrame(tweenId);
+    var from = shownPsi, t0 = null, dur = reduce ? 1 : 1200;
+    $("needle").style.transform = "translate(150px, 276px) rotate(" + (-120 + 240 * target / 250) + "deg)";
+    function frame(t) {
+      if (t0 === null) t0 = t;
+      var k = Math.min(1, (t - t0) / dur);
+      var e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      shownPsi = Math.round(from + (target - from) * e);
+      $("readout").textContent = shownPsi + " bar";
+      if (k < 1) tweenId = requestAnimationFrame(frame);
+    }
+    tweenId = requestAnimationFrame(frame);
+  }
+
+  function go(i) {
+    current = Math.max(0, Math.min(steps.length - 1, i));
+    var st = steps[current], s = st.s;
+    $("meta").textContent = (current < GREAGE ? "Gréage" : "Dégréage") + " · étape " + (current + 1) + " / " + steps.length;
+    $("title").textContent = st.t;
+    $("text").textContent = st.x;
+    $("check").textContent = st.c;
+
+    $("bcd").classList.toggle("off", !s.bcd);
+    $("strap").classList.toggle("off", !s.bcd);
+    $("strapR").classList.toggle("loose", !s.tight);
+    $("reg").classList.toggle("off", !s.reg);
+    $("hoses").classList.toggle("off", !s.reg);
+    $("infl").classList.toggle("off", !s.infl);
+    $("gauge").classList.toggle("off", !s.gauge);
+    $("knob").classList.toggle("open", !!s.valve);
+    $("valve").textContent = s.valve ? "Robinet ouvert" : "Robinet fermé";
+    svg.classList.toggle("bubbling", !!s.bub);
+    $("ring").style.transform = "translate(" + st.ring[0] + "px, " + st.ring[1] + "px) scale(" + st.ring[2] + ")";
+    if (s.psi !== shownPsi) setPressure(s.psi);
+
+    track.querySelectorAll("button").forEach(function (b) {
+      var n = +b.dataset.i;
+      b.classList.toggle("gd-done", n < current);
+      if (n === current) b.setAttribute("aria-current", "step");
+      else b.removeAttribute("aria-current");
+    });
+    $("prev").disabled = current === 0;
+    $("next").disabled = current === steps.length - 1;
+  }
+
+  function stop() {
+    clearInterval(timer); timer = null;
+    $("play").textContent = "Lecture auto";
+  }
+  function start() {
+    if (current === steps.length - 1) go(0);
+    $("play").textContent = "Pause";
+    timer = setInterval(function () {
+      go(current + 1);
+      if (current >= steps.length - 1) stop();
+    }, 5000);
+  }
+
+  $("prev").addEventListener("click", function () { stop(); go(current - 1); });
+  $("next").addEventListener("click", function () { stop(); go(current + 1); });
+  $("play").addEventListener("click", function () { timer ? stop() : start(); });
+  // Flèches du clavier : seulement quand le focus est dans l'animation,
+  // pour ne pas gêner la navigation de la page.
+  root.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { stop(); go(current + 1); e.preventDefault(); }
+    if (e.key === "ArrowLeft") { stop(); go(current - 1); e.preventDefault(); }
+  });
+
+  go(0);
+})();
+</script>

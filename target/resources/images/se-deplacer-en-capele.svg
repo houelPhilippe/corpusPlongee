@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Se déplacer en capelé</title>
+  <desc id="d">En surface, trois plongeurs capelés palment en groupe, tuba en bouche, vers le bateau, le long d'une flèche « retour bateau, environ 100 m ». Dessous, une palanquée de deux plongeurs se déplace en immersion, sans s'essouffler.</desc>
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4fbfb"/>
+      <stop offset="1" stop-color="#d9f0f1"/>
+    </linearGradient>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9dadb"/>
+      <stop offset=".35" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <marker id="pointe-o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#ffb43b"/>
+    </marker>
+    <!-- Un plongeur, de profil, tourne vers la droite -->
+    <g id="plongeur">
+      <path d="M-50 -3 L-76 -15 L-72 3 Z" fill="#083d40"/>
+      <path d="M-50 5 L-77 10 L-67 21 Z" fill="#083d40"/>
+      <path d="M-18 -2 L-52 -4 M-18 5 L-52 6" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+      <rect x="-16" y="-19" width="40" height="11" rx="5.5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+      <rect x="-24" y="-9" width="54" height="19" rx="9.5" fill="#083d40"/>
+      <path d="M18 4 L42 13" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="38" cy="-2" r="10" fill="#083d40"/>
+      <rect x="40" y="-7" width="9" height="7" rx="2" fill="#ffb43b"/>
+    </g>
+    <!-- Le meme, en surface, tuba en bouche -->
+    <g id="plongeur-tuba">
+      <use href="#plongeur"/>
+      <path d="M46 4 Q50 6 50 0 V-34" fill="none" stroke="#ffb43b" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Le ciel, l'eau, la surface -->
+  <rect width="600" height="260" fill="url(#ciel)"/>
+  <path d="M0 96 Q25 88 50 96 T100 96 T150 96 T200 96 T250 96 T300 96 T350 96 T400 96 T450 96 T500 96 T550 96 T600 96 V260 H0 Z" fill="url(#eau)"/>
+
+  <!-- Le bateau, objectif du retour -->
+  <path d="M446 94 H526 L518 106 H454 Z" fill="#083d40" opacity=".8"/>
+  <rect x="478" y="56" width="20" height="20" rx="3" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+  <rect x="438" y="74" width="92" height="20" rx="10" fill="#4a5a5f" stroke="#083d40" stroke-width="2"/>
+  <path d="M448 80 H520" stroke="#ffffff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Le retour au bateau : environ 100 m -->
+  <path d="M96 62 H424" stroke="#ffb43b" stroke-width="3.5" stroke-dasharray="9 7" stroke-linecap="round" marker-end="url(#pointe-o)"/>
+
+  <!-- Le groupe en surface, tuba en bouche -->
+  <use href="#plongeur-tuba" transform="translate(150 106) scale(.62)"/>
+  <use href="#plongeur-tuba" transform="translate(250 104) scale(.62)"/>
+  <use href="#plongeur-tuba" transform="translate(350 106) scale(.62)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity=".85">
+    <path d="M92 98 q6 -5 12 0 M192 96 q6 -5 12 0 M292 98 q6 -5 12 0"/>
+  </g>
+
+  <!-- La palanquee en immersion -->
+  <use href="#plongeur" transform="translate(240 168) rotate(-3) scale(.72)"/>
+  <use href="#plongeur" transform="translate(320 192) rotate(-3) scale(.72)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2" opacity=".9">
+    <circle cx="272" cy="150" r="3.5"/>
+    <circle cx="268" cy="134" r="4.5"/>
+    <circle cx="274" cy="118" r="3"/>
+    <circle cx="352" cy="174" r="3"/>
+    <circle cx="356" cy="158" r="4"/>
+    <circle cx="350" cy="142" r="2.5"/>
+  </g>
+
+  <!-- Les mots -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="1">
+    <text x="260" y="46" font-size="13" fill="#b8730f" text-anchor="middle">RETOUR BATEAU · ≈ 100 m · TUBA</text>
+    <text x="458" y="206" font-size="12" fill="#ffffff" text-anchor="middle">EN PALANQUÉE</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

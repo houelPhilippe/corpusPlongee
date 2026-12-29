@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Détendeur de plongée</title>
+  <desc id="d">Un détendeur et ses parties légendées : le premier étage, qui se visse sur la robinetterie du bloc ; le deuxième étage, que le plongeur a en bouche ; l'octopus jaune, deuxième étage de secours ; le direct system, qui gonfle le gilet ; le manomètre, qui indique la pression du bloc. Chaque élément est relié au premier étage par un flexible.</desc>
+
+  <!-- Les flexibles -->
+  <g fill="none" stroke="#4a5a5f" stroke-width="6" stroke-linecap="round">
+    <path d="M118 54 C170 36 220 62 256 80"/>
+    <path d="M118 70 C170 104 214 150 256 150"/>
+    <path d="M100 78 C112 140 150 198 180 200"/>
+    <path d="M80 78 C68 126 100 156 110 183"/>
+  </g>
+
+  <!-- Premier etage -->
+  <g stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <rect x="76" y="22" width="28" height="22" rx="6" fill="#083d40"/>
+    <rect x="62" y="42" width="56" height="36" rx="9" fill="#c9d3d5"/>
+    <rect x="116" y="49" width="8" height="10" rx="2" fill="#c9d3d5"/>
+    <rect x="116" y="64" width="8" height="10" rx="2" fill="#c9d3d5"/>
+    <rect x="94" y="76" width="12" height="7" rx="2" fill="#c9d3d5"/>
+    <rect x="74" y="76" width="12" height="7" rx="2" fill="#c9d3d5"/>
+  </g>
+  <g stroke="#0b6466" stroke-width="1.6"><path d="M82 27 V39 M88 27 V39 M94 27 V39 M100 27 V39"/></g>
+
+  <!-- Deuxieme etage -->
+  <g stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <path d="M270 100 Q280 112 290 100" fill="#083d40"/>
+    <circle cx="280" cy="80" r="24" fill="#083d40"/>
+    <circle cx="280" cy="80" r="11" fill="#c9d3d5"/>
+    <rect x="298" y="72" width="16" height="16" rx="5" fill="#4a5a5f"/>
+  </g>
+
+  <!-- Octopus -->
+  <g stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <path d="M270 170 Q280 182 290 170" fill="#ffb43b"/>
+    <circle cx="280" cy="150" r="24" fill="#ffb43b"/>
+    <circle cx="280" cy="150" r="11" fill="#ffffff"/>
+    <rect x="298" y="142" width="16" height="16" rx="5" fill="#4a5a5f"/>
+  </g>
+
+  <!-- Direct system -->
+  <g stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <rect x="178" y="193" width="24" height="14" rx="3" fill="#c9d3d5"/>
+    <rect x="200" y="195" width="12" height="10" rx="2" fill="#083d40"/>
+  </g>
+
+  <!-- Manometre -->
+  <g stroke-linecap="round">
+    <rect x="104" y="180" width="12" height="8" rx="2" fill="#083d40"/>
+    <circle cx="110" cy="208" r="24" fill="#083d40"/>
+    <circle cx="110" cy="208" r="18" fill="#ffffff"/>
+    <path d="M97.3 220.7 A18 18 0 0 1 92.6 212.7" fill="none" stroke="#ffb43b" stroke-width="5" stroke-linecap="butt"/>
+    <g stroke="#083d40" stroke-width="1.5">
+      <path d="M96 222 L99 219 M92 208 H96 M96 194 L99 197 M110 190 V194 M124 194 L121 197 M128 208 H124 M124 222 L121 219"/>
+    </g>
+    <path d="M110 208 L121 198" stroke="#083d40" stroke-width="2.5"/>
+    <circle cx="110" cy="208" r="2.5" fill="#083d40"/>
+  </g>
+
+  <!-- Les fils de legende -->
+  <g fill="none" stroke="#083d40" stroke-width="2">
+    <path d="M118 44 L330 34 H354"/>
+    <path d="M314 80 H354"/>
+    <path d="M314 150 L330 126 H354"/>
+    <path d="M212 200 H326 L344 172 H354"/>
+    <path d="M134 214 L330 218 H354"/>
+  </g>
+  <g fill="#ffffff" stroke="#083d40" stroke-width="1.5">
+    <circle cx="118" cy="44" r="3.5"/>
+    <circle cx="314" cy="80" r="3.5"/>
+    <circle cx="314" cy="150" r="3.5"/>
+    <circle cx="212" cy="200" r="3.5"/>
+    <circle cx="134" cy="214" r="3.5"/>
+  </g>
+
+  <!-- Les legendes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="20" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="38.5">PREMIER ÉTAGE</text>
+    <rect x="354" y="66" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="84.5">DEUXIÈME ÉTAGE</text>
+    <rect x="354" y="112" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="130.5">OCTOPUS (SECOURS)</text>
+    <rect x="354" y="158" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="176.5">DIRECT SYSTEM</text>
+    <rect x="354" y="204" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="222.5">MANOMÈTRE</text>
+  </g>
+</svg>

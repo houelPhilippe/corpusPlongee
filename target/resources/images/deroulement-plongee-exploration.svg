@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Déroulement d'une plongée d'exploration : la perte de palanquée</title>
+  <desc id="d">Un plongeur a perdu sa palanquée. Étape 1 : il cherche autour de lui pendant environ une minute. Étape 2 : il remonte lentement en suivant une trajectoire en pointillé, avec un palier de sécurité. Étape 3 : il fait surface, un bras levé, pour se signaler et retrouver sa palanquée. À droite, les trois étapes sont rappelées.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".4" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22 V0 H0 Z" fill="#eef8f8"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+
+  <!-- Ligne du palier -->
+  <path d="M82 64 H330" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- 1 : chercher autour de soi -->
+  <ellipse cx="140" cy="180" rx="64" ry="30" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <polygon points="198,163 210,172 196,176" fill="#ffffff"/>
+
+  <!-- Le plongeur seul, a l'horizontale, tourne vers la droite -->
+  <g transform="translate(61 121) scale(.45)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M156 134 L116 128 L90 136" fill="none" stroke="#083d40" stroke-width="11"/>
+    <path d="M92 136 L70 122 L72 148 Z" fill="#083d40"/>
+    <rect x="164" y="102" width="70" height="18" rx="8" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <rect x="150" y="116" width="98" height="32" rx="16" fill="#083d40"/>
+    <circle cx="262" cy="126" r="17" fill="#083d40"/>
+    <rect x="268" y="116" width="13" height="12" rx="3" fill="#ffb43b"/>
+    <path d="M232 142 L256 158" fill="none" stroke="#083d40" stroke-width="8"/>
+  </g>
+
+  <!-- 2 : remonter lentement, avec un palier -->
+  <path d="M212 166 L252 64 L294 64 L300 50" fill="none" stroke="#ffb43b" stroke-width="3.5" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="295,50 305,37 306,54" fill="#ffb43b"/>
+
+  <!-- 3 : en surface, se signaler -->
+  <circle cx="318" cy="25" r="8" fill="#083d40"/>
+  <path d="M325 22 L331 6" stroke="#083d40" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Les numeros des etapes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <circle cx="94" cy="138" r="10" fill="#ffb43b"/>
+    <text x="94" y="142.5" fill="#083d40">1</text>
+    <circle cx="252" cy="122" r="10" fill="#ffb43b"/>
+    <text x="252" y="126.5" fill="#083d40">2</text>
+    <circle cx="336" cy="46" r="10" fill="#ffb43b"/>
+    <text x="336" y="50.5" fill="#083d40">3</text>
+  </g>
+
+  <!-- Les legendes du dessin -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing=".5">
+    <text x="273" y="80" fill="#083d40" text-anchor="middle">PALIER</text>
+    <text x="140" y="228" fill="#ffffff" text-anchor="middle">PERTE DE PALANQUÉE</text>
+  </g>
+
+  <!-- Les reperes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="72" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="90.5">1 · CHERCHER 1 MINUTE</text>
+    <rect x="354" y="112" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="130.5">2 · REMONTER LENTEMENT</text>
+    <rect x="354" y="152" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="170.5">3 · SE SIGNALER EN SURFACE</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

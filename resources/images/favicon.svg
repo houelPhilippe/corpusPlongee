@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Icone du corpus plongee : un masque de plongee sur fond d'eau -->
+  <rect width="64" height="64" rx="14" fill="#0b6466"/>
+  <path d="M0 50 Q8 46 16 50 T32 50 T48 50 T64 50 V64 H0 Z" fill="#083d40" opacity=".55"/>
+  <!-- Bulles -->
+  <circle cx="45" cy="15" r="3.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="52" cy="8" r="2.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <!-- Masque : cadre, deux vitres, pont du nez -->
+  <rect x="7" y="22" width="50" height="26" rx="11" fill="#ffb43b"/>
+  <rect x="12" y="26" width="18" height="17" rx="6" fill="#d9f0f1"/>
+  <rect x="34" y="26" width="18" height="17" rx="6" fill="#d9f0f1"/>
+  <path d="M28 48 Q32 40 36 48 Z" fill="#0b6466"/>
+  <path d="M15 30 L20 28" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+</svg>

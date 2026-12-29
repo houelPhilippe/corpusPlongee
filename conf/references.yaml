@@ -1,0 +1,44 @@
+references:
+- URL: https://plongee-fsgt.org/wp-content/uploads/2026/03/MdM-OW_PA-20-2024-07.pdf
+  author:
+  - literal: Commission Formation – CFA Plongée
+  id: PA20
+  issued: Juillet 2024
+  link-target: _blank
+  publisher: FSGT
+  title: OPEN WATER / PA20  Autonomous Diver  20m    ISO 24801-2 / CMAS*
+  type: report
+- URL: https://plongee-fsgt.org/wp-content/uploads/2022/09/MdM-PE-40-2022-09-1.pdf
+  author:
+  - literal: Commission Formation – CFA Plongée
+  id: PE40
+  issued: Septembre 2022
+  link-target: _blank
+  publisher: FSGT
+  title: PLONGEUR ENCADRE 40M  Supervised Deep Diver 40m
+  type: report
+- URL: https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-AUTONOME-20M-OPEN-WATER.pdf
+  author:
+  - literal: Commission FORMATION PLONGÉE FSGT
+  id: CertificationPA20
+  issued: Septembre 2025
+  link-target: _blank
+  publisher: FSGT
+  title: Livret de certification OPEN WATER - Plongeur Autonome 20m
+  type: report
+- URL: https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-NIVEAU-2.pdf
+  author:
+  - literal: Commission FORMATION PLONGÉE FSGT
+  id: CertificationP2
+  issued: Septembre 2025
+  link-target: _blank
+  publisher: FSGT
+  title: Livret de certification Plongeur Niveau 2
+  type: report
+- URL: https://plongee-fsgt.org/manuels-et-livrets/
+  author:
+  - literal: FSGT
+  container-title: Plongée - FSGT.org
+  id: ManuelsLivrets
+  title: Manuels et livrets
+  type: webpage

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Préparation PA20 (Niveau II)</title>
+  <desc id="d">Deux plongeurs évoluent en binôme, en autonomie, au-dessus de la limite des 20 mètres marquée sur une échelle de profondeur ; un badge indique PA20, Niveau II.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".7" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Un plongeur, de profil, tourne vers la droite -->
+    <g id="plongeur">
+      <path d="M-50 -3 L-76 -15 L-72 3 Z" fill="#083d40"/>
+      <path d="M-50 5 L-77 10 L-67 21 Z" fill="#083d40"/>
+      <path d="M-18 -2 L-52 -4 M-18 5 L-52 6" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+      <rect x="-16" y="-19" width="40" height="11" rx="5.5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+      <rect x="-24" y="-9" width="54" height="19" rx="9.5" fill="#083d40"/>
+      <path d="M18 4 L42 13" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="38" cy="-2" r="10" fill="#083d40"/>
+      <rect x="40" y="-7" width="9" height="7" rx="2" fill="#ffb43b"/>
+    </g>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+  <path d="M0 26 Q25 18 50 26 T100 26 T150 26 T200 26 T250 26 T300 26 T350 26 T400 26 T450 26 T500 26 T550 26 T600 26 V0 H0 Z" fill="#eef8f8"/>
+  <path d="M0 26 Q25 18 50 26 T100 26 T150 26 T200 26 T250 26 T300 26 T350 26 T400 26 T450 26 T500 26 T550 26 T600 26" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600">
+    <!-- Echelle de profondeur : 0 m a la surface, 20 m en bas -->
+    <g stroke="#ffffff" stroke-linecap="round">
+      <path d="M100 30 V196" stroke-width="3" stroke-opacity=".9"/>
+      <path d="M92 30 H108 M95 71.5 H105 M92 113 H108 M95 154.5 H105" stroke-width="2.5" stroke-opacity=".9"/>
+    </g>
+    <g font-size="13" fill="#0b4f52" text-anchor="end">
+      <text x="86" y="43">0 m</text>
+      <text x="86" y="118">10 m</text>
+    </g>
+
+    <!-- La limite des 20 m -->
+    <path d="M92 196 H520" stroke="#ffb43b" stroke-width="3" stroke-dasharray="10 7" stroke-linecap="round"/>
+    <circle cx="100" cy="196" r="6" fill="#ffb43b"/>
+    <text x="86" y="201" font-size="14" fill="#ffffff" text-anchor="end">20 m</text>
+
+    <!-- Le binome, en autonomie, et ses bulles -->
+    <use href="#plongeur" transform="translate(250 118) rotate(-4)"/>
+    <use href="#plongeur" transform="translate(330 158) rotate(-4) scale(.92)"/>
+    <g fill="none" stroke="#ffffff" stroke-width="2" opacity=".9">
+      <circle cx="292" cy="96" r="4"/>
+      <circle cx="286" cy="76" r="5.5"/>
+      <circle cx="295" cy="55" r="3.5"/>
+      <circle cx="368" cy="136" r="3.5"/>
+      <circle cx="374" cy="116" r="5"/>
+      <circle cx="367" cy="96" r="3"/>
+    </g>
+
+    <!-- Le badge du groupe -->
+    <g transform="translate(470 92)">
+      <rect x="-58" y="-48" width="116" height="96" rx="12" fill="#ffffff" stroke="#ffb43b" stroke-width="3"/>
+      <text y="14" font-size="30" fill="#0b6466" text-anchor="middle" letter-spacing="1">PA20</text>
+      <text y="36" font-size="13" fill="#4a5a5f" text-anchor="middle" letter-spacing=".5">NIVEAU II</text>
+      <path d="M-12 -38 l2.6 5.4 l5.9 .8 l-4.3 4.1 l1 5.9 l-5.2 -2.8 l-5.2 2.8 l1 -5.9 l-4.3 -4.1 l5.9 -.8 Z M12 -38 l2.6 5.4 l5.9 .8 l-4.3 4.1 l1 5.9 l-5.2 -2.8 l-5.2 2.8 l1 -5.9 l-4.3 -4.1 l5.9 -.8 Z" fill="#ffb43b"/>
+    </g>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

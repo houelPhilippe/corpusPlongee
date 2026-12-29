@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Le saut droit équipé, en quatre temps</title>
+  <desc id="d">Un plongeur équipé saute d'un bateau, en quatre temps. 1 : au bord, face à l'eau, il vérifie que la zone est libre. 2 : il fait un grand pas en avant, puis rapproche les jambes. 3 : il entre dans l'eau jambes serrées, une main sur le masque et le détendeur, l'autre sur le lest. 4 : en surface, il gonfle son gilet et fait le signe OK. Rappel : sauter seulement quand la zone est libre et que le signal est donné.</desc>
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6f4f4"/>
+    </linearGradient>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fc4c6"/><stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="320" fill="url(#ciel)"/>
+  <!-- L'eau -->
+  <path d="M0 214 Q25 206 50 214 T100 214 T150 214 T200 214 T250 214 T300 214 T350 214 T400 214 T450 214 T500 214 T550 214 T600 214 V320 H0 Z" fill="url(#eau)"/>
+  <!-- Le bateau -->
+  <path d="M0 182 H196 L182 236 H0 Z" fill="#ffffff" stroke="#083d40" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M0 200 H191" stroke="#ffb43b" stroke-width="4"/>
+
+  <!-- 1. Au bord -->
+  <g transform="translate(70 182)">
+    <rect x="-23" y="-74" width="13" height="38" rx="5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <path d="M-3 -38 L-4 0 M3 -38 L4 0" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-3 -4 L26 -2 L26 4 L-3 3 Z" fill="#083d40" transform="translate(-4 0) rotate(0)"/><path d="M-3 -4 L26 -2 L26 4 L-3 3 Z" fill="#083d40" transform="translate(4 1) rotate(0)"/>
+    <rect x="-10" y="-72" width="20" height="36" rx="7" fill="#083d40"/>
+    <path d="M-10 -66 H10 M-10 -44 H10" stroke="#ffb43b" stroke-width="3"/>
+    <circle cx="2" cy="-82" r="10" fill="#083d40"/>
+    <rect x="7" y="-88" width="8" height="7" rx="2" fill="#ffb43b"/>
+    <path d="M4 -66 L14 -78" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="14" cy="-79" r="3.5" fill="#4a5a5f"/>
+    <path d="M2 -62 L12 -50 L8 -40" fill="none" stroke="#083d40" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- 2. Le grand pas -->
+  <g transform="translate(166 182)">
+    <rect x="-23" y="-74" width="13" height="38" rx="5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <path d="M-3 -38 L-4 0" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+    <path d="M3 -38 L28 -20" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-3 -4 L26 -2 L26 4 L-3 3 Z" fill="#083d40" transform="translate(-4 0) rotate(0)"/><path d="M-3 -4 L26 -2 L26 4 L-3 3 Z" fill="#083d40" transform="translate(28 -20) rotate(20)"/>
+    <rect x="-10" y="-72" width="20" height="36" rx="7" fill="#083d40"/>
+    <path d="M-10 -66 H10 M-10 -44 H10" stroke="#ffb43b" stroke-width="3"/>
+    <circle cx="2" cy="-82" r="10" fill="#083d40"/>
+    <rect x="7" y="-88" width="8" height="7" rx="2" fill="#ffb43b"/>
+    <path d="M4 -66 L14 -78" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="14" cy="-79" r="3.5" fill="#4a5a5f"/>
+    <path d="M2 -62 L12 -50 L8 -40" fill="none" stroke="#083d40" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- 3. L'entree, jambes serrees -->
+  <g transform="translate(300 196)">
+    <rect x="-23" y="-74" width="13" height="38" rx="5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <path d="M-2 -38 L-1 0 M2 -38 L3 0" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-3 -4 L26 -2 L26 4 L-3 3 Z" fill="#083d40" transform="translate(-1 2) rotate(25)"/><path d="M-3 -4 L26 -2 L26 4 L-3 3 Z" fill="#083d40" transform="translate(3 2) rotate(35)"/>
+    <rect x="-10" y="-72" width="20" height="36" rx="7" fill="#083d40"/>
+    <path d="M-10 -66 H10 M-10 -44 H10" stroke="#ffb43b" stroke-width="3"/>
+    <circle cx="2" cy="-82" r="10" fill="#083d40"/>
+    <rect x="7" y="-88" width="8" height="7" rx="2" fill="#ffb43b"/>
+    <path d="M4 -66 L14 -78" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="14" cy="-79" r="3.5" fill="#4a5a5f"/>
+    <path d="M2 -62 L12 -50 L8 -40" fill="none" stroke="#083d40" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g stroke="#0b6466" stroke-width="2" stroke-linecap="round" stroke-opacity=".6">
+    <path d="M278 88 V70 M290 82 V60 M312 82 V64"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+    <path d="M272 214 Q266 202 260 206 M330 214 Q336 202 342 206"/>
+  </g>
+
+  <!-- 4. En surface : gilet gonfle, OK -->
+  <g transform="translate(470 214)">
+    <rect x="-28" y="-14" width="13" height="30" rx="5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+    <rect x="-13" y="-12" width="26" height="34" rx="9" fill="#083d40"/>
+    <ellipse cx="0" cy="-10" rx="16" ry="6" fill="#ffb43b" stroke="#083d40" stroke-width="2"/>
+    <circle cx="0" cy="-26" r="10" fill="#083d40"/>
+    <rect x="5" y="-32" width="8" height="7" rx="2" fill="#ffb43b"/>
+    <path d="M-8 -16 Q-22 -46 -2 -50 Q14 -50 6 -36" fill="none" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M0 214 Q25 206 50 214 T100 214 T150 214 T200 214 T250 214 T300 214 T350 214 T400 214 T450 214 T500 214 T550 214 T600 214" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="2"/>
+  <text x="70" y="20" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#083d40">1. AU BORD</text>
+  <text x="70" y="36" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">face à l'eau,</text>
+  <text x="70" y="50" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">zone libre</text>
+  <text x="180" y="20" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#083d40">2. GRAND PAS</text>
+  <text x="180" y="36" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">en avant, puis</text>
+  <text x="180" y="50" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">jambes rapprochées</text>
+  <text x="316" y="20" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#083d40">3. JAMBES SERRÉES</text>
+  <text x="316" y="36" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">une main : masque</text>
+  <text x="316" y="50" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">et détendeur ;</text>
+  <text x="316" y="64" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">l'autre : le lest</text>
+  <text x="470" y="20" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#083d40">4. EN SURFACE</text>
+  <text x="470" y="36" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">gilet gonflé,</text>
+  <text x="470" y="50" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#0b6466">signe OK</text>
+  <rect x="80" y="280" width="440" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+  <text x="300" y="297" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0b6466">JE SAUTE QUAND LA ZONE EST LIBRE ET LE SIGNAL DONNÉ</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2NTZkMDU1Ny05ZmZhLTRiZmItODcyMi1hZDdhOTliMTFmNWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOcjIkqaVsigzkycq18Ha+IAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1OTY2NWM1Ny1kYmZhLTRmMTctYTA5OS1mYThjYjEwYzJkMDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWlafSLuKRizvkPq9O5GS8AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnEFHDsGkOrpk7VBbr5oDebiHyRkXY8+IzE0DnqpUphmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG4cch/cj/YUmyyGYhkR+dkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDzQo3bnFZmHGDnAw4VI6VnDix+jDTdgYNHaYgYyTX75ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSGMZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjY1NmQwNTU3LTlmZmEtNGJmYi04NzIyLWFkN2E5OWIxMWY1ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIyNTM1OTc3LTMyODUtNGJhNy1iNjgzLTI2ZDBkNDgzNmRiYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCcQUcOwaQ6umTtUFuvmgN5uIfJGRdjz4jMTQOeqlSmGaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggW9xFzYrwY/l2WJySCBwl31c5eveqpqFKoo2dIHEQfVyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfn1uQUuwnK6uSRRBIioIRztgtP+NHTxs8Wr3cZUpn2F0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBiAbH1NhLjb84aKDD20GsrTFvR4rJAD2D7EpLhd0qlsKqSwJLpcOYfPfa/y1KL6XV2Yq+DKQVPrDAdV8Bq9600=</c2pa:manifest></metadata></svg>

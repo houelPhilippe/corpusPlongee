@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Octopus de plongée</title>
+  <desc id="d">Un octopus, deuxième étage de secours du détendeur, jaune pour être vu de loin. Ses parties sont légendées : le bouton de purge sur la face avant, l'embout que l'on met en bouche, la soupape d'expiration en dessous, et le flexible jaune, plus long que celui du deuxième étage principal.</desc>
+
+  <!-- Le flexible : un contour fonce sous le jaune -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M124 116 C88 116 64 150 72 190 S90 240 58 252" stroke="#083d40" stroke-width="13"/>
+    <path d="M124 116 C88 116 64 150 72 190 S90 240 58 252" stroke="#ffb43b" stroke-width="8"/>
+  </g>
+
+  <!-- L'embout, derriere le boitier -->
+  <g stroke="#083d40" stroke-width="2" stroke-linejoin="round">
+    <rect x="214" y="108" width="56" height="30" rx="8" fill="#4a5a5f"/>
+    <rect x="262" y="98" width="16" height="50" rx="7" fill="#083d40"/>
+  </g>
+
+  <!-- Le boitier -->
+  <g stroke="#083d40" stroke-linejoin="round">
+    <rect x="112" y="106" width="16" height="20" rx="3" fill="#c9d3d5" stroke-width="2"/>
+    <!-- Soupape d'expiration (moustaches), sous le boitier -->
+    <path d="M136 146 Q124 200 180 200 Q236 200 224 146 Z" fill="#083d40" stroke-width="2"/>
+    <circle cx="180" cy="115" r="58" fill="#ffb43b" stroke-width="2.5"/>
+    <!-- Bouton de purge -->
+    <circle cx="180" cy="110" r="36" fill="#ffe2a8" stroke-width="2"/>
+    <circle cx="180" cy="110" r="25" fill="none" stroke="#0b6466" stroke-width="1.6"/>
+    <circle cx="180" cy="110" r="9" fill="#ffb43b" stroke-width="1.6"/>
+  </g>
+
+  <!-- Les fils de legende -->
+  <g fill="none" stroke="#083d40" stroke-width="2">
+    <path d="M204 92 L330 40 H354"/>
+    <path d="M278 123 L330 95 H354"/>
+    <path d="M224 186 L330 150 H354"/>
+    <path d="M80 214 H326 L340 205 H354"/>
+  </g>
+  <g fill="#ffffff" stroke="#083d40" stroke-width="1.5">
+    <circle cx="204" cy="92" r="3.5"/>
+    <circle cx="278" cy="123" r="3.5"/>
+    <circle cx="224" cy="186" r="3.5"/>
+    <circle cx="80" cy="214" r="3.5"/>
+  </g>
+
+  <!-- Les legendes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="26" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="44.5">BOUTON DE PURGE</text>
+    <rect x="354" y="81" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="99.5">EMBOUT</text>
+    <rect x="354" y="136" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="154.5">SOUPAPE D'EXPIRATION</text>
+    <rect x="354" y="191" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="209.5">FLEXIBLE LONG, JAUNE</text>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Désaturation : azote, courbe de sécurité, vitesse et paliers</title>
+  <desc id="d">Le profil d'une plongée sans palier obligatoire : descente jusqu'à 20 m, temps au fond où l'azote se dissout, remontée lente, palier de sécurité à 3 m, puis arrivée en surface. Des bulles d'azote s'accumulent au fond et s'éliminent pendant la remontée. À droite, trois repères : rester dans la courbe, remonter lentement, palier de sécurité.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".4" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- L'eau, la lumiere de surface, la surface -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22 V0 H0 Z" fill="#eef8f8"/>
+  <path d="M0 22 Q25 14 50 22 T100 22 T150 22 T200 22 T250 22 T300 22 T350 22 T400 22 T450 22 T500 22 T550 22 T600 22" fill="none" stroke="#0b6466" stroke-opacity=".35" stroke-width="2"/>
+
+  <!-- Echelle de profondeur -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="end">
+    <path d="M82 40 V182" stroke="#083d40" stroke-opacity=".45" stroke-width="1.5"/>
+    <text x="76" y="44" fill="#0b6466">0 m</text>
+    <text x="76" y="68" fill="#0b6466">3 m</text>
+    <text x="76" y="186" fill="#ffffff">20 m</text>
+  </g>
+  <path d="M82 61 H340" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M82 180 H340" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- Azote dissous au fond (saturation) -->
+  <g fill="#ffb43b" opacity=".9">
+    <circle cx="132" cy="168" r="3"/><circle cx="146" cy="160" r="2.5"/><circle cx="160" cy="170" r="3"/>
+    <circle cx="174" cy="158" r="2.5"/><circle cx="188" cy="167" r="3"/><circle cx="202" cy="160" r="2.5"/>
+    <circle cx="214" cy="170" r="3"/><circle cx="152" cy="150" r="2"/><circle cx="194" cy="150" r="2"/>
+  </g>
+  <!-- Azote qui s'elimine a la remontee (desaturation) -->
+  <g fill="none" stroke="#ffffff" stroke-width="1.8">
+    <circle cx="262" cy="140" r="2.5"/><circle cx="272" cy="118" r="3"/><circle cx="282" cy="96" r="2.5"/>
+    <circle cx="296" cy="76" r="3"/><circle cx="312" cy="50" r="2.5"/>
+  </g>
+
+  <!-- Le profil de plongee -->
+  <path d="M92 40 L122 180 L226 180 L276 61 L312 61 L326 40" fill="none" stroke="#ffb43b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Les etapes du profil -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing=".5">
+    <text x="174" y="198" fill="#ffffff" text-anchor="middle">FOND : L'AZOTE SE DISSOUT</text>
+    <text x="236" y="112" fill="#083d40" text-anchor="end">REMONTÉE</text>
+    <text x="236" y="125" fill="#083d40" text-anchor="end">LENTE</text>
+    <text x="294" y="80" fill="#083d40" text-anchor="middle">PALIER</text>
+  </g>
+
+  <!-- Les reperes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11.5" fill="#0b6466" text-anchor="middle">
+    <rect x="356" y="64" width="174" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="443" y="83">RESTER DANS LA COURBE</text>
+    <rect x="356" y="104" width="174" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="443" y="123">REMONTER LENTEMENT</text>
+    <rect x="356" y="144" width="174" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="443" y="163">PALIER ENTRE 6 ET 3 m</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

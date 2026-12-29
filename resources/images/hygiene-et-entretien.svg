@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Matériel du plongeur : hygiène et entretien</title>
+  <desc id="d">Sous une rampe de rinçage, de l'eau douce coule sur une combinaison suspendue à un cintre et sur un détendeur dont le premier étage porte son bouchon, marqué en orange. À droite, quatre repères : rincer à l'eau douce, bouchon en place, sécher à l'ombre, désinfecter les embouts.</desc>
+  <defs>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0f1"/>
+      <stop offset=".45" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <radialGradient id="lumiere" cx=".4" cy="0" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Le fond de l'image -->
+  <rect width="600" height="260" fill="url(#eau)"/>
+  <rect width="600" height="260" fill="url(#lumiere)"/>
+
+  <!-- La rampe de rincage -->
+  <path d="M84 28 H322" stroke="#4a5a5f" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#4a5a5f">
+    <rect x="114" y="30" width="8" height="6" rx="2"/><rect x="164" y="30" width="8" height="6" rx="2"/>
+    <rect x="234" y="30" width="8" height="6" rx="2"/><rect x="284" y="30" width="8" height="6" rx="2"/>
+  </g>
+  <!-- L'eau douce qui coule -->
+  <g stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+    <path d="M112 42 V50 M118 46 V56 M124 42 V50"/>
+    <path d="M162 42 V50 M168 46 V56 M174 42 V50"/>
+    <path d="M232 42 V50 M238 46 V56 M244 42 V50"/>
+    <path d="M282 42 V50 M288 46 V56 M294 42 V50"/>
+  </g>
+
+  <!-- La combinaison sur son cintre -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 64 V56 Q140 48 146 48 Q152 48 152 54" fill="none" stroke="#4a5a5f" stroke-width="3"/>
+    <path d="M104 78 L140 64 L176 78" fill="none" stroke="#4a5a5f" stroke-width="4"/>
+    <path d="M128 70 Q140 78 152 70 L172 78 L188 130 L176 134 L162 100 L162 178 L149 178 L142 132 L138 132 L131 178 L118 178 L118 100 L104 134 L92 130 L108 78 Z" fill="#083d40"/>
+    <path d="M140 76 V120" stroke="#ffb43b" stroke-width="2" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- Le detendeur, bouchon en place -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M251 124 C252 170 292 182 298 162" fill="none" stroke="#083d40" stroke-width="5"/>
+    <rect x="238" y="94" width="26" height="32" rx="6" fill="#4a5a5f" stroke="#083d40" stroke-width="2"/>
+    <rect x="226" y="102" width="13" height="16" rx="3" fill="#ffb43b" stroke="#083d40" stroke-width="1.5"/>
+    <circle cx="304" cy="152" r="14" fill="#4a5a5f" stroke="#083d40" stroke-width="2"/>
+    <rect x="314" y="146" width="12" height="10" rx="3" fill="#083d40"/>
+  </g>
+
+  <!-- Les legendes du dessin -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing=".5">
+    <text x="232" y="88" fill="#083d40" text-anchor="middle">BOUCHON</text>
+    <text x="140" y="198" fill="#ffffff" text-anchor="middle">COMBINAISON</text>
+    <text x="276" y="198" fill="#ffffff" text-anchor="middle">DÉTENDEUR</text>
+  </g>
+
+  <!-- Les reperes -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="11" fill="#0b6466" text-anchor="middle">
+    <rect x="354" y="46" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="64.5">RINCER À L'EAU DOUCE</text>
+    <rect x="354" y="86" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="104.5">BOUCHON EN PLACE</text>
+    <rect x="354" y="126" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="144.5">SÉCHER À L'OMBRE</text>
+    <rect x="354" y="166" width="176" height="28" rx="14" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/>
+    <text x="442" y="184.5">DÉSINFECTER LES EMBOUTS</text>
+  </g>
+
+  <!-- Le sol -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>

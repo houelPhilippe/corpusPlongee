@@ -1,0 +1,170 @@
+# =====================================================================
+#  Bibliotheque de documents affichee dans la colonne de gauche.
+#
+#  Passe a Pandoc via  --metadata-file=conf/bibliotheque.yaml
+#  Fichier partage par TOUS les documents ; le document courant est
+#  surligne automatiquement (comparaison du nom de fichier HTML).
+#
+#  ARBORESCENCE cible :
+#     index.html                      (racine)
+#     filesLOT01/ *.html
+#     filesLOT02/ *.html
+#     ...
+#
+#  Chaque page de document se trouve donc UN niveau sous la racine.
+#  library-basedir = "../"  remonte du dossier du LOT vers la racine,
+#  et chaque "href" porte son propre dossier de LOT. Un lien devient
+#  ainsi "../filesLOT01/xxx.html", valide depuis n'importe quelle page.
+#
+#  Pour ajouter un document : ajouter { title, href } dans le bon groupe,
+#  href = "filesLOTxx/NOM_DU_FICHIER.html".
+# =====================================================================
+
+# ---------------------------------------------------------------------
+#  Nom de la collection, affiche dans la barre du haut et l'onglet du
+#  navigateur de la page d'accueil (index.html).
+# ---------------------------------------------------------------------
+collection: "Corpus plongée"
+
+# ---------------------------------------------------------------------
+#  Version de la documentation, affichee entre parentheses apres le
+#  nom de la collection dans l'en-tete de toutes les pages
+#  (documents + portail d'accueil).
+#  Laisser vide ou supprimer la ligne pour ne rien afficher.
+# ---------------------------------------------------------------------
+version: "1.0.0"
+
+library-basedir: "../"
+
+# ---------------------------------------------------------------------
+#  La page d'accueil (index.html) affiche d'abord UNE vignette par lot ;
+#  un clic ouvre la sous-page du lot avec les vignettes de ses documents.
+#  Deux cles OPTIONNELLES personnalisent la vignette d'un lot, a poser a
+#  cote de « label » :
+#     photo:       image de la vignette du lot
+#                  (par defaut : la photo du 1er document du lot)
+#     description: texte de la vignette du lot
+#                  (par defaut : les titres des 3 premiers documents)
+# ---------------------------------------------------------------------
+library:
+  - label: "Préparation PA20 (Niveau II)"
+    description: "Les fiches pour devenir plongeur autonome à 20 m (PA20). C'est la première étape du niveau 2 FSGT, avant le PE40. Le parcours suit l'ordre du livret P2 : compétences de surface, savoir-faire en piscine puis en milieu naturel, et théorie."
+    photo: "resources/images/groupe-preparation-pa20.svg" 
+    items:
+      - title: "compétences à acquérir - **Niveau 2 (PA20) FSGT**"
+        href: "niveau2/00-niveau2-fsgt-competences-chronologie.html"
+        abstarct: "Ce document donne le parcours complet du niveau 2 FSGT (CMAS 2 étoiles), dans l'ordre du livret P2 de septembre 2025. On commence par le PA20, plongeur autonome à 20 m : surface, savoir-faire en piscine puis en milieu naturel, théorie. On continue avec le PE40, plongeur encadré à 40 m. Il précise aussi les conditions d'accès et de délivrance du brevet, et se termine par un glossaire des sigles."
+        photo: "resources/images/competences-dans-l-ordre.svg"
+      - title: "compétence 01 du niveau II FSGT - **Connaître l'équipement**"
+        href: "niveau2/01-equipement-a-connaitre-niveau2-fsgt.html"
+        abstarct: "Première compétence du module Surface du PA20, reprise dans le PE40. Le plongeur autonome doit connaître son matériel et savoir le monter et le démonter seul : bloc, détendeur et octopus, gilet, lestage, instruments. Il doit aussi vérifier son équipement et celui de ses équipiers avant la plongée, le ranger à bord et l'entretenir. La fiche distingue ce que demande la FSGT des repères généraux ajoutés pour la pratique."
+        photo: "resources/images/connaitre-l-equipement.svg"
+      - title: "compétence 02 du niveau II FSGT - **Se mettre à l'eau et sortir**"
+        href: "niveau2/02-se-mettre-a-leau-et-sortir-niveau2-fsgt.html"
+        abstarct: "Deuxième compétence du module Surface du PA20, reprise dans le PE40. Le plongeur entre dans l'eau et en sort sans appréhension et sans risque : saut droit et bascule arrière équipés, flottabilité contrôlée au gilet en surface, procédures de sortie. Il adapte sa technique au bateau et aux conditions, et veille à la sécurité du groupe. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/se-mettre-a-l-eau-et-sortir.svg"
+      - title: "compétence 03 du niveau II FSGT - **Maîtriser les techniques d'immersion**"
+        href: "niveau2/03-maitriser-techniques-immersion-niveau2-fsgt.html"
+        abstarct: "Troisième compétence du module Surface du PA20, reprise à l'identique dans le PE40. Le plongeur s'immerge capelé avec aisance, sans s'essouffler en surface : canard, phoque avec expiration contrôlée, purges du gilet, compensation des oreilles et du masque. Il le fait avec un lestage normal, qui permet de tenir le palier à 3 m. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/techniques-d-immersion.svg"
+      - title: "compétence 04 du niveau II FSGT - **Se déplacer en capelé**"
+        href: "niveau2/04-se-deplacer-en-capele-niveau2-fsgt.html"
+        abstarct: "Quatrième et dernière compétence du module Surface du PA20, reprise dans le PE40. Le plongeur palme efficacement, sans chercher la performance : en immersion, il suit sa palanquée sans s'essouffler ; en surface, il revient au bateau avec le groupe, bloc ouvert et tuba en bouche, sur environ 100 m (250 m au PE40). La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/se-deplacer-en-capele.svg"
+      - title: " compétence 05 du niveau 2 FSGT — **Lâcher et reprendre l'embout (LRE)**"
+        href: "niveau2/05-lacher-et-reprendre-l-embout-niveau2-fsgt.html"
+        abstarct: "Première compétence du module Savoir-faire fondamentaux (EAR) du PA20, reprise dans le PE40 vers 35 m. Sur un fond de 6 m maximum, le plongeur lâche son embout sans perdre le contrôle, expire au moins 5 secondes, puis reprend son détendeur de deux façons : en le vidant par expiration ou avec la purge. Elle prévient la remontée incontrôlée et prépare la panne d'air. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/lacher-et-reprendre-l-embout.svg"
+      - title: "compétence 06 du niveau 2 FSGT — **Remonter en expirant, embout en bouche (REEB)**"
+        href: "niveau2/06-remonter-en-expirant-embout-en-bouche-niveau2-fsgt.html"
+        abstarct: "Deuxième compétence du module Savoir-faire fondamentaux (EAR) du PA20. Sur un fond de 6 m maximum, gilet vide, le plongeur remonte de 3 à 5 m en expirant pendant toute la remontée, embout en bouche, pour installer le réflexe qui prévient la surpression pulmonaire. Ce réflexe sert ensuite au poumon-ballast, au gilet, au vidage de masque, à la panne d'air et à la remontée contrôlée. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/remonter-en-expirant.svg"
+      - title: "compétence 07 du niveau 2 FSGT — **Gérer sa flottabilité avec le poumon-ballast**"
+        href: "niveau2/07-gerer-sa-flottabilite-poumon-ballast-niveau2-fsgt.html"
+        abstarct: "Troisième compétence du module Savoir-faire fondamentaux (EAR) du PA20. Sur un fond de 6 m maximum, le plongeur fait varier son niveau d'immersion avec les poumons seuls : il monte en inspirant, descend en expirant, et garde son équilibre en pleine eau. Cette compétence affine le lestage, prépare le palier et le déplacement en palanquée, et complète la stabilisation au gilet. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/poumon-ballast.svg"
+      - title: "compétence 8a du niveau 2 FSGT — **Gérer sa flottabilité avec le gilet, en EAR**"
+        href: "niveau2/08a-gerer-sa-flottabilite-gilet-ear-niveau2-fsgt.html"
+        abstarct: "Quatrième compétence du module Savoir-faire fondamentaux (EAR) du PA20, prolongée par la 8b en milieu naturel entre 12 et 18 m. Sur un fond de 6 m maximum, le plongeur se stabilise en pleine eau avec son gilet, utilise l'inflateur et les purges au bon moment et en bonne quantité, purge à la remontée et contrôle sa flottabilité en surface. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/gilet-en-ear.svg"
+      - title: "compétence 8b du niveau 2 FSGT — **Gérer sa flottabilité avec le gilet, en évolution**"
+        href: "niveau2/08b-gerer-sa-flottabilite-gilet-en-evolution-niveau2-fsgt.html"
+        abstarct: "Première compétence du module Évolution (EAO) du PA20 : le travail de la 8a repris en milieu naturel, entre 12 et 18 m. Gonfler par petites pressions à la descente, évoluer à plat avec la palanquée en affinant au poumon-ballast, purger quand la bouteille s'allège et pendant la remontée sans faire du gilet un moteur, tenir le palier gilet presque vide. La fiche distingue ce que demande la FSGT des repères généraux ajoutés pour la pratique."
+        photo: "resources/images/gilet-en-evolution.svg"
+      - title: "compétence 9a du niveau 2 FSGT — **Vider son masque après retrait (VDM), en EAR**"
+        href: "niveau2/09a-vider-son-masque-apres-retrait-ear-niveau2-fsgt.html"
+        abstarct: "Cinquième compétence du module Savoir-faire fondamentaux (EAR) du PA20, prolongée par la 9b en milieu naturel et reprise au PE40 vers 35 m. Au signe du moniteur, le plongeur retire son masque, respire calmement par la bouche, puis le remet et le vide entièrement, sans perdre le contrôle ni remonter. La fiche signale l'écart de profondeur de la 9b entre le manuel et les livrets, distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/vidage-de-masque.svg"
+      - title: "compétence 9b du niveau 2 FSGT — **Vider son masque en évolution, après un remplissage sans retrait**"
+        href: "niveau2/09b-vider-son-masque-en-evolution-sans-retrait-niveau2-fsgt.html"
+        abstarct: "Deuxième compétence du module Évolution (EAO) du PA20 : le vidage de masque de la 9a repris en milieu naturel, en nageant avec la palanquée, après un remplissage sans retrait. Continuer à respirer, ralentir sans s'arrêter, appuyer sur le haut du masque, souffler par le nez et garder son niveau. La fiche signale que le manuel (12 à 18 m) et les livrets (4 à 12 m) ne donnent pas la même zone, et distingue ce que demande la FSGT des repères généraux."
+        photo: "resources/images/vidage-de-masque-en-evolution.svg"
+      - title: "compétence 10a du niveau 2 FSGT — **Interpréter les signes conventionnels, en EAR**"
+        href: "niveau2/10a-interpreter-les-signes-conventionnels-ear-niveau2-fsgt.html"
+        abstarct: "Sixième compétence du module Savoir-faire fondamentaux (EAR) du PA20, prolongée par la 10b en évolution. Le plongeur connaît les douze signes listés par le manuel (OK, froid, panne d'air, essoufflement, réserve, mi-pression, monter, descendre…), informe son moniteur d'un problème et répond à ses questions ; seule la panne d'air demande d'agir tout de suite. La fiche distingue ce que demande la FSGT des repères généraux sur les gestes, et se termine par un auto-test."
+        photo: "resources/images/signes-conventionnels.svg"
+      - title: "compétence 10b du niveau 2 FSGT — **Interpréter les signes conventionnels, en évolution**"
+        href: "niveau2/10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.html"
+        abstarct: "Troisième compétence du module Évolution (EAO) du PA20 : les signes de la 10a repris en milieu naturel, en nageant avec la palanquée. Attirer l'attention, faire son signe devant le masque de l'équipier, attendre la réponse, lire son manomètre avant de répondre, signaler sans attendre la mi-pression ou le froid. Avec les signes à la lampe et en surface. La fiche distingue ce que demande la FSGT des repères généraux."
+        photo: "resources/images/signes-en-evolution.svg"
+      - title: "compétence 11 du niveau 2 FSGT — **Récupérer son détendeur en immersion**"
+        href: "niveau2/11-recuperer-son-detendeur-niveau2-fsgt.html"
+        abstarct: "Septième compétence du module Savoir-faire fondamentaux (EAR) du PA20, nouvelle depuis le manuel de 2024. Sur un fond de 6 m maximum, le plongeur qui a perdu son détendeur reste calme, expire en continu et le retrouve par deux techniques : en suivant le tuyau depuis le premier étage, ou en balayant le bras de la cuisse vers l'arrière, corps incliné à droite. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/recuperer-son-detendeur.svg"
+      - title: "compétence 12 du niveau 2 FSGT — **Utiliser une source d'air de secours, en receveur**"
+        href: "niveau2/12-utiliser-une-source-d-air-de-secours-receveur-niveau2-fsgt.html"
+        abstarct: "Huitième compétence du module Savoir-faire fondamentaux (EAR) du PA20, reprise au PE40 vers 35 m. Le plongeur en panne d'air fait le signe, rejoint son équipier après une courte apnée en expirant, prend son détendeur de secours avec calme et évolue avec lui à l'horizontale, en gardant son propre détendeur en main. Sur un fond de 6 m maximum. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/source-d-air-de-secours-receveur.svg"
+      - title: "compétence 13 du niveau 2 FSGT — **Utiliser une source d'air de secours, en donneur**"
+        href: "niveau2/13-utiliser-une-source-d-air-de-secours-donneur-niveau2-fsgt.html"
+        abstarct: "Neuvième compétence du module Savoir-faire fondamentaux (EAR) du PA20, reprise au PE40 vers 35 m. Le plongeur voit le signe panne d'air de son coéquipier, intervient vite, lui présente son octopus, le rassure et le conduit à l'horizontale jusqu'au moniteur. Sur un fond de 6 m maximum. La fiche distingue ce que demande la FSGT des repères généraux, et se termine par un auto-test."
+        photo: "resources/images/source-d-air-de-secours-donneur.svg"
+      - title: "compétence 14 du niveau 2 FSGT — **Remonter à la surface à vitesse contrôlée**"
+        href: "niveau2/14-remonter-a-vitesse-controlee-niveau2-fsgt.html"
+        abstarct: "Quatrième compétence du module Évolution (EAO) du PA20, reprise dans le PE40 pour l'espace 0-40 m. Remonter seul d'une vingtaine de mètres, sans instrument, à une vitesse lente et régulière : palmer sans faire du gilet un moteur, expirer, purger, ne pas dépasser ses petites bulles, s'arrêter à 3 m, faire un tour d'horizon et approcher lentement la surface. La fiche distingue ce que demande la FSGT des repères généraux."
+        photo: "resources/images/remontee-vitesse-controlee.svg"
+      - title: "compétence 15 du niveau 2 FSGT — **Assister un plongeur en difficulté et le remonter**"
+        href: "niveau2/15-assister-un-plongeur-en-difficulte-niveau2-fsgt.html"
+        abstarct: "Cinquième compétence du module Évolution (EAO) du PA20 : prendre en charge un équipier en difficulté (essoufflement, malaise, crampe, panne d'air…) et le ramener en surface depuis la zone des 18 m. Intervenir vite sans prise de profondeur, le tenir face à face, le rassurer, partir au gilet, remonter à vitesse contrôlée avec un arrêt à 3 m, puis se signaler en surface. La fiche distingue ce que demande la FSGT des repères généraux."
+        photo: "resources/images/assister-un-plongeur.svg"
+      - title: "compétence 16 du niveau 2 FSGT — **Planifier, organiser et évoluer de façon autonome**"
+        href: "niveau2/16-planifier-organiser-evoluer-en-autonomie-niveau2-fsgt.html"
+        abstarct: "Dernière compétence du module Évolution (EAO) du PA20, la synthèse de l'autonomie jusqu'à 20 m. Préparer la plongée dans le cadre fixé par le directeur de plongée, mener le briefing, vérifier le matériel, évoluer en surveillant ses équipiers et ses paramètres, s'orienter au compas, tenir le palier entre 6 et 3 m avec un parachute, puis débriefer et noter la plongée. La fiche distingue ce que demande la FSGT des repères généraux."
+        photo: "resources/images/planifier-evoluer-en-autonomie.svg"
+      - title: "thème 17 du niveau 2 FSGT — **Pression, compressibilité des gaz, sons et lumière**"
+        href: "niveau2/17-pression-compressibilite-sons-lumiere-niveau2-fsgt.html"
+        abstarct: "Premier thème du module Théorie du PA20, à comprendre avant la première plongée en milieu naturel. Pression atmosphérique, hydrostatique et absolue (+1 bar tous les 10 m), compressibilité des gaz et loi de Mariotte, avec leurs conséquences : oreilles et masque, surpression pulmonaire, gilet, consommation d'air. Puis les sons, qui vont 4 fois plus vite dans l'eau, et la lumière, absorbée couleur par couleur et déformée par le masque. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/pression-et-volume.svg"
+      - title: "thème 18 du niveau 2 FSGT — **Barotraumatismes (masque, oreilles, sinus, dents, surpression pulmonaire)**"
+        href: "niveau2/18-barotraumatismes-niveau2-fsgt.html"
+        abstarct: "Deuxième thème du module Théorie du PA20, à comprendre avant la première plongée en milieu naturel. Pour le placage de masque, les oreilles, les sinus, les dents et la surpression pulmonaire : le mécanisme, les symptômes, la conduite à tenir et la prévention. Compenser tôt et sans forcer, souffler dans son masque, ne pas plonger enrhumé, ne jamais bloquer sa respiration en remontant. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/barotraumatismes.svg"
+      - title: "thème 19 du niveau 2 FSGT — **Flottabilité (poussée d'Archimède, poids apparent)**"
+        href: "niveau2/19-flottabilite-archimede-poids-apparent-niveau2-fsgt.html"
+        abstarct: "Troisième thème du module Théorie du PA20, la théorie des compétences 7, 8a et 8b sur la flottabilité. Le principe d'Archimède, le poids apparent (poids réel moins poussée) et ses trois cas : on coule, on est en équilibre, on flotte. Ce qui change le volume (poumons, gilet, combinaison) et le poids (lest, air de la bouteille), et comment bien se lester pour tenir le palier à 3 m. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/flottabilite.svg"
+      - title: "thème 20 du niveau 2 FSGT — **Désaturation (azote, courbe de sécurité, vitesse et paliers, tables et ordinateurs)**"
+        href: "niveau2/20-desaturation-niveau2-fsgt.html"
+        abstarct: "Quatrième thème du module Théorie du PA20, la théorie de la remontée contrôlée et des procédures de désaturation. Comment l'azote se dissout au fond et s'élimine à la remontée, ce qu'est la courbe de sécurité, pourquoi remonter lentement et faire un palier de sécurité entre 6 et 3 m, et comment s'aider des tables et de l'ordinateur pour plonger, comme l'exige le PA20, sans palier obligatoire. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/desaturation.svg"
+      - title: "thème 21 du niveau 2 FSGT — **Prévention des risques**"
+        href: "niveau2/21-prevention-des-risques-niveau2-fsgt.html"
+        abstarct: "Cinquième thème du module Théorie du PA20 : prévenir l'essoufflement, le froid, les piqûres, l'accident de désaturation, le stress et les effets des médicaments, des drogues et de l'alcool, avec des notions élémentaires sur la narcose, l'hypercapnie et l'intoxication à l'oxygène. Pour chaque risque, ses signes, la conduite à tenir et la prévention. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/prevention-des-risques.svg"
+      - title: "thème 22 du niveau 2 FSGT — **Déroulement d'une plongée d'exploration et perte de palanquée**"
+        href: "niveau2/22-deroulement-plongee-exploration-perte-de-palanquee-niveau2-fsgt.html"
+        abstarct: "Sixième thème du module Théorie du PA20, la théorie de la compétence 16. Les étapes d'une plongée d'exploration : préparation et briefing, mise à l'eau, descente, position et déplacement en palanquée, remontée et actions après la plongée. Et la procédure à décider au briefing en cas de perte de palanquée : chercher environ une minute, remonter lentement avec un palier, se signaler en surface. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/deroulement-plongee-exploration.svg"
+      - title: "thème 23 du niveau 2 FSGT — **Matériel du plongeur : hygiène et entretien**"
+        href: "niveau2/23-materiel-du-plongeur-hygiene-entretien-niveau2-fsgt.html"
+        abstarct: "Septième thème du module Théorie du PA20, la théorie de l'entretien courant et des règles d'hygiène de la compétence 1. Les ennemis du matériel (sel, sable, soleil, chaleur, chlore), le rinçage à l'eau douce, l'entretien du détendeur, du gilet, de la combinaison, de la bouteille et des instruments, la désinfection du matériel partagé, le rangement et le transport. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/hygiene-et-entretien.svg"
+      - title: "thème 24 du niveau 2 FSGT — **Prérogatives du niveau et documents à fournir**"
+        href: "niveau2/24-prerogatives-et-documents-niveau2-fsgt.html"
+        abstarct: "Huitième thème du module Théorie du PA20, repris dans le PE40. Ce que permettent le PA20 (autonome jusqu'à 20 m), le PE40 (encadré jusqu'à 40 m) et le Plongeur Niveau 2 qui réunit les deux, avec leurs conditions et l'âge requis. Et les documents à présenter : carte de niveau, carnet de plongée, certificat médical de moins d'un an, licence, autorisation pour les mineurs. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/prerogatives-et-documents.svg"
+      - title: "thème 25 du niveau 2 FSGT — **Découverte et préservation des petits fonds**"
+        href: "niveau2/25-decouverte-et-preservation-des-petits-fonds-niveau2-fsgt.html"
+        abstarct: "Neuvième et dernier thème du module Théorie du PA20, repris dans le PE40. Ce que l'on rencontre dans les petits fonds (rochers, herbiers, sable, lacs et carrières), comment observer en ralentissant et en restant stable, et comment préserver le milieu : ne rien toucher, ne rien prélever, ne pas nourrir ni déranger, ranger son matériel. Avec un renvoi vers les tutoriels de la commission environnement de la FSGT. La fiche se termine par un auto-test avec ses réponses."
+        photo: "resources/images/petits-fonds.svg"
+

@@ -1,0 +1,2300 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="generator" content="pandoc + liseuse">
+<title>compétence 15 du niveau 2 FSGT - Assister un plongeur en difficulté et le remonter à vitesse contrôlée</title>
+<link rel="icon" href="../resources/images/favicon.ico" sizes="any">
+<link rel="icon" href="../resources/images/favicon.svg" type="image/svg+xml">
+<!-- Flux Atom des documents du projet, ecrit a la racine des pages par
+     « Compiler le projet en HTML ». -->
+<link rel="alternate" type="application/atom+xml" title="Documents du projet" href="../flux.xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<!-- Theme choisi applique avant le premier rendu : pas de flash clair en
+     theme sombre. Meme cle de stockage que la liseuse autonome. -->
+<script>(function(){try{var s=JSON.parse(localStorage.getItem('liseuse:v1:settings')||'{}');if(/^(auto|light|sepia|dark)/.test(s.theme))document.documentElement.setAttribute('data-liseuse',s.theme);if(s.tocScroll==='hide')document.documentElement.setAttribute('data-toc-scroll','hide');}catch(e){}})();</script>
+<style>
+/* ======================================================================
+   Gabarit Pandoc -> HTML, construit sur la liseuse (conf/modele/liseuse.html)
+   Memes jetons, memes composants (lsr-*), meme typographie de lecture.
+   Differences avec la liseuse autonome : le document est DANS la page
+   (pas d'ouverture de fichier, pas de Shadow DOM, pas d'assainissement),
+   le sommaire vient de Pandoc (--toc), la bibliotheque du projet
+   (variable « library ») s'affiche dans un second onglet du volet, et la
+   recherche peut couvrir tous les documents de la bibliotheque.
+   ====================================================================== */
+html{color-scheme:light}
+[hidden]{display:none!important}
+
+/* ---------- Jetons ---------- */
+:root{--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--radius-sm:2px;--radius-md:4px;--radius-lg:8px;--bar-h:48px;--sidebar-w:296px;--panel-w:340px;--font-sans:"IBM Plex Sans", system-ui, "Segoe UI", Helvetica, Arial, sans-serif;--font-serif:"Source Serif 4", Georgia, "Times New Roman", serif;--font-mono:"IBM Plex Mono", ui-monospace, Consolas, "Liberation Mono", monospace;}
+:root{--chrome:#eef1f2;--page:#fbfcfc;--raised:#ffffff;--ink:#1b2528;--ink-muted:#4a5a5f;--rule:#d5dcde;--rule-strong:#77878c;--accent:#0b6466;--on-accent:#ffffff;--accent-ink:#0b6466;--accent-soft:#d5eaea;--mark:#ffe6a3;--mark-active:#ffb43b;--on-mark:#1b2528;--code-bg:#eef1f2;--focus:#0b6466;--shadow-popover:0 8px 24px rgba(20, 32, 36, 0.16);--c-info:#0b6466;--c-success:#2e6b30;--c-warning:#a14f00;--c-caution:#7a5f00;--c-danger:#a8231b;}
+[data-theme="light"],:root[data-liseuse="light"]{--chrome:#eef1f2;--page:#fbfcfc;--raised:#ffffff;--ink:#1b2528;--ink-muted:#4a5a5f;--rule:#d5dcde;--rule-strong:#77878c;--accent:#0b6466;--on-accent:#ffffff;--accent-ink:#0b6466;--accent-soft:#d5eaea;--mark:#ffe6a3;--mark-active:#ffb43b;--on-mark:#1b2528;--code-bg:#eef1f2;--focus:#0b6466;--shadow-popover:0 8px 24px rgba(20, 32, 36, 0.16);--c-info:#0b6466;--c-success:#2e6b30;--c-warning:#a14f00;--c-caution:#7a5f00;--c-danger:#a8231b;}
+[data-theme="sepia"],:root[data-liseuse="sepia"]{--chrome:#e5dbc6;--page:#f4ecd9;--raised:#faf5e8;--ink:#3a3023;--ink-muted:#61553f;--rule:#d2c5a8;--rule-strong:#84714f;--accent:#1d5b4d;--on-accent:#fbf6e9;--accent-ink:#1d5b4d;--accent-soft:#d8e0c8;--mark:#f1d27a;--mark-active:#e9a93a;--on-mark:#2c2418;--code-bg:#ebe1cb;--focus:#1d5b4d;--shadow-popover:0 8px 24px rgba(58, 48, 35, 0.2);--c-info:#1d5b4d;--c-success:#3d6420;--c-warning:#94480a;--c-caution:#6e5600;--c-danger:#9a2a1c;}
+[data-theme="dark"],:root[data-liseuse="dark"]{--chrome:#12181a;--page:#182022;--raised:#212b2e;--ink:#dde5e7;--ink-muted:#9fafb4;--rule:#2e3a3e;--rule-strong:#6a7c82;--accent:#5cc2bd;--on-accent:#08191a;--accent-ink:#6fd0ca;--accent-soft:#1d3a3b;--mark:#d9b64a;--mark-active:#ffcf5c;--on-mark:#151a1c;--code-bg:#1f2a2d;--focus:#6fd0ca;--shadow-popover:0 8px 24px rgba(0, 0, 0, 0.5);--c-info:#6fd0ca;--c-success:#86c98a;--c-warning:#f0a35a;--c-caution:#e2c45a;--c-danger:#f28b82;}
+@media (prefers-color-scheme: dark){:root:not([data-liseuse="light"]):not([data-liseuse="sepia"]):not([data-liseuse="dark"]){--chrome:#12181a;--page:#182022;--raised:#212b2e;--ink:#dde5e7;--ink-muted:#9fafb4;--rule:#2e3a3e;--rule-strong:#6a7c82;--accent:#5cc2bd;--on-accent:#08191a;--accent-ink:#6fd0ca;--accent-soft:#1d3a3b;--mark:#d9b64a;--mark-active:#ffcf5c;--on-mark:#151a1c;--code-bg:#1f2a2d;--focus:#6fd0ca;--shadow-popover:0 8px 24px rgba(0, 0, 0, 0.5);--c-info:#6fd0ca;--c-success:#86c98a;--c-warning:#f0a35a;--c-caution:#e2c45a;--c-danger:#f28b82;color-scheme:dark}}
+:root[data-liseuse="dark"]{color-scheme:dark}
+
+/* Alias des jetons DSFR : les blocs emis par les filtres (mantis.py,
+   tableur.py, filtre.lua) les citent en var(--...) ; ils suivent ainsi le
+   theme de la liseuse. */
+:root{--text-default-grey:var(--ink);--text-title-grey:var(--ink);--text-mention-grey:var(--ink-muted);--background-default-grey:var(--page);--background-alt-grey:var(--code-bg);--background-contrast-grey:var(--code-bg);--border-default-grey:var(--rule);--border-plain-grey:var(--rule-strong);--border-action-high-blue-france:var(--accent);--border-active-blue-france:var(--accent);--text-action-high-blue-france:var(--accent-ink);--background-alt-blue-france:var(--accent-soft);--border-plain-error:var(--c-danger);--background-contrast-error:color-mix(in srgb, var(--c-danger) 12%, var(--page));}
+
+/* ---------- Focus, commun ---------- */
+.lsr-iconbtn:focus-visible,.lsr-seg button:focus-visible,.lsr-toc a:focus-visible,.lsr-lib a:focus-visible,.lsr-lib summary:focus-visible,.lsr-progress:focus-visible,.lsr-swatch:focus-visible,.lsr-range input:focus-visible,.lsr-btn:focus-visible,.lsr-global a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+/* ---------- IconButton ---------- */
+.lsr-iconbtn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);height:32px;min-width:32px;padding:0 var(--space-2);border:1px solid transparent;border-radius:var(--radius-md);background:transparent;color:var(--ink);font:500 13px/16px var(--font-sans);cursor:pointer;white-space:nowrap;text-decoration:none;box-sizing:border-box}
+.lsr-iconbtn:hover{background:var(--accent-soft)}
+.lsr-iconbtn[aria-pressed="true"],.lsr-iconbtn[aria-expanded="true"]{background:var(--accent-soft);color:var(--accent-ink);border-color:var(--accent)}
+.lsr-iconbtn:disabled{opacity:.45;cursor:default;background:transparent}
+.lsr-iconbtn svg,.lsr-btn svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.lsr-btn{display:inline-flex;align-items:center;gap:var(--space-2);height:32px;padding:0 var(--space-3);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:500 13px/16px var(--font-sans);cursor:pointer}
+.lsr-btn:hover{background:var(--accent-soft)}
+
+/* ---------- ReaderToolbar ---------- */
+.lsr-toolbar{display:flex;align-items:center;gap:var(--space-2);height:var(--bar-h);padding:0 var(--space-4);background:var(--chrome);border-bottom:1px solid var(--rule);color:var(--ink);font-family:var(--font-sans);flex:none}
+.lsr-toolbar__title{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:0 var(--space-2)}
+.lsr-toolbar__title strong{font:600 15px/20px var(--font-sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lsr-toolbar__title > span{font:400 12px/16px var(--font-sans);color:var(--ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#doc-meta > span + span::before{content:" · "}
+#doc-meta > span:empty{display:none}
+.lsr-toolbar__group{display:flex;align-items:center;gap:var(--space-1);flex:none}
+.lsr-toolbar__sep{width:1px;height:20px;background:var(--rule);margin:0 var(--space-1)}
+
+/* Barre de recherche (deuxieme rangee) */
+.lsr-searchbar{display:flex;align-items:center;gap:var(--space-2);padding:var(--space-2) var(--space-4);background:var(--chrome);border-bottom:1px solid var(--rule);flex:none}
+.lsr-search{flex:1 1 auto;max-width:420px;display:flex;align-items:center;gap:var(--space-2);height:32px;padding:0 var(--space-2);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);box-sizing:border-box}
+.lsr-search svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--ink-muted);stroke-width:1.5;stroke-linecap:round}
+.lsr-search input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:400 13px/16px var(--font-sans)}
+.lsr-search input::placeholder{color:var(--ink-muted)}
+.lsr-search input:focus-visible{outline:none}
+.lsr-search:focus-within{outline:2px solid var(--focus);outline-offset:2px}
+.lsr-searchbar__count{font:400 12px/16px var(--font-sans);color:var(--ink-muted);min-width:56px;font-variant-numeric:tabular-nums}
+.lsr-searchbar .lsr-seg{flex:none}
+.lsr-searchbar .lsr-seg button{padding:0 var(--space-3)}
+
+/* Resultats de la recherche dans tous les documents */
+.lsr-global{flex:none;max-height:min(50vh,420px);overflow-y:auto;overscroll-behavior:contain;padding:var(--space-2) var(--space-4) var(--space-3);background:var(--raised);border-bottom:1px solid var(--rule);font-family:var(--font-sans);color:var(--ink)}
+.lsr-global ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;max-width:880px}
+.lsr-global a{display:block;padding:var(--space-2);border-radius:var(--radius-md);color:var(--ink);text-decoration:none}
+.lsr-global a:hover{background:var(--accent-soft)}
+.lsr-global strong{display:block;font:600 13px/18px var(--font-sans)}
+.lsr-global strong small{font-weight:400;color:var(--ink-muted)}
+.lsr-global span{display:block;font:400 12px/17px var(--font-sans);color:var(--ink-muted)}
+.lsr-global mark{background:var(--mark);color:var(--on-mark);border-radius:var(--radius-sm)}
+.lsr-global p{margin:var(--space-1) 0;font:400 13px/18px var(--font-sans);color:var(--ink-muted)}
+
+/* ---------- Volet : onglets ---------- */
+.lsr-sidebar__tabs{padding:var(--space-3) var(--space-3) 0}
+/* Image du document (champ photo de l'en-tete), en tete du volet Sommaire / Bibliotheque */
+.lsr-sidebar__photo{margin:var(--space-3) var(--space-3) 0;border:1px solid var(--rule);border-radius:var(--radius-md);overflow:hidden;background:var(--raised)}
+.lsr-sidebar__photo img{display:block;width:100%;height:auto}
+
+/* ---------- ContentsList (Sommaire) ---------- */
+.lsr-toc{background:var(--chrome);color:var(--ink);font-family:var(--font-sans);padding:var(--space-4) var(--space-3)}
+.lsr-toc__head{margin:0 0 var(--space-2);padding:0 var(--space-2);font:600 11px/16px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted)}
+.lsr-toc ol,.lsr-toc ul{list-style:none;margin:0;padding:0;display:grid;gap:1px}
+.lsr-toc ul ul{padding-left:var(--space-4)}
+.lsr-toc a{display:block;padding:var(--space-1) var(--space-2);padding-left:calc(var(--space-2) + var(--lvl, 0) * var(--space-4));border-radius:var(--radius-md);color:var(--ink);font:500 13px/18px var(--font-sans);text-decoration:none;overflow-wrap:anywhere}
+.lsr-toc a[data-level="0"]{font-weight:600}
+.lsr-toc a[data-level="2"],.lsr-toc a[data-level="3"],.lsr-toc a[data-level="4"],.lsr-toc a[data-level="5"]{font-weight:400;color:var(--ink-muted)}
+.lsr-toc a:hover{background:var(--accent-soft);color:var(--ink)}
+.lsr-toc a[aria-current="location"]{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+.lsr-toc__empty{margin:0;padding:var(--space-2);font:400 13px/18px var(--font-sans);color:var(--ink-muted)}
+/* Chevrons : replier / deplier les sous-niveaux du sommaire. La place du
+   chevron n'est reservee que si au moins un titre a des sous-titres. */
+.lsr-toc li{position:relative}
+.lsr-toc ol.has-tree a{padding-left:calc(var(--space-2) + 14px + var(--lvl, 0) * var(--space-4))}
+.lsr-toc__chev{position:absolute;z-index:1;top:0;left:calc(var(--lvl, 0) * var(--space-4) + 2px);width:18px;height:26px;padding:0;border:0;border-radius:var(--radius-md);background:transparent;color:var(--ink-muted);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lsr-toc__chev::before{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px}
+.lsr-toc__chev[aria-expanded="false"]::before{transform:rotate(-45deg);margin-top:0;margin-left:-2px}
+.lsr-toc__chev:hover{color:var(--accent-ink);background:var(--accent-soft)}
+.lsr-toc__chev:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+@media (prefers-reduced-motion: no-preference){.lsr-toc__chev::before{transition:transform .12s ease-out}}
+
+/* ---------- Bibliotheque ---------- */
+.lsr-lib{padding:var(--space-4) var(--space-3);font-family:var(--font-sans);color:var(--ink)}
+.lsr-lib .lsr-search{max-width:none;margin:0 0 var(--space-3)}
+.lsr-lib details{margin:0 0 1px}
+.lsr-lib summary{display:flex;align-items:center;gap:var(--space-2);list-style:none;padding:var(--space-1) var(--space-2);border-radius:var(--radius-md);font:600 13px/18px var(--font-sans);cursor:pointer}
+.lsr-lib summary::-webkit-details-marker{display:none}
+.lsr-lib summary::before{content:"";flex:none;width:5px;height:5px;margin:0 2px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg)}
+.lsr-lib details[open] > summary::before{transform:rotate(45deg)}
+.lsr-lib summary:hover{background:var(--accent-soft)}
+.lsr-lib ol{list-style:none;margin:2px 0 var(--space-2) 13px;padding:0 0 0 var(--space-2);border-left:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr);gap:1px}
+.lsr-lib details.in-path > ol{border-left-color:var(--accent)}
+/* Titre de document sur une seule ligne ; trop long, il se termine par « … » (titre complet en info-bulle) */
+.lsr-lib a{display:block;padding:var(--space-1) var(--space-2);border-radius:var(--radius-md);color:var(--ink);font:400 13px/18px var(--font-sans);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lsr-lib a:hover{background:var(--accent-soft)}
+.lsr-lib a[aria-current="page"]{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+
+/* ---------- ProgressBar + barre d'etat ---------- */
+.lsr-status{display:grid;gap:var(--space-1);padding:var(--space-2) var(--space-4) calc(var(--space-2) + env(safe-area-inset-bottom, 0px));background:var(--chrome);border-top:1px solid var(--rule);color:var(--ink-muted);font:400 12px/16px var(--font-sans);flex:none}
+.lsr-progress{position:relative;height:12px;cursor:pointer;touch-action:none}
+.lsr-progress::before{content:"";position:absolute;left:0;right:0;top:4px;height:4px;border-radius:2px;background:var(--rule)}
+.lsr-progress__fill{position:absolute;left:0;top:4px;height:4px;border-radius:2px;background:var(--accent);width:var(--p, 0%)}
+.lsr-progress__tick{position:absolute;top:1px;width:2px;height:10px;margin-left:-1px;background:var(--ink-muted);opacity:.7}
+.lsr-progress__thumb{position:absolute;top:0;left:var(--p, 0%);width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--accent);border:2px solid var(--chrome);box-sizing:border-box}
+.lsr-progress:focus-visible{outline-offset:0}
+.lsr-status__row{display:flex;justify-content:space-between;gap:var(--space-4)}
+.lsr-status__section{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink)}
+.lsr-status__meta{flex:none;font-variant-numeric:tabular-nums}
+
+/* ---------- SettingsPanel ---------- */
+.lsr-panel{width:var(--panel-w);max-width:100%;box-sizing:border-box;display:grid;gap:var(--space-4);padding:var(--space-4);background:var(--raised);color:var(--ink);border:1px solid var(--rule-strong);border-radius:var(--radius-lg);font-family:var(--font-sans)}
+.lsr-panel__head{display:flex;align-items:center;justify-content:space-between}
+.lsr-panel__head h2{margin:0;font:600 15px/20px var(--font-sans)}
+.lsr-field{display:grid;gap:var(--space-2);border:0;margin:0;padding:0;min-width:0}
+.lsr-field > legend,.lsr-field > label,.lsr-field__label{padding:0;font:600 11px/16px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted)}
+.lsr-field__row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2)}
+.lsr-field__value{font:500 13px/16px var(--font-sans);font-variant-numeric:tabular-nums;color:var(--ink)}
+.lsr-seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1px solid var(--rule-strong);border-radius:var(--radius-md);overflow:hidden;background:var(--page)}
+.lsr-seg button{height:32px;padding:0 var(--space-2);border:0;border-right:1px solid var(--rule-strong);background:transparent;color:var(--ink);font:500 13px/16px var(--font-sans);cursor:pointer}
+.lsr-seg button:last-child{border-right:0}
+.lsr-seg button:hover{background:var(--accent-soft)}
+.lsr-seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.lsr-seg button:focus-visible{outline-offset:-3px}
+.lsr-swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-2)}
+.lsr-swatch{display:grid;gap:var(--space-1);justify-items:center;padding:var(--space-2) var(--space-1);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:500 12px/16px var(--font-sans);cursor:pointer}
+.lsr-swatch b{font:600 18px/22px var(--font-serif)}
+.lsr-swatch[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.lsr-range{display:grid;gap:var(--space-1)}
+.lsr-range input{width:100%;accent-color:var(--accent);margin:0;height:24px}
+.lsr-panel__foot{display:flex;justify-content:flex-end}
+
+/* ---------- ReaderShell : assemblage ---------- */
+.lsr-shell__body{display:grid;grid-template-columns:var(--toc-w, var(--sidebar-w)) minmax(0,1fr);grid-template-areas:"side main";min-height:0;position:relative}
+[data-toc-side="right"] .lsr-shell__body{grid-template-columns:minmax(0,1fr) var(--toc-w, var(--sidebar-w));grid-template-areas:"main side"}
+.lsr-sidebar{grid-area:side;background:var(--chrome);border-right:1px solid var(--rule);overflow-y:auto;overscroll-behavior:contain;min-height:0;min-width:0}
+[data-toc-side="right"] .lsr-sidebar{border-right:0;border-left:1px solid var(--rule)}
+/* Reglage « Ascenseur du volet » : masque, le volet (Sommaire / Bibliotheque)
+   defile toujours a la molette, au clavier et au toucher. */
+:root[data-toc-scroll="hide"] .lsr-sidebar{scrollbar-width:none;-ms-overflow-style:none}
+:root[data-toc-scroll="hide"] .lsr-sidebar::-webkit-scrollbar{display:none;width:0;height:0}
+.lsr-main{grid-area:main;position:relative;min-width:0;min-height:0;background:var(--page)}
+.lsr-resizer{position:absolute;top:0;bottom:0;left:calc(var(--toc-w, var(--sidebar-w)) - 6px);width:12px;z-index:6;padding:0;border:0;background:transparent;cursor:col-resize;touch-action:none}
+[data-toc-side="right"] .lsr-resizer{left:auto;right:calc(var(--toc-w, var(--sidebar-w)) - 6px)}
+.lsr-resizer::before{content:"";position:absolute;top:50%;left:50%;width:4px;height:32px;margin:-16px 0 0 -2px;border-radius:2px;background:var(--rule-strong)}
+.lsr-resizer::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:transparent}
+.lsr-resizer:hover::after,.lsr-resizer[data-drag]::after,.lsr-resizer:hover::before,.lsr-resizer[data-drag]::before{background:var(--accent)}
+.lsr-resizer:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+
+html,body{height:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--font-sans);overflow:hidden}
+.lsr-app{position:relative;display:flex;flex-direction:column;height:100%;min-height:0;background:var(--page);padding-top:env(safe-area-inset-top,0px)}
+.lsr-app .lsr-shell__body{flex:1 1 auto}
+.lsr-app[data-sidebar="closed"] .lsr-shell__body{grid-template-columns:0 minmax(0,1fr)}
+.lsr-app[data-sidebar="closed"][data-toc-side="right"] .lsr-shell__body{grid-template-columns:minmax(0,1fr) 0}
+.lsr-app[data-sidebar="closed"] .lsr-sidebar{visibility:hidden;border:0}
+.lsr-app[data-sidebar="closed"] .lsr-resizer{display:none}
+.lsr-app[data-toc-side="right"] #btn-toc{order:1}
+.lsr-viewport{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+.lsr-viewport:focus-visible{outline:2px solid var(--focus);outline-offset:-3px}
+.lsr-viewport.is-paged{overflow:hidden;touch-action:pan-y}
+#host{display:block;padding:var(--space-5) clamp(16px, 5vw, 48px) var(--space-8)}
+.lsr-viewport.is-paged #host{height:100%;box-sizing:border-box;padding-top:var(--space-6);padding-bottom:var(--space-6)}
+.lsr-turn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;padding:0;background:var(--raised);border:1px solid var(--rule-strong);border-radius:var(--radius-md);z-index:3}
+.lsr-turn#prev{left:var(--space-2)}
+.lsr-turn#next{right:var(--space-2)}
+.lsr-scrim{display:none}
+.lsr-panel-wrap{position:absolute;z-index:20;top:calc(var(--bar-h) + var(--space-2));right:var(--space-3);max-height:calc(100% - var(--bar-h) - var(--space-4));overflow:auto;border-radius:var(--radius-lg);max-width:calc(100% - var(--space-6));box-shadow:var(--shadow-popover)}
+.lsr-panel-wrap .lsr-panel{width:var(--panel-w)}
+.lsr-toast{position:absolute;z-index:50;left:50%;bottom:calc(var(--space-7) + var(--space-3));transform:translateX(-50%);max-width:min(560px, calc(100% - var(--space-6)));padding:var(--space-3) var(--space-4);background:var(--ink);color:var(--page);border-radius:var(--radius-md);font:500 13px/18px var(--font-sans)}
+.lsr-toolbar .lsr-label{display:inline}
+
+@media (max-width: 899px){
+  .lsr-app .lsr-shell__body,.lsr-app[data-sidebar="closed"] .lsr-shell__body,.lsr-app[data-toc-side="right"] .lsr-shell__body,.lsr-app[data-sidebar="closed"][data-toc-side="right"] .lsr-shell__body{grid-template-columns:minmax(0,1fr);grid-template-areas:"main"}
+  .lsr-resizer{display:none}
+  .lsr-sidebar{grid-area:auto;position:absolute;z-index:10;top:0;bottom:0;left:0;width:min(var(--toc-w, var(--sidebar-w)), 88%);transform:translateX(-100%);visibility:hidden;border:0;border-right:1px solid var(--rule-strong)}
+  .lsr-app[data-toc-side="right"] .lsr-sidebar{left:auto;right:0;transform:translateX(100%);border:0;border-left:1px solid var(--rule-strong)}
+  .lsr-app[data-sidebar="open"] .lsr-sidebar,.lsr-app[data-sidebar="open"][data-toc-side="right"] .lsr-sidebar{transform:none;visibility:visible}
+  .lsr-app[data-sidebar="open"] .lsr-scrim{display:block;position:absolute;inset:0;z-index:9;background:var(--ink);opacity:.4}
+}
+@media (max-width: 699px){
+  .lsr-toolbar{padding:0 var(--space-3)}
+  .lsr-toolbar .lsr-label{display:none}
+  .lsr-toolbar__title > span{display:none}
+  .lsr-turn{display:none}
+  .lsr-searchbar{padding:var(--space-2) var(--space-3);flex-wrap:wrap}
+  .lsr-status{padding-left:var(--space-3);padding-right:var(--space-3)}
+}
+@media (prefers-reduced-motion: no-preference){.lsr-sidebar{transition:transform .16s ease-out}}
+
+/* ======================================================================
+   ReadingPage : typographie du document
+   ====================================================================== */
+.lsr-doc{box-sizing:border-box;margin:0 auto;color:var(--ink);font-family:var(--read-font, var(--font-sans));font-size:var(--read-size, 17px);line-height:var(--read-leading, 1.65);hyphens:auto;overflow-wrap:break-word;text-align:left}
+.lsr-doc > :first-child{margin-top:0}
+.lsr-doc h1,.lsr-doc h2,.lsr-doc h3,.lsr-doc h4,.lsr-doc h5,.lsr-doc h6{font-family:var(--font-sans);font-weight:600;line-height:1.25;color:var(--ink);text-wrap:balance;margin:1.9em 0 .55em;break-after:avoid;hyphens:manual}
+.lsr-doc h1{font-size:1.9em;letter-spacing:-.01em}
+.lsr-doc h2{font-size:1.45em;padding-bottom:.25em;border-bottom:1px solid var(--rule)}
+.lsr-doc h3{font-size:1.17em}
+.lsr-doc h4{font-size:1em}
+.lsr-doc h5,.lsr-doc h6{font-size:.85em;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-muted)}
+.lsr-doc :is(h1,h2,h3,h4,h5,h6) .header-section-number{color:var(--ink-muted);margin-right:.4em;font-variant-numeric:tabular-nums}
+.lsr-doc p,.lsr-doc ul,.lsr-doc ol,.lsr-doc dl,.lsr-doc pre,.lsr-doc blockquote,.lsr-doc table,.lsr-doc figure{margin:0 0 1em}
+.lsr-doc ul,.lsr-doc ol{padding-left:1.5em}
+.lsr-doc li{margin-bottom:.3em}
+.lsr-doc li > ul,.lsr-doc li > ol{margin:.3em 0 0}
+.lsr-doc li > p{margin-bottom:.4em}
+.lsr-doc ul.task-list{list-style:none;padding-left:.4em}
+.lsr-doc ul.task-list li input[type="checkbox"]{width:.9em;height:.9em;margin:0 .5em .2em -1.4em;vertical-align:middle;accent-color:var(--accent)}
+.lsr-doc a{color:var(--accent-ink);text-underline-offset:.18em;text-decoration-thickness:1px}
+.lsr-doc a:hover{text-decoration-thickness:2px}
+.lsr-doc a:has(> img){text-decoration:none}
+.lsr-doc strong,.lsr-doc b{font-weight:600}
+.lsr-doc small{color:var(--ink-muted);font-size:.88em}
+.lsr-doc span.smallcaps{font-variant:small-caps}
+.lsr-doc span.underline{text-decoration:underline}
+.lsr-doc div.columns{display:flex;gap:min(4vw,1.5em)}
+.lsr-doc div.column{flex:auto;overflow-x:auto}
+.lsr-doc div.hanging-indent{margin-left:1.5em;text-indent:-1.5em}
+.lsr-doc code,.lsr-doc kbd,.lsr-doc samp{font-family:var(--font-mono);font-size:.86em;background:var(--code-bg);padding:.1em .35em;border-radius:var(--radius-sm);hyphens:none}
+.lsr-doc :not(pre) > code{white-space:break-spaces}
+.lsr-doc kbd{border:1px solid var(--rule-strong);border-bottom-width:2px;background:var(--page)}
+.lsr-doc pre{background:var(--code-bg);border:1px solid var(--rule);border-radius:var(--radius-md);padding:var(--space-4);overflow-x:auto;font:400 .84em/1.55 var(--font-mono);hyphens:none;break-inside:avoid}
+.lsr-doc pre code{background:none;padding:0;font:inherit;border-radius:0;white-space:pre}
+.lsr-doc div.sourceCode{margin:0 0 1em;background:none}
+.lsr-doc div.sourceCode pre{margin:0}
+.lsr-doc blockquote{background:var(--code-bg);border-left:3px solid var(--accent);border-radius:var(--radius-md);padding:.7em 1.1em;color:var(--ink);break-inside:avoid}
+.lsr-doc blockquote > :last-child{margin-bottom:0}
+.lsr-doc aside,.lsr-doc .note{background:var(--accent-soft);color:var(--ink);border-radius:var(--radius-md);padding:.8em 1.1em;margin:0 0 1em;break-inside:avoid}
+.lsr-doc aside > :last-child,.lsr-doc .note > :last-child{margin-bottom:0}
+.lsr-doc hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.lsr-doc img,.lsr-doc svg,.lsr-doc video,.lsr-doc canvas{max-width:100%;height:auto}
+.lsr-doc.paged img,.lsr-doc.paged svg,.lsr-doc.paged video{max-height:calc(var(--page-h, 100vh) - 3em);width:auto;object-fit:contain}
+.lsr-doc dt{font-weight:600}
+.lsr-doc dd{margin:0 0 .6em 1.5em}
+.lsr-doc mark{background:var(--mark);color:var(--on-mark);border-radius:var(--radius-sm)}
+.lsr-doc mark.lsr-hit[data-current]{background:var(--mark-active);outline:2px solid var(--ink);outline-offset:0}
+.lsr-doc sup,.lsr-doc sub{line-height:0}
+
+/* Justification (reglage « Alignement ») : jamais dans une cellule, ou
+   c'est l'alignement de la colonne qui decide. */
+.lsr-doc.is-justified :is(p,li){text-align:justify}
+.lsr-doc :is(th,td) :is(p,li,blockquote){text-align:inherit!important;hyphens:manual}
+
+/* Bloc de titre */
+.lsr-doc #title-block-header{margin:0 0 2.2em;padding-bottom:1.2em;border-bottom:1px solid var(--rule)}
+.lsr-doc #title-block-header h1{margin:0 0 .3em}
+.lsr-doc #title-block-header .subtitle{margin:0 0 .6em;font-family:var(--font-sans);font-size:1.15em;line-height:1.35;color:var(--ink-muted)}
+.lsr-doc #title-block-header .author,.lsr-doc #title-block-header .date{margin:0;font-family:var(--font-sans);font-size:.88em;color:var(--ink-muted)}
+.lsr-doc #title-block-header .abstract{margin:1.2em 0 0;padding:.8em 1.1em;background:var(--accent-soft);border-radius:var(--radius-md)}
+.lsr-doc #title-block-header .abstract-title{font:600 .75em/1.4 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:.3em}
+.lsr-doc #title-block-header .abstract > :last-child{margin-bottom:0}
+
+/* Figures (fig-align recopie en data-fig-align par conf/filtre.lua) */
+.lsr-doc figure{margin:1.6em 0;text-align:center;break-inside:avoid}
+.lsr-doc figcaption{color:var(--ink-muted);font-size:.88em;margin-top:.5em;line-height:1.45}
+.lsr-doc img{border-radius:var(--radius-sm)}
+.lsr-doc figure:has(img[data-fig-align="left"]){text-align:left}
+.lsr-doc figure:has(img[data-fig-align="right"]){text-align:right}
+.lsr-doc p > img[data-fig-align]{display:block}
+.lsr-doc p > img[data-fig-align="center"]{margin-inline:auto}
+.lsr-doc p > img[data-fig-align="left"]{margin-inline:0 auto}
+.lsr-doc p > img[data-fig-align="right"]{margin-inline:auto 0}
+/* Diagrammes Mermaid / PlantUML (conf/diagrammes.lua) : pas d'habit de code */
+.lsr-doc pre.diagramme{background:none;border:0;padding:0;margin:0 0 1em;overflow:visible;font:inherit}
+.lsr-doc figure.diagramme pre.diagramme{margin:0}
+.lsr-doc .callout-body figure{margin:1em 0}
+/* Zoom sur les images : clic -> image en grand dans une fenetre modale */
+.lsr-zoomable{cursor:zoom-in}
+.lsr-zoomable:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.lsr-zoom{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#fff;overflow:hidden}
+.lsr-zoom[open]{display:flex;flex-direction:column}
+.lsr-zoom::backdrop{background:rgba(8,20,22,.86)}
+.lsr-zoom__stage{flex:1;min-height:0;display:flex;overflow:auto;padding:var(--space-7) var(--space-4) var(--space-2)}
+.lsr-zoom__stage img{display:block;flex:none;margin:auto;max-width:none;max-height:none;box-sizing:border-box;padding:var(--space-2);background:#fff;border-radius:var(--radius-md);box-shadow:0 10px 40px rgba(0,0,0,.45);cursor:zoom-in}
+.lsr-zoom.is-zoomed .lsr-zoom__stage img{cursor:zoom-out}
+.lsr-zoom__cap{margin:0;padding:var(--space-2) var(--space-4) var(--space-4);text-align:center;font:400 14px/1.4 var(--font-sans);color:#fff}
+.lsr-zoom__cap:empty{display:none}
+.lsr-zoom__close{position:absolute;top:var(--space-3);right:var(--space-3);background:var(--raised);border-color:var(--rule-strong)}
+
+/* Tableaux : largeurs du <colgroup> respectees ; filets horizontaux par
+   defaut, quadrillage complet avec .bordered, rayures avec .striped. */
+.lsr-doc table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.45;font-variant-numeric:tabular-nums;hyphens:manual}
+.lsr-doc table:has(> colgroup){table-layout:fixed}
+.lsr-doc th,.lsr-doc td{padding:.45em .8em;text-align:left;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid var(--rule)}
+.lsr-doc thead th{background:var(--code-bg);font-weight:600;border-bottom:2px solid var(--rule-strong)}
+.lsr-doc table.bordered th,.lsr-doc table.bordered td{border:1px solid var(--rule)}
+.lsr-doc table.striped tbody tr:nth-child(even){background:color-mix(in srgb, var(--code-bg) 60%, transparent)}
+.lsr-doc tr[data-valign="middle"] > *{vertical-align:middle}
+.lsr-doc tr[data-valign="bottom"] > *{vertical-align:bottom}
+.lsr-doc :is(th,td) > :first-child{margin-top:0}
+.lsr-doc :is(th,td) > :last-child{margin-bottom:0}
+.lsr-doc caption{caption-side:top;text-align:left;font-style:italic;color:var(--ink-muted);font-size:.9em;padding-bottom:.4em}
+
+/* Saut de page : {{< pagebreak >}} -> <div class="pagebreak"></div> */
+.lsr-doc .pagebreak{display:block;height:0;border:0;border-top:1px dashed var(--rule);margin:2.5em 0 3em;clear:both;break-after:column;page-break-after:always}
+
+/* Encadres « callout » (structure reconstruite par conf/filtre.lua) */
+.lsr-doc .callout{--callout-color:var(--c-info);margin:1.5em 0;border:1px solid var(--callout-color);border-radius:var(--radius-md);overflow:hidden;break-inside:avoid}
+.lsr-doc .callout-note{--callout-color:var(--c-info)}
+.lsr-doc .callout-tip{--callout-color:var(--c-success)}
+.lsr-doc .callout-warning{--callout-color:var(--c-warning)}
+.lsr-doc .callout-caution{--callout-color:var(--c-caution)}
+.lsr-doc .callout-important{--callout-color:var(--c-danger)}
+.lsr-doc .callout-header{display:flex;align-items:center;gap:.5em;padding:.5em .8em;background:color-mix(in srgb, var(--callout-color) 12%, var(--page));color:var(--callout-color);font:600 .94em/1.3 var(--font-sans);border-bottom:1px solid var(--callout-color)}
+.lsr-doc .callout-header a,.lsr-doc .callout-header code{color:inherit}
+.lsr-doc .callout-header code{background:transparent;padding:0}
+.lsr-doc .callout-body{padding:.8em}
+.lsr-doc .callout-body > :first-child{margin-top:0}
+.lsr-doc .callout-body > :last-child{margin-bottom:0}
+.lsr-doc .callout-style-simple .callout-header,.lsr-doc .callout-style-minimal .callout-header{background:transparent;border-bottom:0;padding-bottom:.2em}
+.lsr-doc .callout-style-minimal{--callout-color:var(--rule-strong)}
+.lsr-doc .callout-style-minimal .callout-header{color:var(--ink)}
+/* Icones (noms DSFR conserves par filtre.lua), dessinees en masque */
+.lsr-doc .callout-icon{display:inline-flex}
+.lsr-doc .callout-icon::before{content:"";display:inline-block;width:1.15em;height:1.15em;background:currentColor;-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat}
+.fr-icon-information-line{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v6M12 7.5v.5'/%3E%3C/svg%3E")}
+.fr-icon-lightbulb-line{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z'/%3E%3C/svg%3E")}
+.fr-icon-warning-line{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3 2 20h20L12 3zM12 10v4M12 17v.5'/%3E%3C/svg%3E")}
+.fr-icon-alert-line{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v6M12 16.5v.5'/%3E%3C/svg%3E")}
+.fr-icon-error-warning-line{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3h8l5 5v8l-5 5H8l-5-5V8zM12 8v5M12 16v.5'/%3E%3C/svg%3E")}
+
+/* Blocs Python executes a la compilation (filtre.lua) et zones de recherche
+   (tableur.py, mantis.py) */
+.lsr-doc .python-sortie > :last-child{margin-bottom:1em}
+.lsr-doc .python-erreur{border-left:4px solid var(--c-danger);background:color-mix(in srgb, var(--c-danger) 10%, var(--page));padding:.75em 1em;margin-bottom:1em}
+.lsr-doc .python-erreur > :last-child{margin-bottom:0}
+.lsr-doc .tableur-recherche{border:1px solid var(--rule);border-radius:var(--radius-md);padding:1em;margin-bottom:1.5em;font-family:var(--font-sans)}
+.lsr-doc .tableur-recherche label{display:block;font-weight:600;margin-bottom:.5em}
+.lsr-doc .tableur-recherche input{width:100%;max-width:24rem;box-sizing:border-box;padding:.45em .7em;font:inherit;color:var(--ink);background:var(--page);border:1px solid var(--rule-strong);border-radius:var(--radius-md)}
+.lsr-doc .tableur-recherche input:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.lsr-doc .tableur-recherche__compte{margin:.75em 0 .5em;color:var(--ink-muted)}
+.lsr-doc .tableur-recherche__compte:empty{display:none}
+.lsr-doc .tableur-recherche__resultats{display:flex;flex-wrap:wrap;gap:.375em;list-style:none;padding:0;margin:0}
+.lsr-doc .tableur-recherche__resultats li{margin:0;padding:.1em .5em;font-family:var(--font-mono);font-size:.86em;background:var(--code-bg);border-radius:var(--radius-sm)}
+.lsr-doc .mantis-recherche mark{background:var(--mark);color:var(--on-mark)}
+
+/* Notes de bas de page et bibliographie */
+.lsr-doc a.footnote-ref{text-decoration:none;cursor:help}
+.lsr-doc a.footnote-ref sup{color:var(--accent-ink);font-weight:600;padding:0 .1em}
+.lsr-doc a.footnote-ref:hover sup,.lsr-doc a.footnote-ref:focus sup{text-decoration:underline}
+.lsr-doc section.footnotes{margin-top:2.5em;font-size:.9em;color:var(--ink-muted)}
+.lsr-doc section.footnotes hr{margin:0 0 1em;width:8em}
+.lsr-doc section.footnotes ol{padding-left:1.4em}
+.lsr-doc a.footnote-back{text-decoration:none}
+.lsr-doc #refs{margin:1.5em 0 2em;padding-top:1em;border-top:1px solid var(--rule)}
+.lsr-doc #refs .csl-entry{margin-bottom:1em;line-height:1.55;font-size:.94em}
+.lsr-doc #refs .csl-entry:has(> .csl-left-margin){display:flex;gap:.5em}
+.lsr-doc #refs .csl-entry:not(:has(> .csl-left-margin)){padding-left:2em;text-indent:-2em}
+.lsr-doc #refs .csl-left-margin{flex:none;min-width:2.5em;font-weight:600;color:var(--accent-ink)}
+.lsr-doc #refs .csl-right-inline{flex:1;min-width:0}
+.lsr-doc #refs .csl-entry a{word-break:break-all}
+.lsr-doc #refs .csl-entry:target{background:var(--accent-soft)}
+.lsr-doc .citation a{text-decoration:none}
+.lsr-doc .citation a:hover,.lsr-doc .citation a:focus{text-decoration:underline}
+.lsr-doc .citation:not(:has(a)){cursor:help}
+.lsr-doc .citation .cite-key{font-family:var(--font-mono);font-size:.85em}
+#lsr-tip{position:fixed;z-index:60;box-sizing:border-box;max-width:min(32rem, calc(100vw - 16px));padding:.75rem 1rem;background:var(--raised);color:var(--ink);border:1px solid var(--rule-strong);border-left:3px solid var(--accent);border-radius:var(--radius-md);box-shadow:var(--shadow-popover);font:400 14px/1.5 var(--font-sans);text-align:left;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s ease}
+#lsr-tip.is-visible{opacity:1;visibility:visible}
+#lsr-tip p{margin:0}
+#lsr-tip p + p{margin-top:.5rem}
+#lsr-tip code{font-family:var(--font-mono);font-size:.86em}
+#lsr-tip a{color:var(--accent-ink)}
+/* Commentaires [texte]{.comment comment-text="..."} : pointilles + info-bulle */
+.lsr-doc .comment[title],.lsr-doc .comment[data-tip]{text-decoration:underline dotted var(--accent);text-decoration-thickness:1.5px;text-underline-offset:.2em;cursor:help}
+.lsr-doc a .comment[data-tip]{cursor:pointer}
+.lsr-doc .comment[data-tip]:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:var(--radius-sm)}
+@media print{.lsr-doc .comment{text-decoration:none!important}}
+
+/* ---------- Impression : le document seul, en clair ---------- */
+@media print{
+  :root:not(#lsr-print){--page:#fff;--raised:#fff;--ink:#000;--ink-muted:#333;--rule:#bbb;--rule-strong:#777;--accent:#0b6466;--accent-ink:#0b6466;--accent-soft:#eef5f5;--code-bg:#f2f2f2;--mark:transparent;color-scheme:light}
+  html,body{height:auto;overflow:visible}
+  .lsr-toolbar,.lsr-searchbar,.lsr-global,.lsr-sidebar,.lsr-status,.lsr-resizer,.lsr-turn,.lsr-panel-wrap,.lsr-toast,.lsr-scrim,#lsr-tip,.lsr-zoom{display:none!important}
+  .lsr-app,.lsr-shell__body,.lsr-main{display:block!important;height:auto}
+  .lsr-viewport{position:static;overflow:visible}
+  #host{padding:0}
+  .lsr-doc{max-width:none!important;width:auto!important;height:auto!important;columns:auto!important;transform:none!important;font-size:11pt!important}
+  .lsr-doc .pagebreak{border-top:0;margin:0}
+}
+</style>
+</head>
+<body>
+<div class="lsr-app" id="app" data-sidebar="open">
+  <header class="lsr-toolbar">
+    <button class="lsr-iconbtn" id="btn-toc" aria-label="Volet de navigation" aria-pressed="true" title="Sommaire (S)"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="10" rx="1"/><path id="toc-line" d="M6 3v10"/></svg></button>
+    <a class="lsr-iconbtn" href="../index.html" aria-label="Accueil de la bibliothèque" title="Accueil"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 8 3l5.5 4.5"/><path d="M4 6.5v6.5h8V6.5"/></svg></a>
+    <div class="lsr-toolbar__title"><strong id="doc-title">compétence 15 du niveau 2 FSGT - Assister un plongeur en difficulté et le remonter à vitesse contrôlée</strong><span id="doc-meta"><span>Compétence
+Niveau
+II</span><span>version 1.0.0</span><span id="doc-stats"></span><span id="doc-modified" title="Dernière mise à jour"><time datetime="2026-12-16T22:46:09">2026-12-16T22:46:09</time></span></span></div>
+    <div class="lsr-toolbar__group">
+      <button class="lsr-iconbtn" id="btn-search" aria-label="Rechercher" aria-expanded="false" title="Rechercher (/)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4"/><path d="M10 10l3.5 3.5"/></svg></button>
+      <a class="lsr-iconbtn" href="../resources/pdf/niveau2/15-assister-un-plongeur-en-difficulte-niveau2-fsgt.pdf" target="_blank" rel="noopener" title="Ouvrir la version PDF"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h5.5l3.5 3.5v7.5h-9z"/><path d="M9 2.5V6h3.5"/><path d="M5.5 10.5h5"/></svg><span class="lsr-label">PDF</span></a>
+      <button class="lsr-iconbtn" id="btn-fs" aria-label="Plein écran" aria-pressed="false" title="Plein écran (F)" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path id="fs-icon" d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10"/></svg><span class="lsr-label" id="fs-label">Plein écran</span></button>
+      <span class="lsr-toolbar__sep"></span>
+      <button class="lsr-iconbtn" id="btn-settings" aria-label="Réglages de lecture" aria-expanded="false" aria-controls="settings" title="Réglages (R)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 5h10M3 11h10"/><circle cx="6" cy="5" r="1.6"/><circle cx="10.5" cy="11" r="1.6"/></svg><span class="lsr-label">Réglages</span></button>
+    </div>
+  </header>
+
+  <div class="lsr-searchbar" id="searchbar" hidden role="search">
+    <label class="lsr-search"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4"/><path d="M10 10l3.5 3.5"/></svg><input id="q" type="search" placeholder="Rechercher dans le document" aria-label="Rechercher" autocomplete="off" spellcheck="false"></label>
+    <div class="lsr-seg" role="group" aria-label="Portée de la recherche"><button data-scope="doc" aria-pressed="true">Ce document</button><button data-scope="all" aria-pressed="false" title="Tous les documents (Ctrl + K)">Tous</button></div>
+    <span class="lsr-searchbar__count" id="qcount" role="status" aria-live="polite"></span>
+    <button class="lsr-iconbtn" id="q-prev" aria-label="Occurrence précédente" title="Précédente (Maj + Entrée)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5"/></svg></button>
+    <button class="lsr-iconbtn" id="q-next" aria-label="Occurrence suivante" title="Suivante (Entrée)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></button>
+    <button class="lsr-iconbtn" id="q-close" aria-label="Fermer la recherche" title="Fermer (Échap)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+  </div>
+  <div class="lsr-global" id="global" hidden aria-live="polite"></div>
+
+  <div class="lsr-shell__body">
+    <aside class="lsr-sidebar" id="sidebar">
+      <figure class="lsr-sidebar__photo"><img src="../resources/images/assister-un-plongeur.svg" alt="Illustration : compétence 15 du niveau 2 FSGT - Assister un plongeur en difficulté et le remonter à vitesse contrôlée" loading="lazy"></figure>
+      <div class="lsr-sidebar__tabs"><div class="lsr-seg" role="group" aria-label="Contenu du volet"><button data-set="tab" data-val="toc" aria-pressed="true">Sommaire</button><button data-set="tab" data-val="lib" aria-pressed="false">Bibliothèque</button></div></div>
+      <nav class="lsr-toc" id="pane-toc" aria-label="Sommaire">
+        <h2 class="lsr-toc__head">Sommaire</h2>
+        <div id="TOC" role="doc-toc">
+<ul>
+<li><a href="#ce-que-demande-la-fsgt-fsgt"
+id="toc-ce-que-demande-la-fsgt-fsgt">1. / Ce que demande la FSGT
+[FSGT]</a>
+<ul>
+<li><a href="#objectif-manuel-pa20-juillet-2024-p.-7"
+id="toc-objectif-manuel-pa20-juillet-2024-p.-7">1.1 / Objectif (manuel
+PA20, juillet 2024, p. 7)</a></li>
+<li><a href="#thèmes-évalués" id="toc-thèmes-évalués">1.2 / Thèmes
+évalués</a></li>
+<li><a href="#prérequis-p.-8" id="toc-prérequis-p.-8">1.3 / Prérequis
+(p. 8)</a></li>
+<li><a href="#conditions-de-réalisation-p.-8"
+id="toc-conditions-de-réalisation-p.-8">1.4 / Conditions de réalisation
+(p. 8)</a></li>
+<li><a href="#dans-le-manuel-pa20-de-2012-version-8"
+id="toc-dans-le-manuel-pa20-de-2012-version-8">1.5 / Dans le manuel PA20
+de 2012 (version 8)</a></li>
+<li><a href="#dans-le-manuel-pe40-et-les-livrets"
+id="toc-dans-le-manuel-pe40-et-les-livrets">1.6 / Dans le manuel PE40 et
+les livrets</a></li>
+<li><a href="#ce-que-les-documents-ne-précisent-pas"
+id="toc-ce-que-les-documents-ne-précisent-pas">1.7 / Ce que les
+documents ne précisent pas</a></li>
+</ul></li>
+<li><a href="#lassistance-en-six-temps"
+id="toc-lassistance-en-six-temps">2. / L’assistance en six
+temps</a></li>
+<li><a href="#repères-généraux" id="toc-repères-généraux">3. / Repères
+généraux</a>
+<ul>
+<li><a href="#repérer-la-difficulté" id="toc-repérer-la-difficulté">3.1
+/ Repérer la difficulté</a></li>
+<li><a href="#selon-la-situation" id="toc-selon-la-situation">3.2 /
+Selon la situation</a></li>
+<li><a href="#tenir-son-équipier" id="toc-tenir-son-équipier">3.3 /
+Tenir son équipier</a></li>
+<li><a href="#remonter-à-deux" id="toc-remonter-à-deux">3.4 / Remonter à
+deux</a></li>
+<li><a href="#en-surface" id="toc-en-surface">3.5 / En surface</a></li>
+<li><a href="#erreurs-fréquentes" id="toc-erreurs-fréquentes">3.6 /
+Erreurs fréquentes</a></li>
+<li><a href="#lien-avec-les-autres-compétences"
+id="toc-lien-avec-les-autres-compétences">3.7 / Lien avec les autres
+compétences</a></li>
+</ul></li>
+<li><a href="#pour-te-tester" id="toc-pour-te-tester">4. / Pour te
+tester</a></li>
+<li><a href="#sources" id="toc-sources">5. / Sources</a></li>
+</ul>
+        </div>
+        <ol id="toc"></ol>
+      </nav>
+      <nav class="lsr-lib" id="pane-lib" aria-label="Bibliothèque" hidden>
+        <h2 class="lsr-toc__head">Bibliothèque</h2>
+        <label class="lsr-search"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4"/><path d="M10 10l3.5 3.5"/></svg><input id="lib-filter" type="search" placeholder="Filtrer les documents" aria-label="Filtrer les documents" autocomplete="off" spellcheck="false"></label>
+        <div id="lib">
+          <details class="lsr-lib__group"><summary>Préparation PA20
+(Niveau II)</summary>
+            <ol>
+              <li><a href="../niveau2/00-niveau2-fsgt-competences-chronologie.html">compétences
+à acquérir - <strong>Niveau 2 (PA20) FSGT</strong></a></li>
+              <li><a href="../niveau2/01-equipement-a-connaitre-niveau2-fsgt.html">compétence
+01 du niveau II FSGT - <strong>Connaître l’équipement</strong></a></li>
+              <li><a href="../niveau2/02-se-mettre-a-leau-et-sortir-niveau2-fsgt.html">compétence
+02 du niveau II FSGT - <strong>Se mettre à l’eau et
+sortir</strong></a></li>
+              <li><a href="../niveau2/03-maitriser-techniques-immersion-niveau2-fsgt.html">compétence
+03 du niveau II FSGT - <strong>Maîtriser les techniques
+d’immersion</strong></a></li>
+              <li><a href="../niveau2/04-se-deplacer-en-capele-niveau2-fsgt.html">compétence
+04 du niveau II FSGT - <strong>Se déplacer en capelé</strong></a></li>
+              <li><a href="../niveau2/05-lacher-et-reprendre-l-embout-niveau2-fsgt.html">compétence
+05 du niveau 2 FSGT — <strong>Lâcher et reprendre l’embout
+(LRE)</strong></a></li>
+              <li><a href="../niveau2/06-remonter-en-expirant-embout-en-bouche-niveau2-fsgt.html">compétence
+06 du niveau 2 FSGT — <strong>Remonter en expirant, embout en bouche
+(REEB)</strong></a></li>
+              <li><a href="../niveau2/07-gerer-sa-flottabilite-poumon-ballast-niveau2-fsgt.html">compétence
+07 du niveau 2 FSGT — <strong>Gérer sa flottabilité avec le
+poumon-ballast</strong></a></li>
+              <li><a href="../niveau2/08a-gerer-sa-flottabilite-gilet-ear-niveau2-fsgt.html">compétence
+8a du niveau 2 FSGT — <strong>Gérer sa flottabilité avec le gilet, en
+EAR</strong></a></li>
+              <li><a href="../niveau2/08b-gerer-sa-flottabilite-gilet-en-evolution-niveau2-fsgt.html">compétence
+8b du niveau 2 FSGT — <strong>Gérer sa flottabilité avec le gilet, en
+évolution</strong></a></li>
+              <li><a href="../niveau2/09a-vider-son-masque-apres-retrait-ear-niveau2-fsgt.html">compétence
+9a du niveau 2 FSGT — <strong>Vider son masque après retrait (VDM), en
+EAR</strong></a></li>
+              <li><a href="../niveau2/09b-vider-son-masque-en-evolution-sans-retrait-niveau2-fsgt.html">compétence
+9b du niveau 2 FSGT — <strong>Vider son masque en évolution, après un
+remplissage sans retrait</strong></a></li>
+              <li><a href="../niveau2/10a-interpreter-les-signes-conventionnels-ear-niveau2-fsgt.html">compétence
+10a du niveau 2 FSGT — <strong>Interpréter les signes conventionnels, en
+EAR</strong></a></li>
+              <li><a href="../niveau2/10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.html">compétence
+10b du niveau 2 FSGT — <strong>Interpréter les signes conventionnels, en
+évolution</strong></a></li>
+              <li><a href="../niveau2/11-recuperer-son-detendeur-niveau2-fsgt.html">compétence
+11 du niveau 2 FSGT — <strong>Récupérer son détendeur en
+immersion</strong></a></li>
+              <li><a href="../niveau2/12-utiliser-une-source-d-air-de-secours-receveur-niveau2-fsgt.html">compétence
+12 du niveau 2 FSGT — <strong>Utiliser une source d’air de secours, en
+receveur</strong></a></li>
+              <li><a href="../niveau2/13-utiliser-une-source-d-air-de-secours-donneur-niveau2-fsgt.html">compétence
+13 du niveau 2 FSGT — <strong>Utiliser une source d’air de secours, en
+donneur</strong></a></li>
+              <li><a href="../niveau2/14-remonter-a-vitesse-controlee-niveau2-fsgt.html">compétence
+14 du niveau 2 FSGT — <strong>Remonter à la surface à vitesse
+contrôlée</strong></a></li>
+              <li><a href="../niveau2/15-assister-un-plongeur-en-difficulte-niveau2-fsgt.html">compétence
+15 du niveau 2 FSGT — <strong>Assister un plongeur en difficulté et le
+remonter</strong></a></li>
+              <li><a href="../niveau2/16-planifier-organiser-evoluer-en-autonomie-niveau2-fsgt.html">compétence
+16 du niveau 2 FSGT — <strong>Planifier, organiser et évoluer de façon
+autonome</strong></a></li>
+              <li><a href="../niveau2/17-pression-compressibilite-sons-lumiere-niveau2-fsgt.html">thème
+17 du niveau 2 FSGT — <strong>Pression, compressibilité des gaz, sons et
+lumière</strong></a></li>
+              <li><a href="../niveau2/18-barotraumatismes-niveau2-fsgt.html">thème
+18 du niveau 2 FSGT — <strong>Barotraumatismes (masque, oreilles, sinus,
+dents, surpression pulmonaire)</strong></a></li>
+              <li><a href="../niveau2/19-flottabilite-archimede-poids-apparent-niveau2-fsgt.html">thème
+19 du niveau 2 FSGT — <strong>Flottabilité (poussée d’Archimède, poids
+apparent)</strong></a></li>
+              <li><a href="../niveau2/20-desaturation-niveau2-fsgt.html">thème
+20 du niveau 2 FSGT — <strong>Désaturation (azote, courbe de sécurité,
+vitesse et paliers, tables et ordinateurs)</strong></a></li>
+              <li><a href="../niveau2/21-prevention-des-risques-niveau2-fsgt.html">thème
+21 du niveau 2 FSGT — <strong>Prévention des risques</strong></a></li>
+              <li><a href="../niveau2/22-deroulement-plongee-exploration-perte-de-palanquee-niveau2-fsgt.html">thème
+22 du niveau 2 FSGT — <strong>Déroulement d’une plongée d’exploration et
+perte de palanquée</strong></a></li>
+              <li><a href="../niveau2/23-materiel-du-plongeur-hygiene-entretien-niveau2-fsgt.html">thème
+23 du niveau 2 FSGT — <strong>Matériel du plongeur : hygiène et
+entretien</strong></a></li>
+              <li><a href="../niveau2/24-prerogatives-et-documents-niveau2-fsgt.html">thème
+24 du niveau 2 FSGT — <strong>Prérogatives du niveau et documents à
+fournir</strong></a></li>
+              <li><a href="../niveau2/25-decouverte-et-preservation-des-petits-fonds-niveau2-fsgt.html">thème
+25 du niveau 2 FSGT — <strong>Découverte et préservation des petits
+fonds</strong></a></li>
+            </ol>
+          </details>
+        </div>
+      </nav>
+      <script>/* Info-bulle = titre complet, en texte brut (les titres peuvent contenir du gras) */document.querySelectorAll('#lib ol a').forEach(function(a){a.title=a.textContent.replace(/\s+/g," ").trim();});</script>
+    </aside>
+    <div class="lsr-scrim" id="scrim"></div>
+    <button class="lsr-resizer" id="resizer" role="separator" aria-orientation="vertical" aria-label="Largeur du volet" aria-valuemin="200" aria-valuemax="560" aria-valuenow="296" title="Glisser pour ajuster la largeur du volet (double-clic : réinitialiser)"></button>
+    <main class="lsr-main">
+      <div class="lsr-viewport" id="viewport" tabindex="0" aria-label="Document">
+        <div id="host">
+          <article class="lsr-doc" id="doc" lang="fr">
+            <header id="title-block-header">
+              <h1 class="title">compétence 15 du niveau 2 FSGT -
+Assister un plongeur en difficulté et le remonter à vitesse
+contrôlée</h1>
+              <p class="subtitle">Compétence Niveau II</p>
+            </header>
+<h2 id="ce-que-demande-la-fsgt-fsgt">1. / Ce que demande la FSGT
+[FSGT]</h2>
+<h3 id="objectif-manuel-pa20-juillet-2024-p.-7">1.1 / Objectif (manuel
+PA20, juillet 2024, p. 7)</h3>
+<blockquote>
+<p>Prendre en charge 1 équipier, victime d’un malaise ou d’un
+essoufflement, ou d’une panne d’air et le ramener jusqu’à la surface en
+évitant toute situation aggravante pour l’équipe.</p>
+</blockquote>
+<p>↪ <em><span class="comment"
+data-comment-text="Du latin « confer » : se reporter à"
+title="Du latin « confer » : se reporter à">Cf.</span> Commission Formation – <span class="comment"
+data-comment-text="Commission fédérale d&#39;activité : à la FSGT, le collectif qui organise une activité, ici la plongée"
+title="Commission fédérale d&#39;activité : à la FSGT, le collectif qui organise une activité, ici la plongée">CFA</span> Plongée <span class="citation"
+data-cites="PA20">[<a
+href="https://plongee-fsgt.org/wp-content/uploads/2026/03/MdM-OW_PA-20-2024-07.pdf"
+data-ref="ref-PA20" target="_blank" rel="noopener"><span
+class="cite-key">@PA20</span></a>]</span></em><br />
+↪ <em>Cf. <span class="comment"
+data-comment-text="Fédération sportive et gymnique du travail"
+title="Fédération sportive et gymnique du travail">FSGT</span> <span class="citation" data-cites="ManuelsLivrets">[<a
+href="https://plongee-fsgt.org/manuels-et-livrets/"
+data-ref="ref-ManuelsLivrets"><span
+class="cite-key">@ManuelsLivrets</span></a>]</span></em></p>
+<h3 id="thèmes-évalués">1.2 / Thèmes évalués</h3>
+<ol type="1">
+<li><strong>Une intervention rapide et sans prise de
+profondeur.</strong></li>
+<li><strong>Une prise en charge adaptée</strong> du plongeur en
+difficulté : panne d’air, essoufflement, malaise, crampe, incident
+matériel… et éventuellement syncope.</li>
+<li><strong>Limiter les efforts en profondeur</strong> et initier la
+remontée à l’aide du gilet.</li>
+<li><strong>Une communication claire et rassurante</strong>, avec la
+victime et l’autre équipier.</li>
+<li><strong>La maîtrise de la vitesse de remontée</strong>, par la
+gestion des volumes d’air.</li>
+<li><strong>L’arrêt à 3 m</strong>, le tour d’horizon et l’approche
+sécuritaire de la surface.</li>
+<li><strong>Se signaler en surface</strong> et mettre en sécurité toute
+la palanquée.</li>
+</ol>
+<h3 id="prérequis-p.-8">1.3 / Prérequis (p. 8)</h3>
+<ul>
+<li>Le réflexe expiratoire et le lâcher-reprise d’embout (<span class="comment" data-comment-text="Lâcher et reprendre l&#39;embout"
+title="Lâcher et reprendre l&#39;embout">LRE</span>,
+compétences 5 et 6).</li>
+<li>Le rôle de donneur d’air en <span class="comment"
+data-comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"
+title="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde">EAR</span> (compétence 13).</li>
+<li>La maîtrise du gilet et de ses purges (compétences 8a et 8b).</li>
+</ul>
+<h3 id="conditions-de-réalisation-p.-8">1.4 / Conditions de réalisation
+(p. 8)</h3>
+<ul>
+<li><strong>En fin de formation</strong>, remontée de la zone des 18 m
+jusqu’à la surface.</li>
+<li>Départ <strong>en pleine eau</strong> (stabilisé) <strong>et en
+évolution</strong>.</li>
+<li>Les différentes prises en charge doivent être <strong>vues pendant
+la formation</strong>, même si toutes ne demandent pas une remontée
+complète.</li>
+<li>La panne d’air se traite <strong>avec le détendeur de
+secours</strong> ; la simulation de l’échange d’embout peut être
+proposée, de façon facultative.</li>
+<li>« Excepté pour le départ qui doit se faire majoritairement au gilet,
+le moteur de la remontée est au choix de l’élève. »</li>
+</ul>
+<h3 id="dans-le-manuel-pa20-de-2012-version-8">1.5 / Dans le manuel PA20
+de 2012 (version 8)</h3>
+<p>Le savoir-faire 12, « Assister un plongeur en difficulté et le
+remonter jusqu’à la surface », visait un coéquipier <strong>incapable de
+réagir</strong> (malaise, syncope, crampe, essoufflement…). Il demandait
+:</p>
+<ul>
+<li>une prise adaptée à la situation (sauvetage, assistance, voire prise
+évolutive) et d’éviter la prise de profondeur ;</li>
+<li>une prise en charge rassurante et la gestion de la palanquée ;</li>
+<li>une vitesse de remontée maîtrisée <strong>principalement à l’aide du
+gilet</strong> : « Le moteur de la remontée doit être le gilet et
+l’utilisation des palmes doit être limitée » ;</li>
+<li>le tour d’horizon à 3 m, le <strong>signe de détresse en
+surface</strong> et la surveillance de la flottabilité et de la
+respiration de l’assisté.</li>
+</ul>
+<p><strong>Ce qui a changé</strong> : en 2024, le gilet n’est plus
+imposé que pour le départ, et la panne d’air fait partie des situations
+à traiter.</p>
+<h3 id="dans-le-manuel-pe40-et-les-livrets">1.6 / Dans le manuel PE40 et
+les livrets</h3>
+<ul>
+<li><strong><span class="comment"
+data-comment-text="Plongeur encadré à 40 m : plonge jusqu&#39;à 40 m sous la direction d&#39;un guide de palanquée"
+title="Plongeur encadré à 40 m : plonge jusqu&#39;à 40 m sous la direction d&#39;un guide de palanquée">PE40</span></strong> : pas de compétence équivalente ; le plongeur
+encadré n’a pas à remonter un équipier.</li>
+<li><strong>Livret <span class="comment"
+data-comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"
+title="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface">PA20</span></strong> (point 15) : « Assister un plongeur en
+difficulté et le remonter jusqu’à la surface à vitesse contrôlée ».</li>
+<li><strong>Livret Plongeur Niveau 2</strong> (point 15) : « Assister un
+plongeur en difficulté jusqu’à la surface à vitesse contrôlée ».</li>
+</ul>
+<p>↪ <em>Cf. Commission Formation – CFA Plongée <span class="citation"
+data-cites="PE40">[<a
+href="https://plongee-fsgt.org/wp-content/uploads/2022/09/MdM-PE-40-2022-09-1.pdf"
+data-ref="ref-PE40" target="_blank" rel="noopener"><span
+class="cite-key">@PE40</span></a>]</span></em><br />
+↪ <em>Cf. Commission FORMATION PLONGÉE FSGT <span class="citation"
+data-cites="CertificationPA20">[<a
+href="https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-AUTONOME-20M-OPEN-WATER.pdf"
+data-ref="ref-CertificationPA20" target="_blank" rel="noopener"><span
+class="cite-key">@CertificationPA20</span></a>]</span></em><br />
+↪ <em>Cf. Commission FORMATION PLONGÉE FSGT <span class="citation"
+data-cites="CertificationP2">[<a
+href="https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-NIVEAU-2.pdf"
+data-ref="ref-CertificationP2" target="_blank" rel="noopener"><span
+class="cite-key">@CertificationP2</span></a>]</span></em></p>
+<h3 id="ce-que-les-documents-ne-précisent-pas">1.7 / Ce que les
+documents ne précisent pas</h3>
+<ul>
+<li>La façon de tenir l’équipier (la « prise »).</li>
+<li>Le gilet à utiliser : le sien, celui de l’équipier, ou les
+deux.</li>
+<li>La conduite à tenir face à une syncope.</li>
+<li>Les critères de réussite.</li>
+</ul>
+<h2 id="lassistance-en-six-temps">2. / L’assistance en six temps</h2>
+<table class="bordered striped"
+style="width: 95%; margin-left: auto; margin-right: auto">
+<caption>L’assistance en six temps</caption>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 46%" />
+<col style="width: 34%" />
+</colgroup>
+<thead>
+<tr>
+<th>Temps</th>
+<th>Geste</th>
+<th>Point clé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><ol type="1">
+<li>Repérer</li>
+</ol></td>
+<td>Voir le signe ou le comportement anormal</td>
+<td>Surveillance mutuelle</td>
+</tr>
+<tr>
+<td><ol start="2" type="1">
+<li>Intervenir</li>
+</ol></td>
+<td>Aller vers l’équipier, le saisir, l’empêcher de descendre</td>
+<td>Vite, sans prise de profondeur</td>
+</tr>
+<tr>
+<td><ol start="3" type="1">
+<li>Rassurer</li>
+</ol></td>
+<td>Face à face, regard, signes simples</td>
+<td>Prévenir l’autre équipier</td>
+</tr>
+<tr>
+<td><ol start="4" type="1">
+<li>Partir</li>
+</ol></td>
+<td>Un peu d’air dans le gilet pour décoller</td>
+<td>Peu d’efforts en profondeur</td>
+</tr>
+<tr>
+<td><ol start="5" type="1">
+<li>Remonter</li>
+</ol></td>
+<td>Purger, surveiller l’équipier et ses bulles</td>
+<td>Vitesse contrôlée, arrêt à 3 m</td>
+</tr>
+<tr>
+<td><ol start="6" type="1">
+<li>En surface</li>
+</ol></td>
+<td>Gonfler les gilets, se signaler, regrouper la palanquée</td>
+<td>Garder le visage de l’équipier hors de l’eau</td>
+</tr>
+</tbody>
+</table>
+<p>Le tableau est un repère général : le manuel ne décrit pas les
+gestes.</p>
+<figure>
+<img src="../resources/images/assister-un-plongeur-six-temps.svg"
+style="width:85.0%" data-fig-align="center"
+alt="Assister un plongeur en difficulté : les six temps, du fond à la surface" />
+<figcaption aria-hidden="true">Assister un plongeur en difficulté : les
+six temps, du fond à la surface</figcaption>
+</figure>
+<h2 id="repères-généraux">3. / Repères généraux</h2>
+<p>Cette section n’est pas tirée des manuels <span class="comment"
+data-comment-text="Fédération sportive et gymnique du travail"
+title="Fédération sportive et gymnique du travail">FSGT</span>. Ce sont des pratiques
+courantes, à vérifier avec ton instructeur : les techniques de prise
+varient d’une structure à l’autre.</p>
+<h3 id="repérer-la-difficulté">3.1 / Repérer la difficulté</h3>
+<ul>
+<li><strong>Les signes</strong> : essoufflement, froid, panne d’air, «
+ça ne va pas » (compétences 10a et 10b).</li>
+<li><strong>Les comportements</strong> : respiration rapide, beaucoup de
+bulles, regard fixe, gestes désordonnés, plongeur qui ne répond plus,
+qui descend ou qui monte sans contrôle.</li>
+<li>C’est le sens de la <strong>surveillance mutuelle</strong> :
+regarder régulièrement son équipier.</li>
+</ul>
+<h3 id="selon-la-situation">3.2 / Selon la situation</h3>
+<ul>
+<li><strong>Essoufflement</strong> : arrêter tout effort, faire expirer
+longuement, se stabiliser ; si ça ne passe pas, remonter de quelques
+mètres, puis jusqu’à la surface.</li>
+<li><strong>Panne d’air</strong> : donner son détendeur de secours
+(compétence 13), puis remonter ensemble.</li>
+<li><strong>Crampe</strong> : arrêter de palmer, étirer le muscle (tirer
+la pointe de la palme vers soi), puis remonter en palmant avec l’autre
+jambe ou à l’aide du gilet.</li>
+<li><strong>Malaise</strong> : prendre l’équipier en charge et
+remonter.</li>
+<li><strong>Incident matériel</strong> : aider à régler le problème si
+c’est simple, sinon remonter.</li>
+</ul>
+<h3 id="tenir-son-équipier">3.3 / Tenir son équipier</h3>
+<ul>
+<li>Une prise courante : <strong>face à face</strong>, une main qui
+tient fermement l’équipier par une sangle de son gilet ou au niveau de
+l’épaule.</li>
+<li>L’autre main reste libre pour <strong>ton inflateur</strong> et tes
+purges.</li>
+<li>Garde le <strong>contact visuel</strong> : tu vois son visage, son
+détendeur, ses bulles.</li>
+<li>Demande à ton instructeur la prise utilisée dans ton club.</li>
+</ul>
+<h3 id="remonter-à-deux">3.4 / Remonter à deux</h3>
+<ul>
+<li><strong>Le départ au gilet</strong> : un peu d’air dans ton gilet
+pour décoller, sans palmer fort. C’est ce que demande le manuel.</li>
+<li><strong>Ensuite</strong>, au palmage ou au gilet, au choix, mais
+<strong>à vitesse contrôlée</strong> : purge régulièrement, comme pour
+la compétence 14.</li>
+<li><strong>Surveille l’équipier</strong> : il doit expirer pendant la
+remontée. Ses bulles le montrent.</li>
+<li><strong>Arrêt à 3 m</strong>, tour d’horizon, puis approche lente de
+la surface.</li>
+</ul>
+<h3 id="en-surface">3.5 / En surface</h3>
+<ul>
+<li><strong>Gonfle le gilet de l’équipier</strong>, puis le tien : il
+doit flotter sans effort.</li>
+<li>Garde son <strong>visage hors de l’eau</strong> et surveille sa
+respiration.</li>
+<li><strong>Signale-toi</strong> au bateau. Le signe de détresse courant
+: un bras tendu, agité de haut en bas.</li>
+<li><strong>Regroupe la palanquée</strong> et préviens le directeur de
+plongée.</li>
+</ul>
+<h3 id="erreurs-fréquentes">3.6 / Erreurs fréquentes</h3>
+<ul>
+<li>Intervenir en palmant fort et s’essouffler soi-même.</li>
+<li>Laisser l’équipier descendre pendant qu’on l’approche.</li>
+<li>Partir sans contrôler son gilet et remonter trop vite à deux.</li>
+<li>Oublier l’autre équipier de la palanquée.</li>
+</ul>
+<h3 id="lien-avec-les-autres-compétences">3.7 / Lien avec les autres
+compétences</h3>
+<ul>
+<li><strong><a
+href="13-utiliser-une-source-d-air-de-secours-donneur-niveau2-fsgt.html"
+target="_blank" rel="noopener">Utiliser une source d’air de secours, en
+donneur (compétence 13)</a></strong> : la panne d’air.</li>
+<li><strong><a
+href="08b-gerer-sa-flottabilite-gilet-en-evolution-niveau2-fsgt.html"
+target="_blank" rel="noopener">Gilet en évolution (compétence
+8b)</a></strong> et <strong><a
+href="14-remonter-a-vitesse-controlee-niveau2-fsgt.html" target="_blank"
+rel="noopener">remonter à vitesse contrôlée (compétence 14)</a></strong>
+: la même remontée, à deux.</li>
+<li><strong><a
+href="10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.html"
+target="_blank" rel="noopener">Signes en évolution (compétence
+10b)</a></strong> : repérer la difficulté.</li>
+<li><strong><a href="21-prevention-des-risques-niveau2-fsgt.html"
+target="_blank" rel="noopener">Prévention des risques (thème
+21)</a></strong> : essoufflement, froid, <span class="comment"
+data-comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d&#39;azote formées dans l&#39;organisme après une remontée trop rapide ou sans paliers suffisants"
+title="Accident de désaturation, aussi appelé accident de décompression : bulles d&#39;azote formées dans l&#39;organisme après une remontée trop rapide ou sans paliers suffisants">ADD</span>.</li>
+</ul>
+<h2 id="pour-te-tester">4. / Pour te tester</h2>
+<ol type="1">
+<li>Repères-tu un équipier en difficulté, à ses signes ou à son
+comportement ?</li>
+<li>Interviens-tu vite, sans le laisser descendre ?</li>
+<li>Sais-tu le tenir face à face en gardant une main pour ton gilet
+?</li>
+<li>Le rassures-tu, et préviens-tu l’autre équipier ?</li>
+<li>Pars-tu au gilet, sans t’essouffler ?</li>
+<li>Contrôles-tu la vitesse de remontée à deux, avec un arrêt à 3 m
+?</li>
+<li>Vérifies-tu que ton équipier expire pendant la remontée ?</li>
+<li>En surface, gonfles-tu son gilet et te signales-tu au bateau ?</li>
+</ol>
+<h2 id="sources">5. / Sources</h2>
+<div id="refs" class="references csl-bib-body" data-entry-spacing="1"
+role="list">
+<div id="ref-PA20" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[1] </div><div
+class="csl-right-inline">COMMISSION FORMATION – CFA PLONGÉE. <em>OPEN
+WATER / PA20 Autonomous Diver 20m ISO 24801-2 / CMAS*</em> [en ligne].
+FSGT, [sans date]. Disponible à l'adresse: <a
+href="https://plongee-fsgt.org/wp-content/uploads/2026/03/MdM-OW_PA-20-2024-07.pdf"
+target="_blank"
+rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/03/MdM-OW_PA-20-2024-07.pdf</a></div>
+</div>
+<div id="ref-ManuelsLivrets" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[2] </div><div
+class="csl-right-inline">FSGT. Manuels et livrets. <em>Plongée -
+FSGT.org</em>. [en ligne]. Disponible à l'adresse: <a
+href="https://plongee-fsgt.org/manuels-et-livrets/">https://plongee-fsgt.org/manuels-et-livrets/</a></div>
+</div>
+<div id="ref-PE40" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[3] </div><div
+class="csl-right-inline">COMMISSION FORMATION – CFA PLONGÉE.
+<em>PLONGEUR ENCADRE 40M Supervised Deep Diver 40m</em> [en ligne].
+FSGT, [sans date]. Disponible à l'adresse: <a
+href="https://plongee-fsgt.org/wp-content/uploads/2022/09/MdM-PE-40-2022-09-1.pdf"
+target="_blank"
+rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2022/09/MdM-PE-40-2022-09-1.pdf</a></div>
+</div>
+<div id="ref-CertificationPA20" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[4] </div><div
+class="csl-right-inline">COMMISSION FORMATION PLONGÉE FSGT. <em>Livret
+de certification OPEN WATER - Plongeur Autonome 20m</em> [en ligne].
+FSGT, [sans date]. Disponible à l'adresse: <a
+href="https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-AUTONOME-20M-OPEN-WATER.pdf"
+target="_blank"
+rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-AUTONOME-20M-OPEN-WATER.pdf</a></div>
+</div>
+<div id="ref-CertificationP2" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[5] </div><div
+class="csl-right-inline">COMMISSION FORMATION PLONGÉE FSGT. <em>Livret
+de certification Plongeur Niveau 2</em> [en ligne]. FSGT, [sans date].
+Disponible à l'adresse: <a
+href="https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-NIVEAU-2.pdf"
+target="_blank"
+rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-NIVEAU-2.pdf</a></div>
+</div>
+</div>
+          </article>
+        </div>
+      </div>
+      <button class="lsr-iconbtn lsr-turn" id="prev" aria-label="Page précédente" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button>
+      <button class="lsr-iconbtn lsr-turn" id="next" aria-label="Page suivante" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>
+    </main>
+  </div>
+
+  <footer class="lsr-status" id="status" style="--p:0%">
+    <div class="lsr-progress" id="progress" role="slider" tabindex="0" aria-label="Progression de lecture" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <span id="ticks"></span><span class="lsr-progress__fill"></span><span class="lsr-progress__thumb"></span>
+    </div>
+    <div class="lsr-status__row"><span class="lsr-status__section" id="section"></span><span class="lsr-status__meta" id="position"></span></div>
+  </footer>
+
+  <div class="lsr-panel-wrap" id="settings" hidden>
+    <section class="lsr-panel" aria-label="Réglages de lecture">
+      <div class="lsr-panel__head"><h2>Réglages de lecture</h2><button class="lsr-iconbtn" id="set-close" aria-label="Fermer les réglages"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+      <fieldset class="lsr-field"><legend>Thème</legend>
+        <div class="lsr-swatches">
+          <button class="lsr-swatch" data-set="theme" data-val="auto" aria-pressed="false">Auto</button>
+          <button class="lsr-swatch" data-set="theme" data-val="light" data-theme="light" aria-pressed="false" style="background:var(--page);color:var(--ink)"><b>Aa</b>Clair</button>
+          <button class="lsr-swatch" data-set="theme" data-val="sepia" data-theme="sepia" aria-pressed="false" style="background:var(--page);color:var(--ink)"><b>Aa</b>Sépia</button>
+          <button class="lsr-swatch" data-set="theme" data-val="dark" data-theme="dark" aria-pressed="false" style="background:var(--page);color:var(--ink)"><b>Aa</b>Sombre</button>
+        </div></fieldset>
+      <fieldset class="lsr-field"><legend>Police</legend>
+        <div class="lsr-seg"><button data-set="font" data-val="sans" aria-pressed="false">Sans</button><button data-set="font" data-val="serif" aria-pressed="false">Serif</button><button data-set="font" data-val="mono" aria-pressed="false">Mono</button></div></fieldset>
+      <div class="lsr-field lsr-range"><div class="lsr-field__row"><label class="lsr-field__label" for="r-size">Taille du texte</label><span class="lsr-field__value" id="v-size"></span></div><input id="r-size" type="range" min="14" max="28" step="1"></div>
+      <div class="lsr-field lsr-range"><div class="lsr-field__row"><label class="lsr-field__label" for="r-leading">Interligne</label><span class="lsr-field__value" id="v-leading"></span></div><input id="r-leading" type="range" min="1.3" max="2" step="0.05"></div>
+      <fieldset class="lsr-field"><legend>Largeur du texte</legend>
+        <div class="lsr-seg"><button data-set="width" data-val="narrow" aria-pressed="false">Étroite</button><button data-set="width" data-val="medium" aria-pressed="false">Moyenne</button><button data-set="width" data-val="wide" aria-pressed="false">Large</button><button data-set="width" data-val="full" aria-pressed="false">Pleine</button></div></fieldset>
+      <fieldset class="lsr-field"><legend>Alignement</legend>
+        <div class="lsr-seg"><button data-set="align" data-val="left" aria-pressed="false">À gauche</button><button data-set="align" data-val="justify" aria-pressed="false">Justifié</button></div></fieldset>
+      <fieldset class="lsr-field"><legend>Affichage</legend>
+        <div class="lsr-seg"><button data-set="mode" data-val="scroll" aria-pressed="false">Défilement</button><button data-set="mode" data-val="pages" aria-pressed="false">Pages</button></div></fieldset>
+      <fieldset class="lsr-field"><legend>Position du volet</legend>
+        <div class="lsr-seg"><button data-set="tocSide" data-val="left" aria-pressed="false">À gauche</button><button data-set="tocSide" data-val="right" aria-pressed="false">À droite</button></div></fieldset>
+      <fieldset class="lsr-field"><legend>Ascenseur du volet</legend>
+        <div class="lsr-seg"><button data-set="tocScroll" data-val="show" aria-pressed="false">Affiché</button><button data-set="tocScroll" data-val="hide" aria-pressed="false">Masqué</button></div></fieldset>
+      <div class="lsr-field lsr-range"><div class="lsr-field__row"><label class="lsr-field__label" for="r-tocw">Largeur du volet</label><span class="lsr-field__value" id="v-tocw"></span></div><input id="r-tocw" type="range" min="200" max="560" step="8"></div>
+      <div class="lsr-panel__foot"><button class="lsr-btn" id="set-reset">Réinitialiser</button></div>
+    </section>
+  </div>
+
+  <div class="lsr-toast" id="toast" role="status" hidden></div>
+  <dialog class="lsr-zoom" id="zoom" aria-label="Image agrandie">
+    <div class="lsr-zoom__stage" id="zoom-stage"><img id="zoom-img" alt=""></div>
+    <p class="lsr-zoom__cap" id="zoom-cap"></p>
+    <button class="lsr-iconbtn lsr-zoom__close" id="zoom-close" aria-label="Fermer l'image" title="Fermer (Échap)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+  </dialog>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var KEY = 'liseuse:v1';
+  var WIDTH_EM = { narrow: 30, medium: 38, wide: 48, full: 0 };
+  var FONTS = { sans: 'var(--font-sans)', serif: 'var(--font-serif)', mono: 'var(--font-mono)' };
+  var THEMES = ['auto', 'light', 'sepia', 'dark'];
+  var THEME_LABEL = { auto: 'Auto', light: 'Clair', sepia: 'Sépia', dark: 'Sombre' };
+  var DEFAULTS = { theme: 'auto', font: 'sans', size: 17, leading: 1.65, width: 'medium', align: 'left', mode: 'scroll', tocSide: 'left', tocScroll: 'show', tocWidth: 296, tab: 'toc' };
+  var WPM = 230;
+
+  function q1(s, r) { return (r || document).querySelector(s); }
+  function qa(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* ---------- Reglages memorises ---------- */
+  var S = Object.assign({}, DEFAULTS);
+  try { Object.assign(S, JSON.parse(store(KEY + ':settings') || '{}')); } catch (e) {}
+  function sanitizeSettings() {
+    if (THEMES.indexOf(S.theme) < 0) S.theme = 'auto';
+    if (!(S.width in WIDTH_EM)) S.width = 'medium';
+    if (S.mode !== 'pages') S.mode = 'scroll';
+    if (S.align !== 'justify') S.align = 'left';
+    S.size = Math.min(28, Math.max(14, +S.size || 17));
+    S.leading = Math.min(2, Math.max(1.3, +S.leading || 1.65));
+    if (!FONTS[S.font]) S.font = 'sans';
+    if (S.tocSide !== 'right') S.tocSide = 'left';
+    if (S.tocScroll !== 'hide') S.tocScroll = 'show';
+    S.tocWidth = Math.min(560, Math.max(200, Math.round(+S.tocWidth || 296)));
+    if (S.tab !== 'lib') S.tab = 'toc';
+  }
+  sanitizeSettings();
+  function saveSettings() { store(KEY + ':settings', JSON.stringify(S)); }
+
+  var root = document.documentElement;
+  var app = q1('#app'), viewport = q1('#viewport'), host = q1('#host'), article = q1('#doc'), sidebar = q1('#sidebar');
+  var tocEl = q1('#toc'), statusEl = q1('#status'), progress = q1('#progress');
+  var libEl = q1('#lib');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var narrowMQ = window.matchMedia('(max-width: 899px)');
+  var coarseMQ = window.matchMedia('(pointer: coarse)');
+  var POS_KEY = KEY + ':pos:' + location.pathname;
+  var TOC_KEY = KEY + ':toc:' + location.pathname;
+  if (!libEl) S.tab = 'toc';
+
+  var st = { headings: [], words: 0, page: 0, pages: 1, step: 1, laid: 'scroll', tocIdx: -2, hits: [], hit: -1, scope: 'doc', moved: false };
+
+  function showMsg(text, ms) {
+    var t = q1('#toast'); t.textContent = text; t.hidden = false;
+    clearTimeout(showMsg.t); showMsg.t = setTimeout(function () { t.hidden = true; }, ms || 6000);
+  }
+
+  /* ---------- Sommaire ----------
+     Source : le sommaire de Pandoc (--toc, profondeur --toc-depth), aplati
+     en une liste a niveaux. Sans --toc : les titres h1 a h4 du document. */
+  function buildToc() {
+    var src = q1('#TOC'), list = [];
+    if (src) {
+      qa('a[href^="#"]', src).forEach(function (a) {
+        var id = decodeURIComponent(a.getAttribute('href').slice(1)), el = id && document.getElementById(id);
+        if (!el || !article.contains(el)) return;
+        var depth = 0, n = a.parentNode;
+        while (n && n !== src) { if (n.tagName === 'UL' || n.tagName === 'OL') depth++; n = n.parentNode; }
+        list.push({ el: el, id: id, level: depth, text: a.textContent.trim().replace(/\s+/g, ' ') });
+      });
+      src.remove();
+    }
+    if (!list.length) {
+      qa('h1,h2,h3,h4', article).forEach(function (h, i) {
+        if (!h.textContent.trim() || h.closest('#title-block-header')) return;
+        if (!h.id) h.id = 'lsr-titre-' + i;
+        list.push({ el: h, id: h.id, level: +h.tagName.charAt(1), text: h.textContent.trim().replace(/\s+/g, ' ') });
+      });
+    }
+    st.headings = list.map(function (h) { h.top = 0; h.page = 0; return h; });
+    var min = list.reduce(function (m, h) { return Math.min(m, h.level); }, 9);
+    tocEl.textContent = '';
+    if (!list.length) {
+      var p = document.createElement('p'); p.className = 'lsr-toc__empty';
+      p.textContent = 'Ce document ne contient aucun titre. Utilisez la recherche ou la barre de progression pour naviguer.';
+      tocEl.replaceWith(p); p.id = 'toc'; tocEl = p; return;
+    }
+    list.forEach(function (h) { h.lvl = Math.min(5, h.level - min); });
+    var folded = {};
+    try { (JSON.parse(store(TOC_KEY) || '[]') || []).forEach(function (id) { folded[id] = true; }); } catch (e) {}
+    list.forEach(function (h, i) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      li.style.setProperty('--lvl', h.lvl);
+      a.href = '#' + h.id; a.dataset.i = i; a.dataset.level = h.lvl; a.style.setProperty('--lvl', h.lvl); a.textContent = h.text;
+      h.li = li; h.kids = !!(list[i + 1] && list[i + 1].lvl > h.lvl);
+      h.folded = h.kids && !!folded[h.id];
+      if (h.kids) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'lsr-toc__chev'; b.dataset.fold = i;
+        h.chev = b; tocEl.classList.add('has-tree');
+        li.appendChild(b);
+      }
+      li.appendChild(a); tocEl.appendChild(li);
+    });
+    applyFold();
+    st.tocIdx = -2;
+  }
+  /* Repli du sommaire : un titre replie cache tous les titres qui le suivent
+     et sont plus profonds que lui, jusqu'au prochain titre de meme niveau ou
+     moins profond. L'etat est memorise par document. */
+  function applyFold() {
+    var hideBelow = Infinity;
+    st.headings.forEach(function (h) {
+      if (h.lvl > hideBelow) { h.li.hidden = true; return; }
+      hideBelow = h.folded ? h.lvl : Infinity;
+      h.li.hidden = false;
+      if (h.chev) {
+        h.chev.setAttribute('aria-expanded', String(!h.folded));
+        h.chev.setAttribute('aria-label', (h.folded ? 'Déplier « ' : 'Replier « ') + h.text + ' »');
+        h.chev.title = h.folded ? 'Déplier' : 'Replier';
+      }
+    });
+  }
+  function saveFold() {
+    applyFold();
+    store(TOC_KEY, JSON.stringify(st.headings.filter(function (x) { return x.folded; }).map(function (x) { return x.id; })));
+    st.tocIdx = -2; update();
+  }
+  function setFold(i, folded) {
+    var h = st.headings[i]; if (!h || !h.kids) return;
+    h.folded = folded;
+    saveFold();
+  }
+  /* Clic sur un titre du sommaire : ce titre et ses parents se deplient,
+     tous les autres titres se replient (comportement « accordeon »). */
+  function openOnly(i) {
+    var h = st.headings[i]; if (!h) return;
+    var keep = {}, lvl = h.lvl;
+    keep[i] = true;
+    for (var j = i - 1; j >= 0 && lvl > 0; j--) if (st.headings[j].lvl < lvl) { keep[j] = true; lvl = st.headings[j].lvl; }
+    st.headings.forEach(function (x, k) { if (x.kids) x.folded = !keep[k]; });
+    saveFold();
+  }
+  tocEl.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.lsr-toc__chev'); if (!b) return;
+    e.preventDefault();
+    var i = +b.dataset.fold;
+    // Alt + clic : replie ou deplie aussi tous les sous-niveaux.
+    if (e.altKey) {
+      var h = st.headings[i], f = !h.folded;
+      for (var j = i; j < st.headings.length && (j === i || st.headings[j].lvl > h.lvl); j++) if (st.headings[j].kids) st.headings[j].folded = f;
+      setFold(i, f);
+    } else setFold(i, !st.headings[i].folded);
+  });
+
+  /* ---------- Bibliotheque ---------- */
+  function fileOf(href) { return decodeURIComponent(String(href || '').split('#')[0].split('?')[0].split(/[\\/]/).pop() || ''); }
+  function buildLib() {
+    if (!libEl) return;
+    var here = fileOf(location.pathname), current = null;
+    qa('a', libEl).forEach(function (a) {
+      if (here && fileOf(a.getAttribute('href')) === here) {
+        a.setAttribute('aria-current', 'page'); current = a;
+        var d = a.closest('details'); if (d) { d.open = true; d.classList.add('in-path'); }
+      }
+    });
+    var filter = q1('#lib-filter');
+    filter.addEventListener('input', function () {
+      var q = norm(this.value.trim());
+      qa('details', libEl).forEach(function (d) {
+        if (!d.dataset.was) d.dataset.was = d.open ? '1' : '0';
+        var any = false;
+        qa('li', d).forEach(function (li) { var ok = !q || norm(li.textContent).indexOf(q) !== -1; li.hidden = !ok; if (ok) any = true; });
+        if (!q) any = any || norm(d.querySelector('summary').textContent).indexOf(q) !== -1;
+        d.hidden = !any;
+        d.open = q ? any : d.dataset.was === '1';
+        if (!q) delete d.dataset.was;
+      });
+    });
+    st.libCurrent = current;
+  }
+  function applyTab() {
+    var lib = q1('#pane-lib');
+    if (!lib) return;
+    lib.hidden = S.tab !== 'lib';
+    q1('#pane-toc').hidden = S.tab === 'lib';
+    if (S.tab === 'lib' && st.libCurrent) { var r = st.libCurrent.getBoundingClientRect(), sr = sidebar.getBoundingClientRect(); if (r.bottom > sr.bottom || r.top < sr.top) sidebar.scrollTop += r.top - sr.top - sr.height / 3; }
+    st.tocIdx = -2; update();
+  }
+
+  /* ---------- Mise en page (defilement / pages) ---------- */
+  function vpad() { return parseFloat(getComputedStyle(host).paddingLeft) || 16; }
+  function applyArticleVars() {
+    article.style.setProperty('--read-size', S.size + 'px');
+    article.style.setProperty('--read-leading', S.leading);
+    article.style.setProperty('--read-font', FONTS[S.font]);
+    article.classList.toggle('is-justified', S.align === 'justify');
+  }
+  var PAGED_PROPS = ['width', 'height', 'columnWidth', 'columnGap', 'columnFill', 'transform', 'transition'];
+  function relayout(frac) {
+    if (frac === undefined) frac = getFrac();
+    var paged = S.mode === 'pages';
+    viewport.classList.toggle('is-paged', paged);
+    applyArticleVars();
+    if (paged) {
+      viewport.scrollTop = 0;
+      var padX = vpad(), padY = parseFloat(getComputedStyle(host).paddingTop) || 32;
+      var avail = viewport.clientWidth - 2 * padX;
+      var W = Math.max(200, Math.floor(WIDTH_EM[S.width] ? Math.min(WIDTH_EM[S.width] * S.size, avail) : avail));
+      var H = Math.max(120, Math.floor(viewport.clientHeight - 2 * padY));
+      var G = Math.max(64, viewport.clientWidth);
+      article.classList.add('paged');
+      article.style.maxWidth = 'none';
+      article.style.setProperty('--page-h', H + 'px');
+      article.style.width = W + 'px'; article.style.height = H + 'px';
+      article.style.columnWidth = W + 'px'; article.style.columnGap = G + 'px'; article.style.columnFill = 'auto';
+      article.style.transition = 'none'; article.style.transform = 'none';
+      st.step = W + G;
+      st.pages = Math.max(1, Math.round((article.scrollWidth + G) / st.step));
+    } else {
+      article.classList.remove('paged');
+      PAGED_PROPS.forEach(function (p) { article.style[p] = ''; });
+      article.style.maxWidth = WIDTH_EM[S.width] ? WIDTH_EM[S.width] + 'em' : 'none';
+      st.pages = 1;
+    }
+    st.laid = S.mode;
+    measure();
+    setFrac(frac);
+    if (paged) { void article.offsetWidth; article.style.transition = reduce ? 'none' : 'transform .18s ease-out'; }
+    q1('#prev').hidden = q1('#next').hidden = !paged;
+    update();
+  }
+  function measure() {
+    var hostTop = host.getBoundingClientRect().top, aLeft = article.getBoundingClientRect().left;
+    st.headings.forEach(function (h) {
+      var r = h.el.getBoundingClientRect();
+      h.top = r.top - hostTop;
+      h.page = st.laid === 'pages' ? Math.max(0, Math.min(st.pages - 1, Math.floor((r.left - aLeft + 2) / st.step))) : 0;
+    });
+    renderTicks();
+  }
+  function scrollMax() { return Math.max(0, viewport.scrollHeight - viewport.clientHeight); }
+  function getFrac() {
+    if (st.laid === 'pages') return st.pages > 1 ? st.page / (st.pages - 1) : 0;
+    var m = scrollMax(); return m > 0 ? viewport.scrollTop / m : 0;
+  }
+  function setFrac(f) {
+    f = Math.min(1, Math.max(0, f || 0));
+    if (st.laid === 'pages') setPage(Math.round(f * (st.pages - 1)), true);
+    else viewport.scrollTop = f * scrollMax();
+  }
+  function setPage(n, instant) {
+    n = Math.max(0, Math.min(st.pages - 1, n));
+    st.page = n;
+    if (instant) { var t = article.style.transition; article.style.transition = 'none'; article.style.transform = 'translateX(' + (-n * st.step) + 'px)'; void article.offsetWidth; article.style.transition = t; }
+    else article.style.transform = 'translateX(' + (-n * st.step) + 'px)';
+    update();
+  }
+  function turn(d) { if (st.laid === 'pages') setPage(st.page + d); }
+  function pageOf(el) { return Math.max(0, Math.min(st.pages - 1, Math.floor((el.getBoundingClientRect().left - article.getBoundingClientRect().left + 2) / st.step))); }
+  function goTo(el, instant) {
+    if (st.laid === 'pages') setPage(pageOf(el), instant);
+    else {
+      var top = el.getBoundingClientRect().top - host.getBoundingClientRect().top - 24;
+      viewport.scrollTo({ top: Math.max(0, top), behavior: (reduce || instant) ? 'auto' : 'smooth' });
+    }
+  }
+  function renderTicks() {
+    var t = q1('#ticks'); t.textContent = '';
+    var min = st.headings.reduce(function (m, h) { return Math.min(m, h.level); }, 9);
+    var list = st.headings.filter(function (h) { return h.level <= min + 1; });
+    if (list.length > 40) list = st.headings.filter(function (h) { return h.level === min; });
+    var m = scrollMax();
+    list.forEach(function (h) {
+      var f = st.laid === 'pages' ? (st.pages > 1 ? h.page / (st.pages - 1) : 0) : (m > 0 ? Math.min(1, h.top / m) : 0);
+      var i = document.createElement('i'); i.className = 'lsr-progress__tick'; i.style.left = (f * 100).toFixed(2) + '%'; i.title = h.text; t.appendChild(i);
+    });
+  }
+
+  /* ---------- Position, section courante, etat ---------- */
+  var saveT;
+  function currentHeading() {
+    var idx = -1, i;
+    if (st.laid === 'pages') { for (i = 0; i < st.headings.length; i++) if (st.headings[i].page <= st.page) idx = i; }
+    else { var y = viewport.scrollTop + 96; for (i = 0; i < st.headings.length; i++) if (st.headings[i].top <= y) idx = i; }
+    return idx;
+  }
+  function update() {
+    var f = getFrac(), pct = Math.round(f * 100);
+    statusEl.style.setProperty('--p', (f * 100).toFixed(2) + '%');
+    progress.setAttribute('aria-valuenow', pct);
+    var idx = currentHeading();
+    if (idx !== st.tocIdx) {
+      st.tocIdx = idx;
+      qa('#toc a[aria-current]').forEach(function (a) { a.removeAttribute('aria-current'); });
+      // Section courante dans un niveau replie : on surligne le titre replie
+      // qui la contient (le plus proche titre visible qui la precede).
+      var vis = idx;
+      while (vis >= 0 && st.headings[vis].li && st.headings[vis].li.hidden) vis--;
+      var a = vis >= 0 ? q1('#toc a[data-i="' + vis + '"]') : null;
+      if (a) {
+        a.setAttribute('aria-current', 'location');
+        if (S.tab === 'toc') {
+          var r = a.getBoundingClientRect(), sr = sidebar.getBoundingClientRect();
+          if (sr.height) { if (r.top < sr.top + 8) sidebar.scrollTop -= sr.top + 8 - r.top; else if (r.bottom > sr.bottom - 8) sidebar.scrollTop += r.bottom - (sr.bottom - 8); }
+        }
+      }
+      var label = '';
+      if (idx >= 0) {
+        var h = st.headings[idx], parent = null;
+        for (var j = idx - 1; j >= 0; j--) if (st.headings[j].level < h.level) { parent = st.headings[j]; break; }
+        label = (parent ? parent.text + ' › ' : '') + h.text;
+      }
+      q1('#section').textContent = label;
+    }
+    var rem = st.words * (1 - f) / WPM, end = f >= 0.995;
+    var remTxt = end ? 'fin du document' : (rem < 1 ? 'moins d\'1 min restante' : '≈ ' + Math.ceil(rem) + ' min restantes');
+    q1('#position').textContent = st.laid === 'pages' ? 'Page ' + (st.page + 1) + ' / ' + st.pages + ' · ' + remTxt : pct + ' % · ' + remTxt;
+    q1('#prev').disabled = st.page <= 0; q1('#next').disabled = st.page >= st.pages - 1;
+    clearTimeout(saveT);
+    saveT = setTimeout(function () { store(POS_KEY, f.toFixed(4)); }, 300);
+  }
+  var raf = 0;
+  viewport.addEventListener('scroll', function () {
+    if (st.laid === 'pages') { viewport.scrollLeft = 0; viewport.scrollTop = 0; return; }
+    hideTip();
+    if (!raf) raf = requestAnimationFrame(function () { raf = 0; update(); });
+  });
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (ev) { window.addEventListener(ev, function () { st.moved = true; }, { passive: true, capture: true }); });
+
+  /* ---------- Curseur de progression ---------- */
+  function fromPointer(e) { var r = progress.getBoundingClientRect(); setFrac((e.clientX - r.left) / r.width); }
+  var dragging = false;
+  progress.addEventListener('pointerdown', function (e) { dragging = true; progress.setPointerCapture(e.pointerId); fromPointer(e); });
+  progress.addEventListener('pointermove', function (e) { if (dragging) fromPointer(e); });
+  progress.addEventListener('pointerup', function () { dragging = false; });
+  progress.addEventListener('pointercancel', function () { dragging = false; });
+  progress.addEventListener('keydown', function (e) {
+    var d = { ArrowLeft: -0.02, ArrowDown: -0.02, ArrowRight: 0.02, ArrowUp: 0.02, PageUp: -0.1, PageDown: 0.1 }[e.key];
+    if (e.key === 'Home') setFrac(0); else if (e.key === 'End') setFrac(1); else if (d) setFrac(getFrac() + d); else return;
+    e.preventDefault(); e.stopPropagation();
+  });
+
+  /* ---------- Tourner les pages ---------- */
+  q1('#prev').addEventListener('click', function () { turn(-1); });
+  q1('#next').addEventListener('click', function () { turn(1); });
+  var lastWheel = 0;
+  viewport.addEventListener('wheel', function (e) {
+    if (st.laid !== 'pages') return;
+    e.preventDefault();
+    var now = Date.now(); if (now - lastWheel < 380) return;
+    var d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    if (Math.abs(d) < 4) return;
+    lastWheel = now; turn(d > 0 ? 1 : -1);
+  }, { passive: false });
+  var sx = 0, sy = 0;
+  viewport.addEventListener('pointerdown', function (e) { sx = e.clientX; sy = e.clientY; });
+  viewport.addEventListener('pointerup', function (e) {
+    if (st.laid !== 'pages' || e.pointerType === 'mouse') return;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) turn(dx < 0 ? 1 : -1);
+  });
+  viewport.addEventListener('click', function (e) {
+    if (st.laid !== 'pages' || !coarseMQ.matches) return;
+    var sel = window.getSelection && String(window.getSelection()); if (sel) return;
+    if (e.target.closest && e.target.closest('a,button,input,select,textarea,summary,label')) return;
+    var r = viewport.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
+    if (x < 0.22) turn(-1); else if (x > 0.78) turn(1);
+  });
+
+  /* ---------- Liens internes (document et sommaire) ---------- */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var inToc = tocEl.contains(a);
+    if (!inToc && !article.contains(a)) return;
+    var id = decodeURIComponent(a.getAttribute('href').slice(1));
+    var t = id ? document.getElementById(id) : article;
+    if (!t || !article.contains(t)) return;
+    e.preventDefault();
+    if (inToc && a.dataset.i) openOnly(+a.dataset.i);
+    goTo(t);
+    try { history.replaceState(null, '', id ? '#' + encodeURIComponent(id) : location.pathname + location.search); } catch (err) {}
+    if (inToc && narrowMQ.matches) setSidebar(false);
+  });
+
+  /* ---------- Recherche dans le document ---------- */
+  function norm(s) { return s.replace(/[^\u0000-\u007f]/g, function (c) { return c.normalize('NFD').charAt(0); }).toLowerCase(); }
+  var HTML_NS = 'http://www.w3.org/1999/xhtml';
+  function clearHits(silent) {
+    qa('mark.lsr-hit', article).forEach(function (m) { var p = m.parentNode; if (!p) return; p.replaceChild(document.createTextNode(m.textContent), m); p.normalize(); });
+    st.hits = []; st.hit = -1;
+    if (!silent) q1('#qcount').textContent = '';
+  }
+  function runSearch(q) {
+    clearHits(true);
+    q = q.trim();
+    if (q.length < 2) { q1('#qcount').textContent = ''; return; }
+    var nq = norm(q), nodes = [], w = document.createTreeWalker(article, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = w.nextNode())) {
+      var par = n.parentNode;
+      if (par.namespaceURI !== HTML_NS || /^(STYLE|SCRIPT|TEXTAREA|OPTION)/.test(par.tagName) || !n.data.trim()) continue;
+      nodes.push(n);
+    }
+    var count = 0;
+    nodes.forEach(function (node) {
+      if (count > 2000) return;
+      var hay = norm(node.data), idx = [], i = -1;
+      while ((i = hay.indexOf(nq, i + 1)) !== -1) { idx.push(i); i += nq.length - 1; }
+      for (var k = idx.length - 1; k >= 0; k--) {
+        var r = document.createRange(); r.setStart(node, idx[k]); r.setEnd(node, idx[k] + nq.length);
+        var m = document.createElement('mark'); m.className = 'lsr-hit'; r.surroundContents(m); count++;
+      }
+    });
+    st.hits = qa('mark.lsr-hit', article);
+    if (st.laid === 'pages') relayout(); else measure();
+    if (st.hits.length) gotoHit(0); else q1('#qcount').textContent = 'Aucun résultat';
+  }
+  function gotoHit(i) {
+    if (!st.hits.length) return;
+    i = (i + st.hits.length) % st.hits.length;
+    if (st.hits[st.hit]) st.hits[st.hit].removeAttribute('data-current');
+    st.hit = i;
+    var m = st.hits[i]; m.setAttribute('data-current', '');
+    var d = m.closest('details'); while (d) { d.open = true; d = d.parentElement && d.parentElement.closest('details'); }
+    q1('#qcount').textContent = (i + 1) + ' / ' + st.hits.length;
+    if (st.laid === 'pages') setPage(pageOf(m));
+    else {
+      var top = m.getBoundingClientRect().top - viewport.getBoundingClientRect().top;
+      if (top < 80 || top > viewport.clientHeight - 120) viewport.scrollTo({ top: Math.max(0, viewport.scrollTop + top - viewport.clientHeight / 3), behavior: reduce ? 'auto' : 'smooth' });
+    }
+  }
+
+  /* ---------- Recherche dans tous les documents de la bibliotheque ----------
+     Les pages sont lues par fetch() : il faut qu'elles soient servies en
+     http (lanceur ouvrir-la-liseuse), pas ouvertes en file://. */
+  var globalEl = q1('#global'), cache = null;
+  function buildCache() {
+    if (cache) return cache;
+    var links = libEl ? qa('a[href]', libEl) : [];
+    cache = Promise.all(links.map(function (a) {
+      var url = a.getAttribute('href'), title = a.textContent.trim().replace(/\s+/g, ' ');
+      return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (html) {
+        var d = new DOMParser().parseFromString(html, 'text/html');
+        var box = d.querySelector('#doc, .lsr-doc, .reading-content'); if (!box) return null;
+        var items = [], anchor = '', section = '';
+        qa('h1,h2,h3,h4,h5,h6,p,li,td,th,dt,dd,figcaption', box).forEach(function (el) {
+          if (/^H\d/.test(el.tagName)) { if (el.id) anchor = el.id; section = el.textContent.trim().replace(/\s+/g, ' '); }
+          if (/^(LI|TD|TH|DD)/.test(el.tagName) && el.querySelector('p,li')) return;
+          var text = el.textContent.replace(/\s+/g, ' ').trim();
+          if (text) items.push({ text: text, ntext: norm(text), id: el.id || anchor, section: section });
+        });
+        return { url: url, title: title, items: items };
+      }).catch(function () { return null; });
+    })).then(function (list) { return list.filter(Boolean); });
+    return cache;
+  }
+  function excerptNode(text, at, len) {
+    var span = document.createElement('span');
+    var s = Math.max(0, at - 60), e = Math.min(text.length, at + len + 80);
+    span.appendChild(document.createTextNode((s > 0 ? '… ' : '') + text.slice(s, at)));
+    var m = document.createElement('mark'); m.textContent = text.slice(at, at + len); span.appendChild(m);
+    span.appendChild(document.createTextNode(text.slice(at + len, e) + (e < text.length ? ' …' : '')));
+    return span;
+  }
+  var gT, gSeq = 0;
+  function runGlobal(q) {
+    q = q.trim(); var seq = ++gSeq;
+    globalEl.hidden = false; globalEl.textContent = '';
+    var msg = document.createElement('p'); globalEl.appendChild(msg);
+    if (q.length < 2) { msg.textContent = 'Saisissez au moins deux caractères.'; q1('#qcount').textContent = ''; return; }
+    msg.textContent = 'Recherche en cours…';
+    buildCache().then(function (docs) {
+      if (seq !== gSeq) return;
+      globalEl.textContent = '';
+      if (!docs.length) {
+        var p = document.createElement('p');
+        p.textContent = 'Les autres documents ne peuvent pas être lus : ouvrez la bibliothèque par le lanceur (ouvrir-la-liseuse), qui la sert en http.';
+        globalEl.appendChild(p); q1('#qcount').textContent = ''; return;
+      }
+      var nq = norm(q), out = [], total = 0;
+      docs.forEach(function (doc) {
+        doc.items.forEach(function (it) {
+          var at = it.ntext.indexOf(nq);
+          if (at === -1) return;
+          total++;
+          if (out.length < 80) out.push({ doc: doc, it: it, at: at });
+        });
+      });
+      q1('#qcount').textContent = total ? total + ' résultat' + (total > 1 ? 's' : '') : 'Aucun résultat';
+      if (!out.length) { var none = document.createElement('p'); none.textContent = 'Aucun résultat dans les ' + docs.length + ' documents de la bibliothèque.'; globalEl.appendChild(none); return; }
+      var ol = document.createElement('ol');
+      out.forEach(function (r) {
+        var li = document.createElement('li'), a = document.createElement('a'), strong = document.createElement('strong');
+        a.href = r.doc.url + '?sq=' + encodeURIComponent(q) + (r.it.id ? '#' + encodeURIComponent(r.it.id) : '');
+        strong.textContent = r.doc.title;
+        if (r.it.section && r.it.section !== r.doc.title) { var sm = document.createElement('small'); sm.textContent = ' › ' + r.it.section; strong.appendChild(sm); }
+        a.appendChild(strong); a.appendChild(excerptNode(r.it.text, r.at, nq.length));
+        li.appendChild(a); ol.appendChild(li);
+      });
+      globalEl.appendChild(ol);
+      if (total > out.length) { var more = document.createElement('p'); more.textContent = 'Seuls les ' + out.length + ' premiers résultats sont montrés : précisez la recherche.'; globalEl.appendChild(more); }
+    });
+  }
+  function setScope(scope) {
+    st.scope = libEl && scope === 'all' ? 'all' : 'doc';
+    qa('[data-scope]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.scope === st.scope)); });
+    q1('#q').placeholder = st.scope === 'all' ? 'Rechercher dans tous les documents' : 'Rechercher dans le document';
+    q1('#q-prev').hidden = q1('#q-next').hidden = st.scope === 'all';
+    var v = q1('#q').value;
+    if (st.scope === 'all') { clearHits(true); runGlobal(v); }
+    else { gSeq++; globalEl.hidden = true; globalEl.textContent = ''; q1('#qcount').textContent = ''; if (v.trim().length >= 2) runSearch(v); }
+  }
+  qa('[data-scope]').forEach(function (b) { b.addEventListener('click', function () { setScope(b.dataset.scope); q1('#q').focus(); }); });
+
+  function setSearch(open, scope) {
+    q1('#searchbar').hidden = !open;
+    q1('#btn-search').setAttribute('aria-expanded', String(open));
+    if (open) {
+      if (scope) setScope(scope);
+      q1('#q').focus(); q1('#q').select();
+      if (st.scope === 'doc' && q1('#q').value.trim().length >= 2 && !st.hits.length) runSearch(q1('#q').value);
+    } else { clearHits(); gSeq++; globalEl.hidden = true; }
+    scheduleRelayout();
+  }
+  var qT;
+  q1('#q').addEventListener('input', function () {
+    clearTimeout(qT); var v = this.value;
+    qT = setTimeout(function () { if (st.scope === 'all') runGlobal(v); else runSearch(v); }, st.scope === 'all' ? 220 : 140);
+  });
+  q1('#q').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (st.scope === 'all') { var first = q1('#global a'); if (first) first.focus(); else runGlobal(this.value); }
+      else if (!st.hits.length) runSearch(this.value); else gotoHit(st.hit + (e.shiftKey ? -1 : 1));
+    }
+    else if (e.key === 'Escape') { e.stopPropagation(); setSearch(false); q1('#btn-search').focus(); }
+  });
+  q1('#q-next').addEventListener('click', function () { gotoHit(st.hit + 1); });
+  q1('#q-prev').addEventListener('click', function () { gotoHit(st.hit - 1); });
+  q1('#q-close').addEventListener('click', function () { setSearch(false); q1('#btn-search').focus(); });
+  q1('#btn-search').addEventListener('click', function () { setSearch(q1('#searchbar').hidden); });
+
+  /* ---------- Reglages ---------- */
+  function syncPanel() {
+    qa('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(String(S[b.dataset.set]) === b.dataset.val)); });
+    q1('#r-size').value = S.size; q1('#r-leading').value = S.leading;
+    q1('#r-tocw').value = S.tocWidth; q1('#v-tocw').textContent = Math.round(effTocW()) + ' px';
+    q1('#v-size').textContent = S.size + ' px'; q1('#v-leading').textContent = String(+S.leading.toFixed(2)).replace('.', ',');
+  }
+  function applyTheme() {
+    root.setAttribute('data-liseuse', S.theme);
+    root.style.colorScheme = S.theme === 'dark' ? 'dark' : (S.theme === 'auto' ? 'light dark' : 'light');
+  }
+  function change(key, val) {
+    var before = getFrac(); S[key] = val; saveSettings(); syncPanel();
+    if (key === 'theme') { applyTheme(); return; }
+    if (key === 'tocSide' || key === 'tocScroll') { applyToc(); return; }
+    if (key === 'tab') { applyTab(); return; }
+    relayout(before);
+    if (key === 'mode' && val === 'pages') viewport.focus({ preventScroll: true });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-set]'); if (!b) return;
+    change(b.dataset.set, b.dataset.val);
+  });
+  q1('#r-size').addEventListener('input', function () { change('size', +this.value); });
+  q1('#r-leading').addEventListener('input', function () { change('leading', +this.value); });
+  q1('#set-reset').addEventListener('click', function () {
+    var before = getFrac(), tab = S.tab; S = Object.assign({}, DEFAULTS, { tab: tab }); saveSettings(); applyToc(); syncPanel(); applyTheme(); relayout(before);
+  });
+  function setSettings(open) {
+    q1('#settings').hidden = !open;
+    q1('#btn-settings').setAttribute('aria-expanded', String(open));
+    if (open) { var b = q1('#settings [aria-pressed="true"]') || q1('#set-close'); b.focus(); }
+  }
+  q1('#btn-settings').addEventListener('click', function () { setSettings(q1('#settings').hidden); });
+  q1('#set-close').addEventListener('click', function () { setSettings(false); q1('#btn-settings').focus(); });
+  document.addEventListener('pointerdown', function (e) {
+    if (q1('#settings').hidden) return;
+    if (!e.target.closest('#settings') && !e.target.closest('#btn-settings')) setSettings(false);
+  });
+
+  /* ---------- Largeur et cote du volet ---------- */
+  var resizer = q1('#resizer'), bodyEl = q1('.lsr-shell__body');
+  var TOC_MIN = 200, TOC_DEFAULT = 296;
+  function tocMax() { return Math.max(TOC_MIN, Math.min(560, Math.floor((bodyEl.clientWidth || 900) * 0.6))); }
+  function effTocW() { return Math.min(Math.max(S.tocWidth, TOC_MIN), tocMax()); }
+  function applyToc() {
+    var w = effTocW(), mx = tocMax();
+    app.dataset.tocSide = S.tocSide;
+    root.setAttribute('data-toc-scroll', S.tocScroll);
+    app.style.setProperty('--toc-w', w + 'px');
+    resizer.setAttribute('aria-valuenow', w); resizer.setAttribute('aria-valuemax', mx);
+    var r = q1('#r-tocw'); r.max = mx; r.value = w;
+    q1('#v-tocw').textContent = w + ' px';
+    q1('#toc-line').setAttribute('d', S.tocSide === 'right' ? 'M10 3v10' : 'M6 3v10');
+  }
+  function setTocWidth(w, persist) {
+    S.tocWidth = Math.round(Math.min(Math.max(w, TOC_MIN), tocMax()));
+    applyToc();
+    if (persist) saveSettings();
+  }
+  var rz = null;
+  resizer.addEventListener('pointerdown', function (e) { rz = { x: e.clientX, w: effTocW() }; resizer.setPointerCapture(e.pointerId); resizer.setAttribute('data-drag', ''); e.preventDefault(); });
+  resizer.addEventListener('pointermove', function (e) { if (!rz) return; var dx = e.clientX - rz.x; setTocWidth(S.tocSide === 'left' ? rz.w + dx : rz.w - dx, false); });
+  function endDrag() { if (!rz) return; rz = null; resizer.removeAttribute('data-drag'); saveSettings(); }
+  resizer.addEventListener('pointerup', endDrag);
+  resizer.addEventListener('pointercancel', endDrag);
+  resizer.addEventListener('dblclick', function () { setTocWidth(TOC_DEFAULT, true); });
+  resizer.addEventListener('keydown', function (e) {
+    var step = e.shiftKey ? 48 : 16, grow = S.tocSide === 'left' ? 'ArrowRight' : 'ArrowLeft', shrink = S.tocSide === 'left' ? 'ArrowLeft' : 'ArrowRight';
+    if (e.key === grow) setTocWidth(effTocW() + step, true);
+    else if (e.key === shrink) setTocWidth(effTocW() - step, true);
+    else if (e.key === 'Home') setTocWidth(TOC_MIN, true);
+    else if (e.key === 'End') setTocWidth(tocMax(), true);
+    else if (e.key === 'Enter') setTocWidth(TOC_DEFAULT, true);
+    else return;
+    e.preventDefault(); e.stopPropagation();
+  });
+  q1('#r-tocw').addEventListener('input', function () { setTocWidth(+this.value, true); });
+
+  /* ---------- Volet (tiroir / colonne) ---------- */
+  function setSidebar(open) {
+    app.dataset.sidebar = open ? 'open' : 'closed';
+    q1('#btn-toc').setAttribute('aria-pressed', String(open));
+    scheduleRelayout();
+  }
+  q1('#btn-toc').addEventListener('click', function () { setSidebar(app.dataset.sidebar !== 'open'); });
+  q1('#scrim').addEventListener('click', function () { setSidebar(false); });
+  narrowMQ.addEventListener('change', function (e) { setSidebar(!e.matches); });
+
+  /* ---------- Plein ecran : ce qui est propre aux fiches ---------- */
+  /* Sans fragment ni recherche : la page rouvre a la position memorisee. */
+  function fsPageUrl() { return location.href.split(/[?#]/)[0]; }
+  function fsBeforeLeave() { store(POS_KEY, getFrac().toFixed(4)); }
+  function fsLayout() { scheduleRelayout(); }
+  function fsResume() { /* les reglages ont pu changer dans le cadre */
+    var before = getFrac();
+    try { Object.assign(S, JSON.parse(store(KEY + ':settings') || '{}')); } catch (e) {}
+    sanitizeSettings(); if (!libEl) S.tab = 'toc';
+    applyToc(); applyTheme(); syncPanel(); applyTab(); relayout(before);
+  }
+
+  /* ---------- Plein ecran (bouton marche / arret) ----------
+     API Fullscreen, prefixe webkit pour Safari. Le bouton reste cache si le
+     navigateur ne la permet pas (iPhone, cadre sans allowfullscreen). La
+     touche Echap du navigateur quitte aussi le plein ecran.
+
+     Un navigateur quitte toujours le plein ecran quand la page change, et
+     refuse de le reprendre sans un nouveau clic. En plein ecran, la page de
+     depart (l'hote) reste donc en place et le document suivant s'ouvre dans
+     un cadre qui la recouvre. Le cadre confie ses liens a l'hote, qui tient
+     l'historique : une etape par document, « Precedent » marche comme d'habitude.
+     A la sortie, l'hote laisse la place au document affiche : adresse,
+     favoris et rechargement redeviennent ceux de ce document.
+
+     CE BLOC EST LE MEME dans conf/modele.template.html et dans
+     conf/modele-accueil.template.html : modifier les deux. Seules different
+     fsPageUrl, fsBeforeLeave, fsResume et fsLayout, definies juste avant. */
+  var FS_NAME = 'lsr-plein-ecran';
+  var inFrame = window.parent !== window && window.name === FS_NAME;
+  var fsBtn = q1('#btn-fs'), fsTitle = document.title;
+  var fsOK = inFrame || !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  var fsFrame = null, fsUrl = '', fsSeen = false, fsLeaving = false;
+  function fsOn() { return inFrame || !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function fsPost(win, type, url) { win.postMessage({ lsr: type, url: url || '', title: fsTitle }, '*'); }
+  function toggleFs() {
+    if (!fsOK) return;
+    if (inFrame) { fsPost(window.parent, 'quitter'); return; }
+    var p;
+    if (fsOn()) p = (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    else p = (root.requestFullscreen || root.webkitRequestFullscreen).call(root);
+    if (p && p.catch) p.catch(function () { showMsg('Le navigateur a refusé le plein écran.', 3000); });
+  }
+  function syncFs() {
+    var on = fsOn(), label = on ? 'Quitter le plein écran' : 'Plein écran';
+    fsBtn.setAttribute('aria-pressed', String(on));
+    fsBtn.setAttribute('aria-label', label);
+    fsBtn.title = label + ' (F)';
+    q1('#fs-label').textContent = label;
+    q1('#fs-icon').setAttribute('d', on ? 'M6 2.5V6H2.5M13.5 6H10V2.5M10 13.5V10h3.5M2.5 10H6v3.5' : 'M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10');
+    fsLayout();
+  }
+  /* Adresse d'une page de ce site, ou null (autre site, PDF, image...). */
+  function sitePage(href) {
+    var u; try { u = new URL(href, location.href); } catch (e) { return null; }
+    if (u.protocol !== location.protocol || u.host !== location.host) return null;
+    var last = u.pathname.split('/').pop();
+    return !last || /\.html?/i.test(last) ? u : null;
+  }
+  function fsShow(url) {
+    fsUrl = url;
+    if (fsFrame) { fsFrame.contentWindow.location.replace(url); return; }
+    fsSeen = false;
+    var f = fsFrame = document.createElement('iframe'), first = true;
+    f.name = FS_NAME; f.title = 'Document'; f.src = url;
+    f.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483647';
+    f.addEventListener('load', function () {
+      if (f !== fsFrame) return;
+      f.contentWindow.focus();
+      if (!first) return;
+      first = false;
+      /* Page muette (cadre refuse par le serveur, page absente) : on l'ouvre
+         normalement, quitte a perdre le plein ecran. */
+      setTimeout(function () { if (f === fsFrame && !fsSeen) location.replace(url); }, 1000);
+    });
+    app.inert = true;
+    document.body.appendChild(f);
+  }
+  function fsClose() {
+    if (!fsFrame) return;
+    fsFrame.remove(); fsFrame = null; app.inert = false;
+    document.title = fsTitle;
+    fsResume();
+  }
+  /* L'etat est efface d'abord : le navigateur le garde quand l'adresse ne
+     change pas, et la page se rechargerait alors sans fin. */
+  function fsReplace(url) {
+    try { history.replaceState(null, ''); } catch (e) {}
+    location.replace(url);
+  }
+  function fsLeave(url) {
+    if (!fsFrame || fsLeaving) return;
+    var u = sitePage(url) || sitePage(fsUrl);
+    /* Meme page que l'hote : un simple changement de fragment ne la
+       rechargerait pas, il faut donc retirer le cadre. */
+    if (u.pathname === location.pathname) fsClose(); else fsLeaving = true;
+    fsReplace(u.href);
+  }
+  /* Ouvre une page du site sans perdre le plein ecran s'il est actif. */
+  function openPage(href) {
+    var u = sitePage(href);
+    if (!u || !fsOn()) { location.href = href; return; }
+    if (inFrame) { fsPost(window.parent, 'ouvrir', u.href); return; }
+    try { history.pushState({ lsrFs: u.href }, ''); } catch (e) {}
+    fsShow(u.href);
+  }
+  function onFsChange() {
+    syncFs();
+    if (fsOn() || !fsFrame) return;
+    fsPost(fsFrame.contentWindow, 'sortie');
+    setTimeout(function () { fsLeave(fsUrl); }, 500); /* si le cadre ne repond pas */
+  }
+  window.addEventListener('message', function (e) {
+    var m = e.data; if (!m || typeof m.lsr !== 'string') return;
+    if (inFrame) {
+      if (e.source === window.parent && m.lsr === 'sortie') { fsBeforeLeave(); fsPost(window.parent, 'sortie', fsPageUrl()); }
+      return;
+    }
+    if (!fsFrame || e.source !== fsFrame.contentWindow) return;
+    if (m.lsr === 'page' && sitePage(m.url)) { fsSeen = true; fsUrl = m.url; document.title = String(m.title); }
+    else if (m.lsr === 'ouvrir' && sitePage(m.url)) openPage(m.url);
+    else if (m.lsr === 'quitter') { if (fsOn()) toggleFs(); }
+    else if (m.lsr === 'sortie') { if (!fsOn()) fsLeave(m.url); }
+    else if (m.lsr === 'dehors' && /^(https?|file):/i.test(m.url)) location.href = m.url;
+  });
+  document.addEventListener('click', function (e) {
+    if (!fsOn() || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.getAttribute('href').charAt(0) === '#' || a.hasAttribute('download') || (a.target && a.target !== '_self')) return;
+    var u = sitePage(a.href);
+    if (!u) {
+      /* Les autres sites refusent souvent d'etre affiches dans un cadre. */
+      if (inFrame && /^(https?|file):/i.test(a.href)) { e.preventDefault(); fsPost(window.parent, 'dehors', a.href); }
+      return;
+    }
+    if ((u.hash && u.pathname === location.pathname && u.search === location.search)) return;
+    e.preventDefault(); openPage(u.href);
+  });
+  window.addEventListener('popstate', function (e) {
+    if (inFrame) return;
+    var url = e.state && e.state.lsrFs;
+    if (!url) fsClose();
+    else if (fsOn()) fsShow(url);
+    else fsReplace(url);
+  });
+  fsBtn.hidden = !fsOK;
+  fsBtn.addEventListener('click', toggleFs);
+  document.addEventListener('fullscreenchange', onFsChange);
+  document.addEventListener('webkitfullscreenchange', onFsChange);
+  if (inFrame) { syncFs(); fsPost(window.parent, 'page', fsPageUrl()); }
+  else if (history.state && history.state.lsrFs && !fsOn()) fsReplace(history.state.lsrFs);
+
+  /* ---------- Info-bulle des notes et des references citees ---------- */
+  var tip = null;
+  function getTip() { if (!tip) { tip = document.createElement('div'); tip.id = 'lsr-tip'; tip.setAttribute('role', 'tooltip'); document.body.appendChild(tip); } return tip; }
+  function hideTip() { if (tip) tip.classList.remove('is-visible'); }
+  function noteHtml(ref) {
+    var id = (ref.getAttribute('href') || '').replace(/^#/, ''), note = id && document.getElementById(decodeURIComponent(id));
+    if (!note) return null;
+    var c = note.cloneNode(true);
+    qa('.footnote-back', c).forEach(function (a) { a.remove(); });
+    return c.innerHTML.trim() || null;
+  }
+  function citeHtml(ref) {
+    var keys = ref.hasAttribute('data-cites') ? ref.getAttribute('data-cites').split(/\s+/)
+      : [decodeURIComponent((ref.getAttribute('data-ref') || ref.getAttribute('href') || '').replace(/^#?ref-/, ''))];
+    var html = keys.map(function (k) {
+      var entry = k && document.getElementById('ref-' + k); if (!entry) return '';
+      var num = entry.querySelector('.csl-left-margin'), txt = entry.querySelector('.csl-right-inline') || entry;
+      return '<p>' + (num ? '<strong>' + num.textContent.trim() + '</strong> ' : '') + txt.innerHTML.trim() + '</p>';
+    }).join('');
+    return html || null;
+  }
+  function showTip(ref, fn) {
+    var html = fn(ref); if (!html) return;
+    var t = getTip(); t.innerHTML = html; t.style.left = '0px'; t.classList.add('is-visible');
+    var r = ref.getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight;
+    var left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, document.documentElement.clientWidth - w - 8));
+    var top = r.top - h - 10; if (top < 8) top = r.bottom + 10;
+    t.style.left = left + 'px'; t.style.top = top + 'px';
+  }
+  function bindTip(ref, fn) {
+    ref.addEventListener('mouseenter', function () { showTip(ref, fn); });
+    ref.addEventListener('focus', function () { showTip(ref, fn); });
+    ref.addEventListener('mouseleave', hideTip);
+    ref.addEventListener('blur', hideTip);
+  }
+  qa('a.footnote-ref', article).forEach(function (ref) { bindTip(ref, noteHtml); });
+  qa('.citation', article).forEach(function (cit) {
+    var links = qa('a[href^="#ref-"], a[data-ref]', cit);
+    (links.length ? links : [cit]).forEach(function (ref) { bindTip(ref, citeHtml); });
+  });
+  /* Commentaires de l'editeur : conf/filtre.lua copie comment-text dans title.
+     Le title est retire ici pour ne pas doubler l'info-bulle du navigateur ;
+     sans JavaScript, celle-ci reste disponible. Survol, clavier (Tab), toucher. */
+  function commentHtml(ref) {
+    var p = document.createElement('p'); p.textContent = ref.getAttribute('data-tip');
+    return p.outerHTML;
+  }
+  qa('.comment[title]', article).forEach(function (ref) {
+    ref.setAttribute('data-tip', ref.getAttribute('title'));
+    ref.removeAttribute('title');
+    if (!ref.closest('a')) ref.tabIndex = 0; /* dans un lien, le lien prend deja le focus */
+    getTip(); ref.setAttribute('aria-describedby', 'lsr-tip');
+    bindTip(ref, commentHtml);
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTip(); });
+  window.addEventListener('resize', hideTip);
+
+  /* ---------- Zoom sur les images ---------- */
+  /* Clic (ou Entree) sur une image du document ou sur la photo du volet :
+     l'image s'ouvre en grand, ajustee a l'ecran. Un clic sur l'image (ou +/-)
+     l'agrandit encore (x2,5) et on la deplace avec les barres de defilement.
+     Echap, le bouton ou un clic a cote la referment. Les images qui sont des
+     liens gardent leur lien. */
+  var zoom = q1('#zoom'), zImg = q1('#zoom-img'), zCap = q1('#zoom-cap'), zStage = q1('#zoom-stage');
+  var zFrom = null, zRatio = 1, ZOOM_MAX = 2.5;
+  function zoomSize() {
+    /* Taille de la zone sans compter ses barres de defilement : la taille ajustee
+       ne depend pas de l'etat precedent (agrandi ou non). */
+    var cs = getComputedStyle(zStage), sr = zStage.getBoundingClientRect();
+    var aw = sr.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    var ah = sr.height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    var fit = Math.max(60, Math.min(aw, ah * zRatio));
+    zImg.style.width = (zoom.classList.contains('is-zoomed') ? fit * ZOOM_MAX : fit) + 'px';
+    zImg.style.height = 'auto';
+  }
+  function setZoomed(on, fx, fy) {
+    zoom.classList.toggle('is-zoomed', on); zoomSize();
+    if (!on) { zStage.scrollLeft = 0; zStage.scrollTop = 0; return; }
+    var ir = zImg.getBoundingClientRect(), sr = zStage.getBoundingClientRect();
+    zStage.scrollLeft = ir.left - sr.left + zStage.scrollLeft + (fx == null ? .5 : fx) * ir.width - zStage.clientWidth / 2;
+    zStage.scrollTop = ir.top - sr.top + zStage.scrollTop + (fy == null ? .5 : fy) * ir.height - zStage.clientHeight / 2;
+  }
+  function openZoom(img) {
+    var src = img.currentSrc || img.src;
+    if (typeof zoom.showModal !== 'function') { window.open(src, '_blank', 'noopener'); return; }
+    var r = img.getBoundingClientRect();
+    zRatio = r.width > 1 && r.height > 1 ? r.width / r.height : (img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 1);
+    zFrom = img; zImg.src = src; zImg.alt = img.alt || '';
+    var fig = img.closest('figure'), cap = fig && fig.querySelector('figcaption');
+    zCap.textContent = cap ? cap.textContent.replace(/\s+/g, ' ').trim() : (img.alt || '');
+    hideTip(); zoom.showModal(); setZoomed(false);
+  }
+  /* Image source cassee ou masquee : on reprend les proportions de l'image chargee. */
+  zImg.addEventListener('load', function () {
+    var r = zFrom && zFrom.getBoundingClientRect();
+    if ((!r || r.width < 2 || r.height < 2) && zImg.naturalWidth && zImg.naturalHeight) zRatio = zImg.naturalWidth / zImg.naturalHeight;
+    if (zoom.open) zoomSize();
+  });
+  zImg.addEventListener('click', function (e) {
+    var r = zImg.getBoundingClientRect();
+    setZoomed(!zoom.classList.contains('is-zoomed'), (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
+  });
+  zoom.addEventListener('click', function (e) { if (e.target === zoom || e.target === zStage || e.target === zCap) zoom.close(); });
+  zoom.addEventListener('keydown', function (e) {
+    if (e.key === '+' || e.key === '=') { e.preventDefault(); setZoomed(true); }
+    else if (e.key === '-' || e.key === '_') { e.preventDefault(); setZoomed(false); }
+  });
+  q1('#zoom-close').addEventListener('click', function () { zoom.close(); });
+  zoom.addEventListener('close', function () {
+    zoom.classList.remove('is-zoomed'); zImg.removeAttribute('src');
+    if (zFrom && zFrom.focus) zFrom.focus({ preventScroll: true });
+    zFrom = null;
+  });
+  window.addEventListener('resize', function () { if (zoom.open) zoomSize(); });
+  qa('img', article).concat(qa('.lsr-sidebar__photo img')).forEach(function (img) {
+    if (img.closest('a')) return;
+    img.classList.add('lsr-zoomable'); img.tabIndex = 0; img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', 'Agrandir l\'image' + (img.alt ? ' : ' + img.alt : ''));
+    if (!img.title) img.title = 'Cliquer pour agrandir';
+    img.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); openZoom(img); });
+    img.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); openZoom(img); }
+    });
+  });
+
+  /* ---------- Clavier ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (zoom.open) return;
+    var t = e.target, typing = t && (/^(INPUT|TEXTAREA|SELECT)/.test(t.tagName) || t.isContentEditable);
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K') && libEl) { e.preventDefault(); setSearch(true, 'all'); return; }
+    if (e.key === 'Escape') {
+      hideTip();
+      if (!q1('#settings').hidden) { setSettings(false); q1('#btn-settings').focus(); }
+      else if (!q1('#searchbar').hidden) setSearch(false);
+      else if (narrowMQ.matches && app.dataset.sidebar === 'open') setSidebar(false);
+      return;
+    }
+    if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
+    var paged = st.laid === 'pages', k = e.key, handled = true;
+    if (k === 's' || k === 'S') setSidebar(app.dataset.sidebar !== 'open');
+    else if (k === '/') setSearch(true, 'doc');
+    else if ((k === 'b' || k === 'B') && libEl) { setSidebar(true); change('tab', S.tab === 'lib' ? 'toc' : 'lib'); }
+    else if (k === 'r' || k === 'R') setSettings(q1('#settings').hidden);
+    else if (k === 't' || k === 'T') { var n = THEMES[(THEMES.indexOf(S.theme) + 1) % THEMES.length]; change('theme', n); showMsg('Thème : ' + THEME_LABEL[n], 1800); }
+    else if (k === 'p' || k === 'P') change('mode', paged ? 'scroll' : 'pages');
+    else if ((k === 'f' || k === 'F') && fsOK) toggleFs();
+    else if (k === '+' || k === '=') change('size', Math.min(28, S.size + 1));
+    else if (k === '-' || k === '_') change('size', Math.max(14, S.size - 1));
+    else if (paged && (k === 'ArrowRight' || k === 'PageDown' || (k === ' ' && !e.shiftKey))) turn(1);
+    else if (paged && (k === 'ArrowLeft' || k === 'PageUp' || (k === ' ' && e.shiftKey))) turn(-1);
+    else if (paged && k === 'Home') setPage(0);
+    else if (paged && k === 'End') setPage(st.pages - 1);
+    else if (!paged && (t === document.body || t === document.documentElement) && (k === ' ' || k === 'PageDown' || k === 'PageUp' || k === 'ArrowDown' || k === 'ArrowUp' || k === 'Home' || k === 'End')) {
+      var dy = (k === ' ' && e.shiftKey) || k === 'PageUp' ? -0.9 * viewport.clientHeight : (k === ' ' || k === 'PageDown') ? 0.9 * viewport.clientHeight : k === 'ArrowUp' ? -60 : k === 'ArrowDown' ? 60 : 0;
+      if (k === 'Home') viewport.scrollTo({ top: 0 }); else if (k === 'End') viewport.scrollTo({ top: scrollMax() }); else viewport.scrollBy({ top: dy });
+    }
+    else handled = false;
+    if (handled) e.preventDefault();
+  });
+
+  /* ---------- Recalcul (redimensionnement, polices, images) ---------- */
+  var relT = 0;
+  function scheduleRelayout() { cancelAnimationFrame(relT); relT = requestAnimationFrame(function () { applyToc(); relayout(); }); }
+  if (window.ResizeObserver) {
+    new ResizeObserver(scheduleRelayout).observe(viewport);
+    new ResizeObserver(function () { if (st.laid === 'scroll') measure(); }).observe(article);
+  }
+  if (document.fonts) { document.fonts.ready.then(scheduleRelayout); document.fonts.addEventListener('loadingdone', scheduleRelayout); }
+
+  /* ---------- Demarrage ---------- */
+  function hashTarget() {
+    if (!location.hash) return null;
+    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    return el && article.contains(el) ? el : null;
+  }
+  st.words = (article.textContent.trim().match(/\S+/g) || []).length;
+  q1('#doc-stats').textContent = st.words.toLocaleString('fr-FR') + ' mots · ≈ ' + Math.max(1, Math.round(st.words / WPM)) + ' min';
+  (function () {
+    /* Date de mise a jour (date-modified du front matter) : "2026-12-15T20:51:39"
+       -> "mis à jour le 15/12/2026 à 20:51". Lue telle quelle, sans fuseau. */
+    var t = q1('#doc-modified time'); if (!t) return;
+    var m = /^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?/.exec(t.getAttribute('datetime') || '');
+    if (m) t.textContent = 'mis à jour le ' + m[3] + '/' + m[2] + '/' + m[1] + (m[4] ? ' à ' + m[4] + ':' + m[5] : '');
+  })();
+  buildToc(); buildLib();
+  applyToc(); applyTheme(); syncPanel(); applyTab();
+  app.dataset.sidebar = narrowMQ.matches ? 'closed' : 'open';
+  q1('#btn-toc').setAttribute('aria-pressed', String(!narrowMQ.matches));
+  var sq = null; try { sq = new URLSearchParams(location.search).get('sq'); } catch (e) {}
+  var target = hashTarget(), saved = parseFloat(store(POS_KEY));
+  relayout(target || sq ? 0 : (isNaN(saved) ? 0 : saved));
+  if (target) goTo(target, true);
+  if (sq) { q1('#q').value = sq; setSearch(true, 'doc'); }
+  window.addEventListener('load', function () {
+    scheduleRelayout();
+    if (!st.moved) requestAnimationFrame(function () { requestAnimationFrame(function () {
+      var t = hashTarget(); if (t) goTo(t, true); else if (st.hits[st.hit]) gotoHit(st.hit);
+    }); });
+  });
+  window.addEventListener('hashchange', function () { var t = hashTarget(); if (t) goTo(t); });
+})();
+</script>
+<!--
+  compte.html : connexion du lecteur (par son mail) et avatar.
+
+  Morceau de gabarit commun a TOUTES les pages. Les deux gabarits
+  (modele.template.html et modele-accueil.template.html) l'incluent par la
+  ligne  $compte()$  placee juste avant la fin de la page : Pandoc le lit
+  dans le meme dossier qu'eux, sans option de plus dans la commande.
+  On le modifie donc ici, une seule fois. Le signe dollar est reserve a
+  Pandoc : l'ecrire en double.
+
+  - Sans compte garde dans ce navigateur, la page demande de se connecter :
+    c'est le cas a la premiere visite. Ensuite, plus rien n'est demande, sauf
+    apres « Se deconnecter » ou si le navigateur a efface ses donnees.
+  - Le mail part vers le service /api/lecteurs (conf/serveur.py), qui le
+    garde en base avec la date et l'heure de creation. Si le service ne
+    repond pas, le lecteur peut quand meme continuer sa lecture.
+  - L'avatar reste dans le navigateur. Le mail n'etant pas verifie, il ne
+    prouve pas l'identite du lecteur : le service ne renvoie donc rien.
+  - Ce n'est pas une protection : les pages restent des fichiers publics.
+-->
+<style>
+.cpt-avatar{display:inline-flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box;width:28px;height:28px;border-radius:50%;background-color:var(--accent);background-size:cover;background-position:center;color:#fff;font:600 13px/1 var(--font-sans);text-transform:uppercase;user-select:none}
+.cpt-avatar.is-dessin{font-size:17px}
+.cpt-avatar--grand{width:56px;height:56px;font-size:24px}
+.cpt-avatar--grand.is-dessin{font-size:34px}
+#btn-compte.is-connecte{width:36px;padding:0;border-radius:50%;height:36px}
+.cpt .lsr-panel{box-shadow:none}
+.cpt p{margin:0;font:400 13px/1.45 var(--font-sans);color:var(--ink-muted)}
+.cpt .cpt-id{display:flex;align-items:center;gap:var(--space-3);min-width:0}
+.cpt .cpt-id strong{min-width:0;overflow-wrap:anywhere;font:600 14px/1.35 var(--font-sans);color:var(--ink)}
+.cpt :is(form,#cpt-profil){display:grid;gap:var(--space-4);margin:0}
+.cpt input[type="email"]{box-sizing:border-box;width:100%;height:40px;padding:0 var(--space-3);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:400 16px/1.2 var(--font-sans)}
+.cpt .cpt-accord{display:flex;align-items:flex-start;gap:var(--space-2);font:400 14px/1.4 var(--font-sans);color:var(--ink);cursor:pointer}
+.cpt .cpt-accord input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:var(--accent)}
+.cpt .cpt-valider{justify-content:center;height:40px;border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
+.cpt .cpt-valider:hover{background:var(--accent-ink)}
+.cpt .lsr-btn:disabled{opacity:.55;cursor:default}
+.cpt .cpt-erreur{color:var(--c-danger,#a8231b);font-weight:500}
+:root[data-liseuse="dark"] .cpt .cpt-erreur{color:#ff9d92}
+@media (prefers-color-scheme:dark){:root[data-liseuse="auto"] .cpt .cpt-erreur{color:#ff9d92}}
+.cpt .cpt-choix{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--space-2)}
+.cpt .cpt-choix button{display:flex;align-items:center;justify-content:center;height:40px;padding:0;border:1px solid var(--rule);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:600 20px/1 var(--font-sans);text-transform:uppercase;cursor:pointer}
+.cpt .cpt-choix .cpt-lettre{font-size:15px}
+.cpt .cpt-choix i{width:22px;height:22px;border-radius:50%}
+.cpt .cpt-choix button:hover{background:var(--accent-soft)}
+.cpt .cpt-choix button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.cpt :is(input,button):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.cpt .lsr-panel__foot{justify-content:space-between;gap:var(--space-2);flex-wrap:wrap}
+.cpt [hidden]{display:none}
+#cpt-porte{box-sizing:border-box;width:400px;max-width:calc(100% - 32px);max-height:calc(100% - 32px);margin:auto;padding:0;overflow:auto;border:0;border-radius:var(--radius-lg);background:var(--raised);color:var(--ink);box-shadow:var(--shadow-popover)}
+#cpt-porte::backdrop{background:rgba(8,20,22,.6);backdrop-filter:blur(6px)}
+#cpt-porte .lsr-panel{width:auto;padding:var(--space-5)}
+#cpt-porte h2{margin:0;font:600 20px/1.3 var(--font-sans)}
+@media print{#cpt-porte{display:none}}
+</style>
+
+<div class="lsr-panel-wrap cpt" id="compte" hidden>
+  <section class="lsr-panel" aria-labelledby="cpt-titre">
+    <div class="lsr-panel__head"><h2 id="cpt-titre">Mon compte</h2><button class="lsr-iconbtn" id="cpt-fermer" type="button" aria-label="Fermer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+
+    <div id="cpt-profil">
+      <div class="cpt-id"><span class="cpt-avatar cpt-avatar--grand" id="cpt-apercu" aria-hidden="true"></span><strong id="cpt-adresse"></strong></div>
+      <fieldset class="lsr-field"><legend>Dessin de l'avatar</legend><div class="cpt-choix" id="cpt-dessins"></div></fieldset>
+      <fieldset class="lsr-field"><legend>Couleur</legend><div class="cpt-choix" id="cpt-couleurs"></div></fieldset>
+      <div><button class="lsr-btn" id="cpt-photo" type="button">Choisir une photo</button><input id="cpt-fichier" type="file" accept="image/*" hidden></div>
+      <label class="cpt-accord"><input id="cpt-mails" type="checkbox"><span>Recevoir des mails au sujet du corpus de plongée</span></label>
+      <p class="cpt-erreur" id="cpt-erreur2" role="alert" hidden></p>
+      <div class="lsr-panel__foot"><button class="lsr-btn" id="cpt-sortir" type="button">Se déconnecter</button><button class="lsr-btn" id="cpt-supprimer" type="button">Supprimer mon compte</button></div>
+      <p>L'avatar reste dans ce navigateur : se déconnecter l'efface, mais votre compte est conservé.</p>
+    </div>
+  </section>
+</div>
+
+<dialog class="cpt" id="cpt-porte" aria-labelledby="cpt-bienvenue">
+  <div class="lsr-panel">
+    <h2 id="cpt-bienvenue">Bienvenue</h2>
+    <p>Pour votre première visite, indiquez votre adresse mail. Ce navigateur s'en souviendra ensuite.</p>
+    <form id="cpt-form" novalidate>
+      <div class="lsr-field"><label for="cpt-mail">Votre adresse mail</label><input id="cpt-mail" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="cpt-erreur"></div>
+      <label class="cpt-accord"><input id="cpt-accord" type="checkbox"><span>J'accepte de recevoir des mails au sujet du corpus de plongée (facultatif).</span></label>
+      <p class="cpt-erreur" id="cpt-erreur" role="alert" hidden></p>
+      <button class="lsr-btn cpt-valider" id="cpt-valider" type="submit">Se connecter</button>
+      <button class="lsr-btn" id="cpt-passer" type="button" style="justify-content:center" hidden>Continuer sans me connecter</button>
+      <p>Votre adresse est enregistrée avec la date et l'heure de création du compte. Nous ne vous écrirons que si vous cochez la case. Vous pourrez changer d'avis ou supprimer votre compte à tout moment.</p>
+    </form>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+  var CLE = 'liseuse:v2:compte', PASSE = 'liseuse:v2:sans-compte', API = '/api/lecteurs';
+  var DESSINS = [['', 'Initiale'], ['🐠', 'Poisson'], ['🐢', 'Tortue'], ['🐙', 'Poulpe'], ['🐬', 'Dauphin'], ['🦈', 'Requin'],
+    ['🐳', 'Baleine'], ['🦀', 'Crabe'], ['🐡', 'Poisson-globe'], ['🐚', 'Coquillage'], ['🤿', 'Masque et tuba'], ['⚓', 'Ancre']];
+  var COULEURS = [['#0b6466', 'Turquoise'], ['#1f5fa8', 'Bleu'], ['#5b4a9e', 'Violet'], ['#a8231b', 'Rouge'], ['#a14f00', 'Orange'], ['#2e6b30', 'Vert']];
+  function el(id) { return document.getElementById(id); }
+  var app = el('app'), panneau = el('compte'), porte = el('cpt-porte'), groupe = app && app.querySelector('.lsr-toolbar__group');
+  if (!groupe) return;
+  app.appendChild(panneau);
+  try { localStorage.removeItem('liseuse:v1:compte'); } catch (e) {} /* ancienne version, sans base */
+
+  /* ---------- Etat : { mail, mails, dessin, couleur, photo } ou null ---------- */
+  function lire() {
+    var c; try { c = JSON.parse(localStorage.getItem(CLE)); } catch (e) {}
+    if (!c || typeof c.mail !== 'string' || !c.mail) return null;
+    if (!DESSINS.some(function (d) { return d[0] === c.dessin; })) c.dessin = '';
+    if (!COULEURS.some(function (d) { return d[0] === c.couleur; })) c.couleur = COULEURS[0][0];
+    if (!/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(c.photo || '')) c.photo = '';
+    return c;
+  }
+  function ecrire(c) {
+    try {
+      if (c) localStorage.setItem(CLE, JSON.stringify(c)); else localStorage.removeItem(CLE);
+      return true;
+    } catch (e) { return false; }
+  }
+  var compte = lire(), passe = false;
+  try { passe = sessionStorage.getItem(PASSE) === '1'; } catch (e) {}
+
+  var bouton = document.createElement('button');
+  bouton.type = 'button'; bouton.id = 'btn-compte'; bouton.className = 'lsr-iconbtn';
+  bouton.setAttribute('aria-expanded', 'false'); bouton.setAttribute('aria-controls', 'compte');
+  groupe.appendChild(bouton);
+
+  function peindre(n, c) {
+    n.classList.toggle('is-dessin', !c.photo && !!c.dessin);
+    n.style.backgroundColor = c.couleur;
+    n.style.backgroundImage = c.photo ? 'url("' + c.photo + '")' : '';
+    n.textContent = c.photo ? '' : (c.dessin || c.mail.charAt(0));
+  }
+  function choix(boite, liste, champ, remplir) {
+    liste.forEach(function (d) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.dataset.valeur = d[0]; b.title = d[1]; b.setAttribute('aria-label', d[1]);
+      remplir(b, d[0]);
+      b.addEventListener('click', function () {
+        var m = { photo: '' }; m[champ] = d[0]; modifier(m);
+      });
+      boite.appendChild(b);
+    });
+  }
+  choix(el('cpt-dessins'), DESSINS, 'dessin', function (b, v) { b.textContent = v; if (!v) b.className = 'cpt-lettre'; });
+  choix(el('cpt-couleurs'), COULEURS, 'couleur', function (b, v) { var i = document.createElement('i'); i.style.background = v; b.appendChild(i); });
+
+  function afficher() {
+    bouton.classList.toggle('is-connecte', !!compte);
+    bouton.textContent = '';
+    if (compte) {
+      var a = document.createElement('span'); a.className = 'cpt-avatar'; a.setAttribute('aria-hidden', 'true');
+      peindre(a, compte); bouton.appendChild(a);
+    } else {
+      bouton.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.5" r="2.7"/><path d="M2.8 13.5c.6-2.7 2.6-4 5.2-4s4.6 1.3 5.2 4"/></svg><span class="lsr-label">Se connecter</span>';
+    }
+    bouton.title = compte ? 'Mon compte (' + compte.mail + ')' : 'Se connecter';
+    bouton.setAttribute('aria-label', compte ? 'Mon compte, modifier l\'avatar' : 'Se connecter');
+    /* app.inert : un document en plein ecran recouvre cette page, c'est lui qui demande. */
+    ouvrirPorte(!compte && !passe && !app.inert);
+    if (!compte) { ouvrir(false); return; }
+    peindre(el('cpt-apercu'), compte);
+    el('cpt-adresse').textContent = compte.mail;
+    el('cpt-mails').checked = !!compte.mails;
+    el('cpt-dessins').firstChild.textContent = compte.mail.charAt(0);
+    [['cpt-dessins', 'dessin'], ['cpt-couleurs', 'couleur']].forEach(function (p) {
+      Array.prototype.forEach.call(el(p[0]).children, function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.valeur === compte[p[1]] && !(p[1] === 'dessin' && compte.photo)));
+      });
+    });
+  }
+  function erreur(id, texte) { var p = el(id); p.textContent = texte || ''; p.hidden = !texte; }
+
+  /* On part de ce qui est enregistre : un autre onglet a pu le modifier. */
+  function modifier(m) {
+    var c = lire(); if (!c) { compte = null; afficher(); return; }
+    Object.keys(m).forEach(function (k) { c[k] = m[k]; });
+    if (!ecrire(c)) { erreur('cpt-erreur2', 'Votre navigateur n\'a pas pu enregistrer ce changement.'); return; }
+    erreur('cpt-erreur2'); compte = c; afficher();
+  }
+
+  /* ---------- Ouverture et fermeture du panneau ---------- */
+  function ouvrir(oui) {
+    if (oui) { erreur('cpt-erreur2'); armer(false); }
+    panneau.hidden = !oui;
+    bouton.setAttribute('aria-expanded', String(oui));
+    if (oui) el('cpt-fermer').focus();
+  }
+  function ouvrirPorte(oui) {
+    if (oui === porte.open) return;
+    if (!oui) { porte.close(); return; }
+    erreur('cpt-erreur'); el('cpt-passer').hidden = true;
+    porte.showModal(); el('cpt-mail').focus();
+  }
+  /* Echap ne dispense pas de se connecter ; certains navigateurs ferment
+     quand meme la fenetre a la seconde pression, on la rouvre alors. */
+  porte.addEventListener('cancel', function (e) { e.preventDefault(); });
+  porte.addEventListener('close', function () { if (!compte && !passe && !app.inert) ouvrirPorte(true); });
+  porte.addEventListener('keydown', function (e) { e.stopPropagation(); });
+  el('cpt-passer').addEventListener('click', function () {
+    passe = true; try { sessionStorage.setItem(PASSE, '1'); } catch (e) {}
+    ouvrirPorte(false);
+  });
+  bouton.addEventListener('click', function () { if (compte) ouvrir(panneau.hidden); else ouvrirPorte(true); });
+  el('cpt-fermer').addEventListener('click', function () { ouvrir(false); bouton.focus(); });
+  ['pointerdown', 'focusin'].forEach(function (ev) {
+    document.addEventListener(ev, function (e) {
+      if (!panneau.hidden && !panneau.contains(e.target) && !bouton.contains(e.target)) ouvrir(false);
+    });
+  });
+  /* En capture : Echap ferme ce panneau et rien d'autre ; dans le panneau,
+     les raccourcis de la page (S, F, R, fleches...) sont suspendus. */
+  document.addEventListener('keydown', function (e) {
+    if (!panneau.hidden && e.key === 'Escape') { e.stopPropagation(); ouvrir(false); bouton.focus(); }
+  }, true);
+  panneau.addEventListener('keydown', function (e) { e.stopPropagation(); });
+
+  /* ---------- Service d'enregistrement ----------
+     demande : { accord: true ou false } cree le compte ou change l'accord,
+     { supprimer: true } l'efface. */
+  function envoyer(mail, demande) {
+    demande.mail = mail;
+    var arret = new AbortController(), t = setTimeout(function () { arret.abort(); }, 10000);
+    return fetch(API, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: arret.signal,
+      body: JSON.stringify(demande)
+    }).then(function (r) {
+      clearTimeout(t);
+      if (r.status !== 204) throw new Error(r.status === 400 ? 'adresse' : 'service');
+    }, function () { clearTimeout(t); throw new Error('service'); });
+  }
+  function texteErreur(e) {
+    return e.message === 'adresse' ? 'Cette adresse mail n\'est pas valide.'
+      : 'Le service de connexion ne répond pas. Rien n\'a été enregistré, réessayez plus tard.';
+  }
+
+  el('cpt-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var champ = el('cpt-mail'), mail = champ.value.trim(), accord = el('cpt-accord').checked, b = el('cpt-valider');
+    if (b.disabled) return;
+    erreur('cpt-erreur');
+    if (!champ.checkValidity() || !/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(mail)) {
+      erreur('cpt-erreur', 'Saisissez une adresse mail complète, par exemple prenom@exemple.fr.');
+      champ.focus(); return;
+    }
+    b.disabled = true;
+    envoyer(mail, { accord: accord }).then(function () {
+      var c = { mail: mail, mails: accord, dessin: '', couleur: COULEURS[0][0], photo: '' };
+      ecrire(c); /* stockage bloque : le compte vaudra pour cette page seulement */
+      compte = c; champ.value = ''; el('cpt-accord').checked = false; afficher(); bouton.focus();
+    }).catch(function (x) { 
+      erreur('cpt-erreur', texteErreur(x));
+      if (x.message !== 'adresse') el('cpt-passer').hidden = false;
+    }).then(function () { b.disabled = false; });
+  });
+
+  el('cpt-mails').addEventListener('change', function () {
+    var c = this, voulu = c.checked;
+    c.disabled = true; erreur('cpt-erreur2');
+    envoyer(compte.mail, { accord: voulu }).then(function () { modifier({ mails: voulu }); }, function (x) {
+      c.checked = !voulu; erreur('cpt-erreur2', texteErreur(x));
+    }).then(function () { c.disabled = false; });
+  });
+
+  function oublier() {
+    passe = false; try { sessionStorage.removeItem(PASSE); } catch (e) {}
+    ecrire(null); compte = null; afficher();
+  }
+  el('cpt-sortir').addEventListener('click', oublier);
+
+  /* Supprimer demande deux clics : le premier arme le bouton. */
+  var suppr = el('cpt-supprimer'), arme = false;
+  function armer(oui) { arme = oui; suppr.textContent = oui ? 'Confirmer la suppression' : 'Supprimer mon compte'; }
+  suppr.addEventListener('click', function () {
+    if (!arme) { armer(true); return; }
+    suppr.disabled = true; erreur('cpt-erreur2');
+    envoyer(compte.mail, { supprimer: true }).then(oublier, function (x) { armer(false); erreur('cpt-erreur2', texteErreur(x)); })
+      .then(function () { suppr.disabled = false; });
+  });
+
+  /* ---------- Photo : recadree au carre et reduite, elle ne quitte pas le navigateur ---------- */
+  el('cpt-photo').addEventListener('click', function () { el('cpt-fichier').click(); });
+  el('cpt-fichier').addEventListener('change', function () {
+    var f = this.files[0]; this.value = ''; if (!f) return;
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      var c = document.createElement('canvas'), x = c.getContext('2d'), n = Math.min(img.naturalWidth, img.naturalHeight);
+      c.width = c.height = 160;
+      x.fillStyle = '#fff'; x.fillRect(0, 0, 160, 160);
+      x.drawImage(img, (img.naturalWidth - n) / 2, (img.naturalHeight - n) / 2, n, n, 0, 0, 160, 160);
+      URL.revokeObjectURL(url);
+      modifier({ photo: c.toDataURL('image/jpeg', 0.85) });
+    };
+    img.onerror = function () { URL.revokeObjectURL(url); erreur('cpt-erreur2', 'Cette image n\'a pas pu être lue.'); };
+    img.src = url;
+  });
+
+  /* Autre onglet, ou document ouvert dans le cadre du plein ecran. */
+  window.addEventListener('storage', function (e) {
+    if (e.key === CLE || e.key === null) { compte = lire(); afficher(); }
+  });
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { compte = lire(); afficher(); } });
+  afficher();
+})();
+</script>
+</body>
+</html>

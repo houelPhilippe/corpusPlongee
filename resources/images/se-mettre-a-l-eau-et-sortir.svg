@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+  <title id="t">Se mettre à l'eau et sortir</title>
+  <desc id="d">Un bateau semi-rigide en surface. À gauche, une flèche orange montre la bascule arrière d'un plongeur qui vient d'entrer dans l'eau ; à droite, un plongeur au pied de l'échelle remonte à bord, le long d'une flèche de sortie.</desc>
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4fbfb"/>
+      <stop offset="1" stop-color="#d9f0f1"/>
+    </linearGradient>
+    <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fc4c6"/>
+      <stop offset="1" stop-color="#0b4f52"/>
+    </linearGradient>
+    <marker id="pointe-o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#ffb43b"/>
+    </marker>
+    <marker id="pointe-v" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0b6466"/>
+    </marker>
+    <!-- Un plongeur, de profil, tourne vers la droite -->
+    <g id="plongeur">
+      <path d="M-50 -3 L-76 -15 L-72 3 Z" fill="#083d40"/>
+      <path d="M-50 5 L-77 10 L-67 21 Z" fill="#083d40"/>
+      <path d="M-18 -2 L-52 -4 M-18 5 L-52 6" stroke="#083d40" stroke-width="8" stroke-linecap="round"/>
+      <rect x="-16" y="-19" width="40" height="11" rx="5.5" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+      <rect x="-24" y="-9" width="54" height="19" rx="9.5" fill="#083d40"/>
+      <path d="M18 4 L42 13" stroke="#083d40" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="38" cy="-2" r="10" fill="#083d40"/>
+      <rect x="40" y="-7" width="9" height="7" rx="2" fill="#ffb43b"/>
+    </g>
+  </defs>
+
+  <!-- Le ciel et l'eau -->
+  <rect width="600" height="260" fill="url(#ciel)"/>
+  <path d="M0 110 Q25 102 50 110 T100 110 T150 110 T200 110 T250 110 T300 110 T350 110 T400 110 T450 110 T500 110 T550 110 T600 110 V260 H0 Z" fill="url(#eau)"/>
+
+  <!-- Le bateau semi-rigide -->
+  <path d="M214 108 H400 L386 126 H230 Z" fill="#083d40" opacity=".8"/>
+  <rect x="290" y="58" width="32" height="28" rx="4" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/>
+  <rect x="296" y="64" width="20" height="9" rx="2" fill="#bfe6e8"/>
+  <rect x="200" y="84" width="212" height="26" rx="13" fill="#4a5a5f" stroke="#083d40" stroke-width="2"/>
+  <path d="M214 91 H398" stroke="#ffffff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- L'echelle, a l'arriere -->
+  <g stroke="#c9d3d5" stroke-width="4" stroke-linecap="round">
+    <path d="M412 92 V196 M426 92 V196"/>
+    <path d="M412 118 H426 M412 142 H426 M412 166 H426 M412 190 H426" stroke-width="3"/>
+  </g>
+  <path d="M406 92 Q412 82 420 88" fill="none" stroke="#c9d3d5" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Entree : la bascule arriere, et l'eclaboussure -->
+  <path d="M210 82 C200 44 150 46 138 92" fill="none" stroke="#ffb43b" stroke-width="3.5" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#pointe-o)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+    <path d="M116 104 l-8 -10 M126 100 l-2 -12 M138 100 l4 -12 M148 104 l9 -9"/>
+    <ellipse cx="132" cy="112" rx="26" ry="5" stroke-opacity=".8"/>
+  </g>
+  <use href="#plongeur" transform="translate(134 176) rotate(84) scale(.72)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2" opacity=".9">
+    <circle cx="160" cy="196" r="4"/>
+    <circle cx="168" cy="176" r="5.5"/>
+    <circle cx="162" cy="152" r="3.5"/>
+  </g>
+
+  <!-- Sortie : le plongeur au pied de l'echelle -->
+  <use href="#plongeur" transform="translate(442 142) rotate(-90) scale(.8 -.8)"/>
+  <path d="M482 196 V68" stroke="#0b6466" stroke-width="3.5" stroke-linecap="round" marker-end="url(#pointe-v)"/>
+
+  <!-- Les mots -->
+  <g font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-weight="600" font-size="13" letter-spacing="1" text-anchor="middle">
+    <text x="168" y="40" fill="#b8730f">ENTRÉE</text>
+    <text x="482" y="54" fill="#0b6466">SORTIE</text>
+  </g>
+
+  <!-- Le fond -->
+  <path d="M0 260 V238 Q60 226 120 236 T240 234 T360 238 T480 232 T600 236 V260 Z" fill="#083d40" opacity=".55"/>
+</svg>
