@@ -17,29 +17,29 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 21 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
-> Prévention des risques : essoufflement, froid, piqures et [ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}, stress, médicaments, drogues, alcool. Notions élémentaires sur la narcose, l'hypercapnie et l'intoxication à l'[O2]{.comment comment-text="Dioxygène, appelé couramment oxygène"}.
+> Prévention des risques : essoufflement, froid, piqures et ADD[^add], stress, médicaments, drogues, alcool. Notions élémentaires sur la narcose, l'hypercapnie et l'intoxication à l'O2[^o2].
 
 Le manuel distingue deux niveaux :
 
 -   **la prévention** de huit risques : essoufflement, froid, piqûres, accident de désaturation (ADD), stress, médicaments, drogues et alcool ;
 -   **des notions élémentaires** sur trois autres : la narcose, l'hypercapnie et l'intoxication à l'oxygène.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et évaluation
 
 -   **Finalité** du module : donner les connaissances de base pour comprendre les phénomènes propres à l'immersion.
 -   **Évaluation** : à l'écrit ou à l'oral ; l'oral de type questions / réponses simples est préconisé.
--   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"})**.
+-   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert (EAO[^eao])**.
 
 ### 1.3 / Dans le manuel PE40 (septembre 2022)
 
-Le thème 11 du module Théorie, « Prévention des accidents (barotraumatismes, essoufflement/froid, ADD, narcose) », vise la révision et le complément des connaissances nécessaires à l'évolution dans l'espace lointain, et une meilleure responsabilisation du plongeur. La **narcose** y prend plus de place, puisque le [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} plonge jusqu'à 40 m.
+Le thème 11 du module Théorie, « Prévention des accidents (barotraumatismes, essoufflement/froid, ADD, narcose) », vise la révision et le complément des connaissances nécessaires à l'évolution dans l'espace lointain, et une meilleure responsabilisation du plongeur. La **narcose** y prend plus de place, puisque le PE40[^pe40] plonge jusqu'à 40 m.
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
@@ -49,7 +49,7 @@ La prévention relevait du thème « Accidents de plongée (causes, mécanismes,
 
 ### 1.5 / Dans les livrets de certification
 
--   **Livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}** (point 21) : le même intitulé que le manuel.
+-   **Livret PA20[^pa20]** (point 21) : le même intitulé que le manuel.
 -   **Livret Plongeur Niveau 2** (point 27) : « Prévention des risques : essoufflement, froid, piqûres, narcose et ADD ». **Le stress, les médicaments, les drogues, l'alcool, l'hypercapnie et l'intoxication à l'O2 n'y figurent pas.**
 
 Le module se termine par des cases « Date » et « Tampon et signature ».
@@ -92,11 +92,11 @@ Le tableau est un repère général : il n'est pas tiré du manuel.
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur. Elle ne remplace pas un avis médical.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur. Elle ne remplace pas un avis médical.
 
 ### 3.1 / L'essoufflement et l'hypercapnie
 
--   **Mécanisme** : un effort, le stress, le froid ou un matériel mal réglé font respirer vite et court. On n'expire pas assez : le **gaz carbonique ([CO~~2~~]{.comment comment-text="Dioxyde de carbone, ou gaz carbonique"}) s'accumule** dans le sang, c'est l'**hypercapnie**. Le CO~~2~~ donne envie de respirer encore plus vite : c'est un cercle vicieux.
+-   **Mécanisme** : un effort, le stress, le froid ou un matériel mal réglé font respirer vite et court. On n'expire pas assez : le **gaz carbonique (CO~~2~~[^co2]) s'accumule** dans le sang, c'est l'**hypercapnie**. Le CO~~2~~ donne envie de respirer encore plus vite : c'est un cercle vicieux.
 -   **Signes** : respiration rapide et courte, sensation de manquer d'air, beaucoup de bulles, angoisse, envie d'arracher son détendeur.
 -   **Conduite à tenir** : arrêter tout effort, se stabiliser, **expirer longuement**, faire le signe « essoufflé ». Le moniteur ou l'équipier prend en charge et peut faire remonter de quelques mètres.
 -   **Prévention** : palmer lentement, être bien lesté, ne pas lutter contre le courant, respirer en insistant sur l'expiration.
@@ -106,7 +106,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 -   **Mécanisme** : l'eau refroidit le corps environ 25 fois plus vite que l'air.
 -   **Signes** : frissons, mains engourdies, crampes, fatigue, respiration plus rapide.
--   **Conséquences** : le froid fait consommer plus d'air, favorise l'essoufflement et l'[ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}.
+-   **Conséquences** : le froid fait consommer plus d'air, favorise l'essoufflement et l'ADD.
 -   **Conduite à tenir** : le signaler au moniteur, écourter la plongée, se réchauffer et se sécher en sortant.
 -   **Prévention** : une combinaison adaptée à la température, une cagoule, des chaussons ; être reposé et avoir mangé.
 
@@ -129,7 +129,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 -   **Conduite à tenir** : c'est une **urgence**, même si les signes sont légers ou si la plongée semblait normale.
 
-    -   donner l'alerte : le 112, ou en mer le [CROSS]{.comment comment-text="Centre régional opérationnel de surveillance et de sauvetage : il coordonne les secours en mer"} (196 ou canal 16 de la [VHF]{.comment comment-text="Du terme anglais « very high frequency », très haute fréquence : la radio utilisée en mer"}) ;
+    -   donner l'alerte : le 112, ou en mer le CROSS[^cross] (196 ou canal 16 de la VHF[^vhf]) ;
     -   donner de l'**oxygène** au masque ;
     -   allonger la victime, la couvrir ;
     -   la faire boire de l'eau si elle est consciente ;
@@ -173,7 +173,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 -   **Barotraumatismes (thème 18)** : l'autre grande famille d'accidents.
 -   **Désaturation (thème 20)** : le mécanisme de l'ADD.
--   **[REEB]{.comment comment-text="Remonter en expirant, embout en bouche"} (compétence 6)** et **poumon-ballast (compétence 7)** : maîtriser son expiration, contre l'essoufflement.
+-   **REEB[^reeb] (compétence 6)** et **poumon-ballast (compétence 7)** : maîtriser son expiration, contre l'essoufflement.
 -   **Signes (compétence 10a)** : signaler froid, essoufflement, problème.
 -   **Planifier sa plongée (compétence 16)** : surveillance mutuelle et réactions adaptées.
 
@@ -184,13 +184,13 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 3.  Pourquoi le froid augmente-t-il les risques ?
 4.  Comment soigne-t-on une piqûre de vive ?
 5.  Quels sont les signes d'un accident de désaturation ?
-6.  Quels sont les premiers gestes face à un [ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"} ?
+6.  Quels sont les premiers gestes face à un ADD ?
 7.  Que fais-tu si tu ressens les effets de la narcose ?
 8.  Pourquoi ne faut-il pas boire d'alcool avant de plonger ?
 
 **Réponses** : 
 
-1.  On n'expire pas assez, le [CO~~2~~]{.comment comment-text="Dioxyde de carbone, ou gaz carbonique"} s'accumule et donne envie de respirer encore plus vite.
+1.  On n'expire pas assez, le CO~~2~~ s'accumule et donne envie de respirer encore plus vite.
 2.  J'arrête l'effort, je me stabilise, j'expire longuement et je fais le signe « essoufflé ».
 3.  Il fait consommer plus d'air, favorise l'essoufflement et l'ADD.
 4.  Le venin est détruit par la chaleur : on approche une source chaude de la plaie, sans brûler.
@@ -205,3 +205,29 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^add]: Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants.
+
+[^o2]: Dioxygène, appelé couramment oxygène.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^co2]: Dioxyde de carbone, ou gaz carbonique.
+
+[^cross]: Centre régional opérationnel de surveillance et de sauvetage : il coordonne les secours en mer.
+
+[^vhf]: Du terme anglais « very high frequency », très haute fréquence : la radio utilisée en mer.
+
+[^reeb]: Remonter en expirant, embout en bouche.

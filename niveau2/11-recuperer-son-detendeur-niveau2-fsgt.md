@@ -13,15 +13,15 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/recuperer-son-detendeur.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T23:19:00"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectif (manuel PA20, juillet 2024, p. 5)
+### 1.1 / Objectif (manuel PA20, juillet 2024, p.[^page] 5)
 
 Prévenir le risque de **panique** quand on **perd son détendeur** (le 2^e^ étage), à la suite d'un coup de palme ou d'autre chose.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]* ↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]* ↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués
 
@@ -33,18 +33,18 @@ Prévenir le risque de **panique** quand on **perd son détendeur** (le 2^e^ ét
 ### 1.3 / Prérequis
 
 -   Le réflexe expiratoire.
--   Le lâcher et reprise d'embout ([LRE]{.comment comment-text="Lâcher et reprendre l'embout"}, compétence 5).
+-   Le lâcher et reprise d'embout (LRE[^lre], compétence 5).
 
 ### 1.4 / Conditions de réalisation
 
 **Sur un fond de 6 m maximum.**
 
-Comme toutes les compétences de l'[EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}).
+Comme toutes les compétences de l'EAR[^ear], elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert (EAO[^eao]).
 
 ### 1.5 / Dans les autres manuels
 
--   **Manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} de 2012 (version 8)** : pas de savoir-faire dédié. Le plus proche était le lâcher et reprise d'embout, associé à la remontée en expiration.
--   **Manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)** : pas de compétence dédiée.
+-   **Manuel PA20[^pa20] de 2012 (version 8)** : pas de savoir-faire dédié. Le plus proche était le lâcher et reprise d'embout, associé à la remontée en expiration.
+-   **Manuel PE40[^pe40] (septembre 2022)** : pas de compétence dédiée.
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
@@ -75,18 +75,24 @@ Le livret PA20 et le livret Plongeur Niveau 2 (septembre 2025) placent la compé
 
 Le manuel nomme les deux techniques ; le détail des gestes est un repère général.
 
+![Par le 1er étage : souffler, main derrière la tête, suivre le tuyau, remettre l'embout et purger](../resources/images/recuperer-par-le-premier-etage.svg){fig-align="center" width=85%}
+
+![Par la cuisse : souffler et se pencher à droite, main sur la cuisse, balayer, remettre l'embout et purger](../resources/images/recuperer-par-la-cuisse.svg){fig-align="center" width=85%}
+
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Pourquoi cet exercice
 
 -   Un coup de palme, un équipier qui accroche le tuyau, une mauvaise prise : le détendeur peut sortir de la bouche.
 -   Sans réflexe, on cherche devant soi, on ne le trouve pas, et on risque de remonter en panique. Le détendeur pend en général **derrière l'épaule droite**, hors de vue.
 
+![Où est passé le détendeur : un coup de palme, l'erreur de chercher devant soi, et sa place derrière l'épaule droite](../resources/images/ou-est-passe-le-detendeur.svg){fig-align="center" width=85%}
+
 ### 3.2 / Pendant la recherche : expirer
 
--   Dès que l'embout quitte la bouche, **souffle un mince filet de bulles**, comme au [LRE]{.comment comment-text="Lâcher et reprendre l'embout"} et au [REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}.
+-   Dès que l'embout quitte la bouche, **souffle un mince filet de bulles**, comme au LRE et au REEB[^reeb].
 -   Ne bloque pas ta respiration : si tu remontes un peu sans t'en rendre compte, l'air de tes poumons doit pouvoir sortir.
 -   Garde le calme : tu as le temps, la recherche prend quelques secondes.
 
@@ -102,6 +108,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   Prends ton **octopus** (le détendeur de secours), s'il est sur ton scaphandre.
 -   Sinon, fais le signe **panne d'air** et prends la source de secours de ton équipier ou de ton moniteur (compétence 12).
 -   Ne remonte pas seul en catastrophe.
+
+![Si tu ne le trouves pas : ton octopus, sinon le signe panne d'air et la source de secours de ton équipier, sans remonter seul](../resources/images/si-tu-ne-trouves-pas-ton-detendeur.svg){fig-align="center" width=85%}
 
 ### 3.5 / Erreurs fréquentes
 
@@ -131,3 +139,23 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^reeb]: Remonter en expirant, embout en bouche.

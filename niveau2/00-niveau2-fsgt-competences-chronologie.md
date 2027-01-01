@@ -5,7 +5,7 @@ abstract-title: "Ce document donne le parcours complet du niveau 2 FSGT (CMAS 2 
 toc-depth: 6
 numbering: document
 photo: ../resources/images/competences-dans-l-ordre.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2027-01-01T18:52:59"
 lof: false
 lot: false
 ---
@@ -14,22 +14,22 @@ lot: false
 
 ### 1.1 / PA20 (manuel juillet 2024)
 
--   Licence [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} (ou carte saisonnière de 4 mois) et certificat médical de moins d'un an. Autorisation signée du représentant légal pour les mineurs.
+-   Licence FSGT[^fsgt] (ou carte saisonnière de 4 mois) et certificat médical de moins d'un an. Autorisation signée du représentant légal pour les mineurs.
 -   Qualification remise dès 14 ans ; prérogatives d'autonomie à partir de 16 ans.
--   Tests en espace aquatique restreint ([EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}) avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}) : nage de 50 m sans aide, maintien en surface 10 min, connaissances théoriques et compétences pratiques suffisantes.
+-   Tests en espace aquatique restreint (EAR[^ear]) avant la première plongée en espace aquatique ouvert (EAO[^eao]) : nage de 50 m sans aide, maintien en surface 10 min, connaissances théoriques et compétences pratiques suffisantes.
 -   Au moins 7 plongées en EAO entre 0 et 20 m, encadrées, de plus de 15 min, inscrites au carnet.
--   Module 2 du [CAFSAN]{.comment comment-text="Certificat d'aptitude fédéral au sauvetage et à l'assistance nautique : certification de secourisme de la FSGT"} validé.
--   Évaluations réalisées dans un délai maximal de 18 mois (allègements possibles pour les titulaires du [P1]{.comment comment-text="Plongeur niveau 1, encadré à 20 m"} ou du [PE12]{.comment comment-text="Plongeur encadré à 12 m"} si la formation totale ne dépasse pas 18 mois).
+-   Module 2 du CAFSAN[^cafsan] validé.
+-   Évaluations réalisées dans un délai maximal de 18 mois (allègements possibles pour les titulaires du P1[^p1] ou du PE12[^pe12] si la formation totale ne dépasse pas 18 mois).
 -   Formation et évaluation au club, sous le contrôle direct d'un enseignant niveau II minimum licencié FSGT.
 
 ### 1.2 / PE40 (manuel septembre 2022)
 
--   Licence FSGT, et P1 ou [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} déjà acquis.
+-   Licence FSGT, et P1 ou PA20[^pa20] déjà acquis.
 -   Au moins 4 plongées à plus de 12 m depuis l'obtention du P1 ou du PA20.
 -   Au moins 4 plongées enregistrées dans la zone 0-40 m.
 -   Âge minimum de 14 ans à la certification.
 -   Évaluation terminée dans un délai de 18 mois.
--   Validation au club, sous la responsabilité d'un enseignant niveau III ([E3]{.comment comment-text="Enseignant de niveau 3, qui correspond au MF1 (moniteur fédéral 1er degré)"}) licencié FSGT.
+-   Validation au club, sous la responsabilité d'un enseignant niveau III (E3[^e3]) licencié FSGT.
 
 ### 1.3 / Livret P2 (septembre 2025)
 
@@ -50,11 +50,11 @@ lot: false
 
 ### 2.2 / Module Savoir-faire fondamentaux, en espace aquatique restreint (EAR)
 
-5.  [Lâcher et reprendre l'embout ([LRE]{.comment comment-text="Lâcher et reprendre l'embout"})](05-lacher-et-reprendre-l-embout-niveau2-fsgt.md){target="_blank"}
-6.  [Remonter en expirant, embout en bouche ([REEB]{.comment comment-text="Remonter en expirant, embout en bouche"})](06-remonter-en-expirant-embout-en-bouche-niveau2-fsgt.md){target="_blank"}
+5.  [Lâcher et reprendre l'embout (LRE)](05-lacher-et-reprendre-l-embout-niveau2-fsgt.md){target="_blank"}
+6.  [Remonter en expirant, embout en bouche (REEB)](06-remonter-en-expirant-embout-en-bouche-niveau2-fsgt.md){target="_blank"}[^reeb]
 7.  [Gérer sa flottabilité avec le poumon-ballast](07-gerer-sa-flottabilite-poumon-ballast-niveau2-fsgt.md){target="_blank"}
 8.  8a. [Gérer sa flottabilité avec le gilet, en EAR](08a-gerer-sa-flottabilite-gilet-ear-niveau2-fsgt.md){target="_blank"}
-9.  9a. [Vider son masque après retrait ([VDM]{.comment comment-text="Vidage de masque : évacuer l'eau entrée dans le masque"}), en EAR](09a-vider-son-masque-apres-retrait-ear-niveau2-fsgt.md){target="_blank"}
+9.  9a. [Vider son masque après retrait (VDM), en EAR](09a-vider-son-masque-apres-retrait-ear-niveau2-fsgt.md){target="_blank"}
 10.  10a. [Interpréter les signes conventionnels, en EAR](10a-interpreter-les-signes-conventionnels-ear-niveau2-fsgt.md){target="_blank"}
 
 \---
@@ -69,13 +69,13 @@ lot: false
 18.  [Barotraumatismes (placage de masque, oreilles, sinus, dents, surpression pulmonaire)](18-barotraumatismes-niveau2-fsgt.md){target="_blank"}
 19.  [Flottabilité (poussée d'Archimède, poids apparent)](19-flottabilite-archimede-poids-apparent-niveau2-fsgt.md){target="_blank"}
 20.  [Désaturation (saturation et désaturation d'azote, courbe de sécurité, vitesses et paliers, tables et ordinateurs)](20-desaturation-niveau2-fsgt.md){target="_blank"}
-21.  [Prévention des risques (essoufflement, froid, piqûres, accident de décompression, stress, médicaments, drogues, alcool, narcose, hypercapnie, intoxication à l'[O2]{.comment comment-text="Dioxygène, appelé couramment oxygène"})](21-prevention-des-risques-niveau2-fsgt.md){target="_blank"}
+21.  [Prévention des risques (essoufflement, froid, piqûres, accident de décompression, stress, médicaments, drogues, alcool, narcose, hypercapnie, intoxication à l'O2)](21-prevention-des-risques-niveau2-fsgt.md){target="_blank"}[^o2]
 22.  [Déroulement d'une plongée d'exploration, avec procédures en cas de perte de palanquée](22-deroulement-plongee-exploration-perte-de-palanquee-niveau2-fsgt.md){target="_blank"}
-23.  [Matériel du plongeur : hygiène et entretien](23-materiel-du-plongeur-hygiene-entretien-niveau2-fsgt.md){target="_blank"}
+23.  [Matériel du plongeur : hygiène et entretien](23-materiel-du-plongeur-hygiene-entretien-niveau2-fsgt.md){target="_blank"}x
 
 ### 2.4 / Module Évolution, en espace aquatique ouvert (EAO)
 
-Toutes les compétences de l'[EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"} doivent aussi être maîtrisées en [EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}, avec en plus :
+Toutes les compétences de l'EAR doivent aussi être maîtrisées en EAO, avec en plus :
 
 8.  /b. [Gestion de la flottabilité au gilet en évolution](08b-gerer-sa-flottabilite-gilet-en-evolution-niveau2-fsgt.md){target="_blank"}
 9.  /b. [Vidage de masque en évolution et après remplissage sans retrait](09b-vider-son-masque-en-evolution-sans-retrait-niveau2-fsgt.md){target="_blank"} 
@@ -100,9 +100,9 @@ Les compétences sont reprises à une profondeur d'environ 35 m en milieu nature
 
 ### 3.1 / Module Adaptation 0-40 m
 
-[LRE]{.comment comment-text="Lâcher et reprendre l'embout"} : réaction contrôlée, expiration sans détendeur pendant au moins 5 secondes, vers 35 m [VDM]{.comment comment-text="Vidage de masque : évacuer l'eau entrée dans le masque"} : vidage de masque complet avec ventilation et équilibre maîtrisés, vers 35 m Stabilisation avec un système gonflable : stabilisation en pleine eau, vers 35 m Source d'air de secours, en donneur : assister un équipier en panne d'air, sans changer de profondeur Source d'air de secours, en receveur : récupérer l'octopus de l'équipier et rejoindre le guide, sans changer de profondeur
+LRE[^lre] : réaction contrôlée, expiration sans détendeur pendant au moins 5 secondes, vers 35 m VDM[^vdm] : vidage de masque complet avec ventilation et équilibre maîtrisés, vers 35 m Stabilisation avec un système gonflable : stabilisation en pleine eau, vers 35 m Source d'air de secours, en donneur : assister un équipier en panne d'air, sans changer de profondeur Source d'air de secours, en receveur : récupérer l'octopus de l'équipier et rejoindre le guide, sans changer de profondeur
 
-Pour la révision de la surface (équipement, mises à l'eau, immersion, nage de 250 m avec tuba), le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} de 2022 reprend en tête les compétences de surface (1 à 4).
+Pour la révision de la surface (équipement, mises à l'eau, immersion, nage de 250 m avec tuba), le manuel PE40[^pe40] de 2022 reprend en tête les compétences de surface (1 à 4).
 
 ### 3.2 / Module Évolution 0-40 m
 
@@ -117,7 +117,7 @@ Pour la révision de la surface (équipement, mises à l'eau, immersion, nage de
 
 ## 4\. / Numérotation unifiée du livret P2 (septembre 2025)
 
-Le livret [P2]{.comment comment-text="Plongeur niveau 2 : PA20 et PE40 acquis"} enchaîne ainsi les compétences :
+Le livret P2[^p2] enchaîne ainsi les compétences :
 
 +-------------------------------------+-------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Module                              | N°                      | Compétence                                                                                                                                                                                                                                 |
@@ -136,47 +136,47 @@ Le livret [P2]{.comment comment-text="Plongeur niveau 2 : PA20 et PE40 acquis"} 
 
 ## 5\. / Délivrance du brevet Plongeur niveau 2 (P2)
 
--   Le [P2]{.comment comment-text="Plongeur niveau 2 : PA20 et PE40 acquis"} est un plongeur confirmé qui maîtrise les compétences du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} et du [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"}.
--   Conditions : licence [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}, qualifications PA20 et PE40 (ou expérience équivalente permettant de valider ces compétences), certificat médical de moins d'un an, autorisation parentale signée pour les mineurs.
--   Délivrance conjointe du président du club et d'un enseignant de niveau III ([E3]{.comment comment-text="Enseignant de niveau 3, qui correspond au MF1 (moniteur fédéral 1er degré)"}) licencié FSGT.
+-   Le P2 est un plongeur confirmé qui maîtrise les compétences du PA20 et du PE40.
+-   Conditions : licence FSGT, qualifications PA20 et PE40 (ou expérience équivalente permettant de valider ces compétences), certificat médical de moins d'un an, autorisation parentale signée pour les mineurs.
+-   Délivrance conjointe du président du club et d'un enseignant de niveau III (E3) licencié FSGT.
 -   Les plongées en autonomie sont interdites aux mineurs.
--   Dans le livret, une attestation de réussite et une demande de carte (FSGT seule ou FSGT/[CMAS]{.comment comment-text="Confédération mondiale des activités subaquatiques. Les étoiles indiquent le niveau de certification équivalent"} \*\*) sont signées par le jury et le président. Le livret est à archiver 5 ans au club.
+-   Dans le livret, une attestation de réussite et une demande de carte (FSGT seule ou FSGT/CMAS[^cmas] \*\*) sont signées par le jury et le président. Le livret est à archiver 5 ans au club.
 
 ## 6\. / Glossaire
 
-Les définitions des sigles viennent des documents [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} quand ils les donnent. Les autres sont des définitions courantes en plongée, rédigées pour ce document.
+Les définitions des sigles viennent des documents FSGT quand ils les donnent. Les autres sont des définitions courantes en plongée, rédigées pour ce document.
 
 ### 6.1 / Sigles et niveaux
 
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Terme                                                   | Signification                                                                                                                                                                                                                                                                                               |
-+========================================================:+:============================================================================================================================================================================================================================================================================================================+
-| **a / b** (8a, 8b, 9a, 9b, 10a, 10b)                    | Un même numéro de compétence évalué dans deux contextes : **a** en EAR, **b** en évolution en EAO. Ce sens est déduit de la structure du manuel PA20 ; il n'y est pas expliqué dans les extraits lus.                                                                                                       |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **CAFSAN**                                              | Certification de secourisme de la FSGT. Son module 2 est exigé pour valider le PA20.                                                                                                                                                                                                                        |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **CMAS**                                                | Confédération Mondiale des Activités Subaquatiques. Les étoiles (CMAS \*\*) indiquent le niveau de certification équivalent.                                                                                                                                                                                |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **E2, E3**                                              | Niveaux d'enseignant. E2 correspond au [MF ISO]{.comment comment-text="Moniteur fédéral ISO"}, E3 au [MF1]{.comment comment-text="Moniteur fédéral 1er degré"}. Le livret P2 demande un E3 pour valider et délivrer le niveau 2.                                                                            |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **EAO**                                                 | Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.                                                                                                                                                                                                                               |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **EAR**                                                 | Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.                                                                                                                                                                                                                                   |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **EFP**                                                 | École française de Plongée, structure de formation de la FSGT.                                                                                                                                                                                                                                              |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **GP**                                                  | Guide de palanquée, plongeur qui dirige un groupe.                                                                                                                                                                                                                                                          |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **P1 / PE-20**                                          | Plongeur niveau 1, plongeur encadré à 20 m.                                                                                                                                                                                                                                                                 |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **P2**                                                  | Plongeur niveau 2 : PA20 et PE40 acquis.                                                                                                                                                                                                                                                                    |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **PA20**                                                | Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.                                                                                                                                                             |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **PE12**                                                | Plongeur encadré à 12 m.                                                                                                                                                                                                                                                                                    |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **PE40**                                                | Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.                                                                                                                                                                                                                    |
-+---------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Terme                                | Signification                                                                                                                                                                                         |
++=====================================:+:======================================================================================================================================================================================================+
+| **a / b** (8a, 8b, 9a, 9b, 10a, 10b) | Un même numéro de compétence évalué dans deux contextes : **a** en EAR, **b** en évolution en EAO. Ce sens est déduit de la structure du manuel PA20 ; il n'y est pas expliqué dans les extraits lus. |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **CAFSAN**                           | Certification de secourisme de la FSGT. Son module 2 est exigé pour valider le PA20.                                                                                                                  |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **CMAS**                             | Confédération Mondiale des Activités Subaquatiques. Les étoiles (CMAS \*\*) indiquent le niveau de certification équivalent.                                                                          |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **E2, E3**                           | Niveaux d'enseignant. E2 correspond au MF ISO[^mf-iso], E3 au MF1[^mf1]. Le livret P2 demande un E3 pour valider et délivrer le niveau 2.                                                             |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **EAO**                              | Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.                                                                                                                         |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **EAR**                              | Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.                                                                                                                             |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **EFP**                              | École française de Plongée, structure de formation de la FSGT.                                                                                                                                        |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **GP**                               | Guide de palanquée, plongeur qui dirige un groupe.                                                                                                                                                    |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **P1 / PE-20**                       | Plongeur niveau 1, plongeur encadré à 20 m.                                                                                                                                                           |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **P2**                               | Plongeur niveau 2 : PA20 et PE40 acquis.                                                                                                                                                              |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **PA20**                             | Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.                                                       |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **PE12**                             | Plongeur encadré à 12 m.                                                                                                                                                                              |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **PE40**                             | Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.                                                                                                              |
++--------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 : Sigles et niveaux {tbl-colwidths="[18, 82]" tbl-align="center" width=95% .bordered .striped}
 
 ### 6.2 / Compétences techniques
@@ -254,3 +254,37 @@ Les définitions des sigles viennent des documents [FSGT]{.comment comment-text=
 :::
 
 Documents d'origine : [https://plongee-fsgt.org/manuels-et-livrets/](https://plongee-fsgt.org/manuels-et-livrets/)
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^cafsan]: Certificat d'aptitude fédéral au sauvetage et à l'assistance nautique : certification de secourisme de la FSGT.
+
+[^p1]: Plongeur niveau 1, encadré à 20 m.
+
+[^pe12]: Plongeur encadré à 12 m.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^e3]: Enseignant de niveau 3, qui correspond au MF1 (moniteur fédéral 1er degré).
+
+[^reeb]: Remonter en expirant, embout en bouche.
+
+[^o2]: Dioxygène, appelé couramment oxygène.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^vdm]: Vidage de masque : évacuer l'eau entrée dans le masque.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^p2]: Plongeur niveau 2 : PA20 et PE40 acquis.
+
+[^cmas]: Confédération mondiale des activités subaquatiques. Les étoiles indiquent le niveau de certification équivalent.
+
+[^mf-iso]: Moniteur fédéral ISO.
+
+[^mf1]: Moniteur fédéral 1er degré.

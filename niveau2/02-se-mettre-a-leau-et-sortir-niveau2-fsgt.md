@@ -12,14 +12,14 @@ date-modified: "2026-12-17T22:15:02"
 
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectifs pédagogiques (manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}, juillet 2024, p. 2)
+### 1.1 / Objectifs pédagogiques (manuel PA20, juillet 2024, p.[^page] 2)
 
 -   Entrer dans l'eau et en sortir sans appréhension et sans risque, en utilisant le gilet en surface.
 -   Adapter sa technique au type d'embarcation et aux conditions du milieu.
 -   Assurer sa sécurité et celle du groupe.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]* \
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]* \
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / [Thèmes évalués]{style="background-color: #cdeccd"}
 
@@ -36,7 +36,7 @@ Ces points sont à travailler, sans caractère obligatoire :
 -   Récupérer son détendeur.
 -   Manœuvrer en surface le dispositif de largage rapide du lestage.
 
-### 1.4 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.4 / Dans le manuel PE40 (septembre 2022)
 
 La compétence s'intitule « Entrer dans l'eau et en sortir ». Elle reprend :
 
@@ -52,7 +52,7 @@ Le savoir-faire s'appelait « Sauts et sorties d'eau » : sauts usuels et procé
 
 ### 1.6 / Dans le livret de certification
 
-Le livret [P2]{.comment comment-text="Plongeur niveau 2 : PA20 et PE40 acquis"} (septembre 2025) place la compétence au point 2 du module Surface. Chaque module comporte des cases à remplir avec la date, le tampon et la signature de l'enseignant. Les conditions de réalisation renvoient au manuel du moniteur.
+Le livret P2[^p2] (septembre 2025) place la compétence au point 2 du module Surface. Chaque module comporte des cases à remplir avec la date, le tampon et la signature de l'enseignant. Les conditions de réalisation renvoient au manuel du moniteur.
 
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationPA20]*
 
@@ -70,7 +70,7 @@ Le livret [P2]{.comment comment-text="Plongeur niveau 2 : PA20 et PE40 acquis"} 
 +-----------------------------------------+------------------------------------------------+-------------------------------------------------------------------------------------+
 | Geste                                   | Statut dans les manuels FSGT                   | Remarque                                                                            |
 +=========================================+================================================+=====================================================================================+
-| Saut droit équipé                       | Évalué (PA20 et PE40)                          | Saut vertical depuis un bateau ou le bord, avec le scaphandre.                      |
+| Saut droit équipé                       | Évalué (PA20[^pa20] et PE40[^pe40])            | Saut vertical depuis un bateau ou le bord, avec le scaphandre.                      |
 +-----------------------------------------+------------------------------------------------+-------------------------------------------------------------------------------------+
 | Bascule arrière équipée                 | Évaluée (PA20 et PE40)                         | Bascule en arrière, assis sur le bord du bateau.                                    |
 +-----------------------------------------+------------------------------------------------+-------------------------------------------------------------------------------------+
@@ -86,7 +86,7 @@ Le livret [P2]{.comment comment-text="Plongeur niveau 2 : PA20 et PE40 acquis"} 
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Avant la mise à l'eau
 
@@ -157,3 +157,17 @@ La procédure dépend du lieu et du support (bateau à échelle, plage, quai). L
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^p2]: Plongeur niveau 2 : PA20 et PE40 acquis.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.

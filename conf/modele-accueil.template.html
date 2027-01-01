@@ -677,6 +677,14 @@ body {
   .lsr-shell__body { display: block !important; }
   .pt-main { overflow: visible; }
 }
+/* Notes de bas de page de l'introduction (comme dans les fiches) */
+.pt-intro a.footnote-ref{text-decoration:none;cursor:help}
+.pt-intro a.footnote-ref sup{color:var(--accent-ink);font-weight:600;padding:0 .1em}
+.pt-intro section.footnotes{margin-top:1.5em;font-size:.82em;color:var(--ink-muted)}
+.pt-intro section.footnotes hr{margin:0 0 .8em;width:8em}
+.pt-intro section.footnotes ol{padding-left:1.6em;margin:0}
+.pt-intro section.footnotes li,.pt-intro section.footnotes p{margin:0}
+.pt-intro a.footnote-back{text-decoration:none}
 /* Commentaires [texte]{.comment comment-text="..."} : pointilles + info-bulle (comme dans les fiches) */
 .pt-intro .comment{text-decoration:underline dotted var(--accent);text-decoration-thickness:1.5px;text-underline-offset:.2em;cursor:help}
 .pt-intro .comment:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:var(--radius-sm)}
@@ -719,6 +727,13 @@ $endfor$
 $for(header-includes)$
   $header-includes$
 $endfor$
+<style>
+/* Polices du site, servies par le site lui-meme (licences dans resources/fonts) */
+@font-face{font-family:"Bricolage Grotesque";src:url("resources/fonts/bricolage-grotesque.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("resources/fonts/ibm-plex-sans.woff2") format("woff2");font-weight:100 700;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("resources/fonts/ibm-plex-sans-italic.woff2") format("woff2");font-weight:100 700;font-style:italic;font-display:swap}
+</style>
+$design()$
 </head>
 
 <body>
@@ -727,7 +742,7 @@ $endfor$
   <header class="lsr-toolbar">
     <button class="lsr-iconbtn" id="btn-toc" aria-label="Volet Sommaire" aria-pressed="false" aria-controls="sidebar" title="Sommaire (S)"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="10" rx="1"/><path id="toc-line" d="M6 3v10"/></svg></button>
     <div class="lsr-toolbar__title">
-      <strong>$if(collection)$$collection$$else$SDS - Documentation Fonctionnelle$endif$$if(version)$ ($version$)$endif$</strong>
+      <strong>$if(collection)$$collection$$else$SDS - Documentation Fonctionnelle$endif$$if(version)$ ($if(nouveautes)$<button class="nvt-ouvrir" type="button" data-version="$version$" title="Voir les nouveautés de cette version">$version$</button>$else$$version$$endif$)$endif$</strong>
       <span id="doc-meta">Accueil</span>
     </div>
     <div class="lsr-toolbar__group">
@@ -766,19 +781,17 @@ $else$
         <p class="pt-side__empty">Aucun groupe déclaré dans <code>conf/bibliotheque.yaml</code>.</p>
 $endif$
       </nav>
-      <script>/* Info-bulle = titre complet, en texte brut (les titres peuvent contenir du gras) */document.querySelectorAll('.pt-side__doc a').forEach(function(a){a.title=a.textContent.replace(/\s+/g," ").trim();});</script>
+      <script>/* Info-bulle = titre complet, en texte brut ; puis « 05 » a la place de « compétence 05 du niveau… - » (design.html) */document.querySelectorAll('.pt-side__doc a').forEach(function(a){a.title=a.textContent.replace(/\s+/g," ").trim();var t=a.firstChild,m;if(!t||t.nodeType!==3||!a.querySelector('strong'))return;m=/\d+[a-z]?/.exec(/^\s*(comp|th)/i.test(t.data)?t.data:'');var s=document.createElement('span');s.className='doc-pre';s.setAttribute('data-n',m?m[0]:'');a.replaceChild(s,t);s.appendChild(t);var r=document.createElement('span');while(s.nextSibling)r.appendChild(s.nextSibling);a.appendChild(r);});</script>
     </aside>
     <div class="lsr-scrim" id="scrim"></div>
     <button class="lsr-resizer" id="resizer" role="separator" aria-orientation="vertical" aria-label="Largeur du volet" aria-valuemin="200" aria-valuemax="560" aria-valuenow="296" title="Glisser pour ajuster la largeur du volet (double-clic : réinitialiser)"></button>
 
   <main class="lsr-main pt-main" id="viewport" tabindex="-1">
-    <div class="pt-wrap">
-
-      <section class="pt-hero">
+    <section class="pt-hero"><div class="pt-hero__in">
+        <h1>$if(title)$$title$$else$Documentation Fonctionnelle SDS$endif$</h1>
 $if(subtitle)$
         <p class="pt-hero__badge">$subtitle$</p>
 $endif$
-        <h1>$if(title)$$title$$else$Documentation Fonctionnelle SDS$endif$</h1>
 $if(abstract)$
         <p class="pt-hero__lead">$abstract$</p>
 $endif$
@@ -809,13 +822,9 @@ $endfor$
           </select>
 $endif$
         </div>
-      </section>
+    </div></section>
 
-$if(body)$
-      <article class="lsr-doc pt-intro">
-$body$
-      </article>
-$endif$
+    <div class="pt-wrap">
 
       <!-- Vue « lots » : une vignette par lot. -->
       <div id="lot-grid">
@@ -828,6 +837,7 @@ $for(library)$
               <p class="pt-card__count lot-count"></p>
               <h2 class="pt-card__title"><a href="#" class="lot-link">$library.label$</a></h2>
               <p class="pt-card__desc">$if(library.description)$$library.description$$else$<span class="lot-desc-auto"></span>$endif$</p>
+              <span class="pt-card__go" aria-hidden="true">Voir les fiches</span>
             </div>
           </div>
 $endfor$
@@ -836,6 +846,12 @@ $else$
         <p class="pt-empty">Bibliothèque vide : aucun document déclaré dans <code>conf/bibliotheque.yaml</code>.</p>
 $endif$
       </div>
+
+$if(body)$
+      <article class="lsr-doc pt-intro">
+$body$
+      </article>
+$endif$
 
       <!-- Vue « lot » et vue « search » : les documents, par lot. -->
       <div class="pt-bar" id="lot-detail-bar" hidden>
@@ -1498,16 +1514,19 @@ $endif$
 })();
 </script>
 <script>
-/* Info-bulle des commentaires de l'introduction. Le texte vient de title (si
-   conf/filtre.lua a servi) ou de data-comment-text (Pandoc seul). */
+/* Info-bulle des notes de bas de page et des commentaires de l'introduction.
+   Note : le texte vient de la note, en bas de l'introduction. Commentaire : de
+   title (si conf/filtre.lua a servi) ou de data-comment-text (Pandoc seul). */
 (function () {
-  var refs = document.querySelectorAll('.pt-intro .comment');
+  var refs = document.querySelectorAll('.pt-intro .comment, .pt-intro a.footnote-ref');
   if (!refs.length) return;
   var tip = document.createElement('div');
   tip.id = 'lsr-tip'; tip.setAttribute('role', 'tooltip'); document.body.appendChild(tip);
   function hide() { tip.classList.remove('is-visible'); }
   Array.prototype.forEach.call(refs, function (ref) {
+    var note = ref.classList.contains('footnote-ref') && document.getElementById(ref.getAttribute('href').slice(1));
     var text = ref.getAttribute('title') || ref.getAttribute('data-comment-text');
+    if (note) { var c = note.cloneNode(true), back = c.querySelector('.footnote-back'); if (back) back.remove(); text = c.textContent.trim(); }
     if (!text) return;
     function show() {
       tip.textContent = text; tip.style.left = '0px'; tip.classList.add('is-visible');
@@ -1521,12 +1540,23 @@ $endif$
     ref.addEventListener('mouseenter', show); ref.addEventListener('focus', show);
     ref.addEventListener('mouseleave', hide); ref.addEventListener('blur', hide);
   });
+  /* Appel de note et retour : on defile sans toucher a l'adresse, dont l'ancre
+     sert deja a choisir le lot affiche. */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.pt-intro a.footnote-ref, .pt-intro a.footnote-back');
+    var t = a && document.getElementById(a.getAttribute('href').slice(1));
+    if (!t) return;
+    e.preventDefault(); hide(); t.scrollIntoView({ block: 'center' });
+  });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
   window.addEventListener('resize', hide);
 })();
 </script>
 $if(math)$
 $math$
+$endif$
+$if(nouveautes)$
+$nouveautes()$
 $endif$
 $compte()$
 </body>

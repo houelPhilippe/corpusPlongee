@@ -6,112 +6,82 @@
   CSS est limité au conteneur .gd pour ne pas toucher à la page hôte.
   Les couleurs reprennent les jetons de la liseuse (--raised, --ink, --accent…)
   et suivent donc son thème (clair, sépia, sombre).
-  Disposition : les trois blocs sont empilés — scène, étape, note.
+  Disposition : en-tête (pastille, titre, phase), scène, étape, note.
+  Le dessin garde des couleurs fixes, comme les animations SVG des autres fiches.
 -->
 <style>
   .gd {
     --gd-surface: var(--raised, #ffffff);
-    --gd-ink: var(--ink, #1b2528);
+    --gd-ink: var(--ink, #083d40);
     --gd-muted: var(--ink-muted, #4a5a5f);
     --gd-line: var(--rule, #d5dcde);
     --gd-accent: var(--accent, #0b6466);
     --gd-on-accent: var(--on-accent, #ffffff);
-    --gd-accent-soft: var(--accent-soft, #d5eaea);
     --gd-warn: var(--c-warning, #a14f00);
-    --gd-cyl: #7f95a0;
-    --gd-cyl-dark: #5f7681;
-    --gd-bcd: #2f4953;
-    --gd-bcd-pad: #3d5b67;
-    --gd-steel: #56666d;
-    --gd-hose: #22343a;
-    --gd-brass: #c79a2e;
-    --gd-brass-dark: #a67f22;
-    --gd-octo: #f2b705;
-    --gd-face: #fdfefe;
-    --gd-needle: #c0392b;
-    display: flex; flex-direction: column; gap: 12px;
-    max-width: 760px; margin: 24px auto;
+    --gd-or: #ffb43b;
+    --gd-encre: #083d40;
+    max-width: 760px; margin: 24px auto; overflow: hidden;
+    background: var(--gd-surface); border: 3px solid var(--gd-or); border-radius: 16px;
     font-family: var(--font-sans, "IBM Plex Sans", system-ui, "Segoe UI", sans-serif);
     color: var(--gd-ink); line-height: 1.5;
   }
-  :root[data-liseuse="dark"] .gd { --gd-bcd: #4f7686; --gd-bcd-pad: #5f8898; --gd-steel: #8ea0a7; --gd-hose: #a9bcc2; --gd-face: #1d333c; --gd-needle: #ff7a66; --gd-cyl: #8da3ae; --gd-cyl-dark: #6c838e; }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-liseuse="light"]):not([data-liseuse="sepia"]) .gd { --gd-bcd: #4f7686; --gd-bcd-pad: #5f8898; --gd-steel: #8ea0a7; --gd-hose: #a9bcc2; --gd-face: #1d333c; --gd-needle: #ff7a66; --gd-cyl: #8da3ae; --gd-cyl-dark: #6c838e; }
-  }
   .gd *, .gd *::before, .gd *::after { box-sizing: border-box; }
-  .gd .gd-card { margin: 0; background: var(--gd-surface); border: 1px solid var(--gd-line); border-radius: 12px; }
 
-  /* 1. La scène */
-  .gd .gd-stage { padding: 10px; }
+  /* 1. L'en-tête : pastille numérotée, titre, phase */
+  .gd .gd-head { display: flex; align-items: center; gap: 14px; padding: 12px 18px; }
+  .gd .gd-num { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--gd-or); border: 3px solid var(--gd-encre); color: var(--gd-encre); font-size: 19px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .gd .gd-title { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.25; text-transform: uppercase; }
+  .gd .gd-meta { margin: 0; font-size: 14px; font-weight: 500; color: var(--gd-accent); font-variant-numeric: tabular-nums; }
+
+  /* 2. La scène */
+  .gd .gd-stage { margin: 0; padding: 0; border: 0; }
   .gd .gd-stage svg { display: block; width: 100%; height: auto; }
 
-  /* 2. L'étape : phase et numéro, titre, une phrase, un point à vérifier, les boutons */
+  /* 3. L'étape : une phrase, un point à vérifier, les boutons, la frise */
   .gd .gd-step { padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; }
-  .gd .gd-meta { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--gd-accent); font-variant-numeric: tabular-nums; }
-  .gd .gd-title { margin: 0; font-size: 21px; font-weight: 700; line-height: 1.25; }
-  .gd .gd-text { margin: 0; }
-  .gd .gd-check { margin: 0; padding-left: 10px; border-left: 3px solid var(--gd-warn); color: var(--gd-muted); font-size: 15px; }
+  .gd .gd-text { margin: 0; min-height: 3em; }
+  .gd .gd-check { margin: 0; padding-left: 10px; border-left: 3px solid var(--gd-or); color: var(--gd-muted); font-size: 15px; }
   .gd .gd-check b { color: var(--gd-warn); }
 
   .gd .gd-track { list-style: none; margin: 4px 0 0; padding: 0; display: flex; gap: 3px; }
   .gd .gd-track li { flex: 1 1 0; margin: 0; padding: 0; }
   .gd .gd-track li.gd-gap { margin-left: 10px; }
-  .gd .gd-track button { display: block; width: 100%; height: 8px; min-height: 0; padding: 0; margin: 0; border: 0; border-radius: 4px; background: var(--gd-line); cursor: pointer; }
-  .gd .gd-track button.gd-done { background: var(--gd-accent-soft); }
-  .gd .gd-track button[aria-current="step"] { background: var(--gd-accent); }
-  .gd .gd-track-legend { display: flex; justify-content: space-between; margin: 0; font-size: 12px; color: var(--gd-muted); }
+  .gd .gd-track button { display: block; width: 100%; height: 12px; min-height: 0; padding: 0; margin: 0; border: 2px solid var(--gd-or); border-radius: 6px; background: transparent; cursor: pointer; }
+  .gd .gd-track button.gd-done { background: rgba(255, 180, 59, .45); }
+  .gd .gd-track button[aria-current="step"] { background: var(--gd-or); border-color: var(--gd-encre); }
+  .gd .gd-track-legend { display: flex; justify-content: space-between; margin: 0; font-size: 12px; font-weight: 600; color: var(--gd-muted); }
 
   .gd .gd-controls { display: flex; flex-wrap: wrap; gap: 8px; }
   .gd .gd-controls button {
     font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; margin: 0;
     border: 1px solid var(--gd-line); background: var(--gd-surface); color: var(--gd-ink);
-    border-radius: 8px; padding: 6px 14px; min-height: 40px;
+    border-radius: 999px; padding: 6px 16px; min-height: 40px;
   }
   .gd .gd-controls button:hover:not(:disabled) { border-color: var(--gd-accent); }
   .gd .gd-controls button:disabled { opacity: .45; cursor: not-allowed; }
   .gd .gd-controls button.gd-primary { background: var(--gd-accent); border-color: var(--gd-accent); color: var(--gd-on-accent); }
   .gd button:focus-visible { outline: 3px solid var(--focus, var(--gd-accent)); outline-offset: 2px; }
 
-  /* 3. La note */
-  .gd .gd-note { padding: 12px 16px; font-size: 14px; color: var(--gd-muted); }
+  /* 4. La note */
+  .gd .gd-note { margin: 0; padding: 12px 18px; border-top: 1px solid var(--gd-line); font-size: 14px; color: var(--gd-muted); }
   .gd .gd-note a { color: var(--gd-accent); }
 
-  /* Dessin de la scène */
-  .gd .floor { stroke: var(--gd-line); stroke-width: 2; }
-  .gd .cyl { fill: var(--gd-cyl); }
-  .gd .cyl-dark { fill: var(--gd-cyl-dark); }
-  .gd .cyl-shine { fill: #ffffff; opacity: .25; }
-  .gd .cyl-text { fill: #ffffff; font-size: 11px; font-weight: 700; text-anchor: middle; opacity: .9; }
-  .gd .band { fill: var(--gd-accent); opacity: .85; }
-  .gd .bcd { fill: var(--gd-bcd); }
-  .gd .bcd-pad { fill: var(--gd-bcd-pad); }
-  .gd .brass { fill: var(--gd-brass); }
-  .gd .brass-dark { fill: var(--gd-brass-dark); }
-  .gd .reg { fill: var(--gd-steel); }
-  .gd .hose { fill: none; stroke: var(--gd-hose); stroke-width: 5; stroke-linecap: round; }
-  .gd .hose-octo { fill: none; stroke: var(--gd-octo); stroke-width: 5; stroke-linecap: round; }
-  .gd .hose-infl { fill: none; stroke: var(--gd-steel); stroke-width: 6; stroke-linecap: round; }
-  .gd .mouth { fill: var(--gd-hose); }
-  .gd .octo { fill: var(--gd-octo); }
-  .gd .gauge-face { fill: var(--gd-face); stroke: var(--gd-steel); stroke-width: 4; }
-  .gd .tick { stroke: var(--gd-ink); stroke-width: 1.5; }
-  .gd .needle { stroke: var(--gd-needle); stroke-width: 2.5; stroke-linecap: round; }
-  .gd .hub { fill: var(--gd-ink); }
-  .gd .readout { font-weight: 700; font-size: 20px; fill: var(--gd-ink); text-anchor: middle; font-variant-numeric: tabular-nums; }
-  .gd .lbl { font-size: 13px; fill: var(--gd-muted); font-weight: 600; }
-  .gd .lead { stroke: var(--gd-muted); stroke-width: 1; }
-  .gd .ring { fill: none; stroke: var(--gd-accent); stroke-width: 3; vector-effect: non-scaling-stroke; animation: gd-pulse 1.6s ease-in-out infinite; }
-  .gd .bub { fill: none; stroke: var(--gd-accent); stroke-width: 1.8; opacity: 0; }
+  /* Dessin : couleurs fixes, comme les autres animations du site */
+  .gd .lbl { font-size: 12.5px; fill: #0b6466; font-weight: 700; }
+  .gd .readout { font-weight: 700; font-size: 17px; fill: #083d40; text-anchor: middle; font-variant-numeric: tabular-nums; }
+  .gd .ring { fill: none; stroke: #c0540f; stroke-width: 4; vector-effect: non-scaling-stroke; animation: gd-pulse 1.6s ease-in-out infinite; }
+  .gd .bub { fill: #ffffff; stroke: #2f8a8e; stroke-width: 2; opacity: 0; }
 
   .gd .slide { transition: transform .9s cubic-bezier(.3,.7,.2,1), opacity .6s; }
   .gd .slide.off { transform: translateX(-150px); opacity: 0; }
   .gd .slide-reg { transition: transform .9s cubic-bezier(.3,.7,.2,1), opacity .6s; }
   .gd .slide-reg.off { transform: translateX(-110px); opacity: 0; }
+  .gd .slide-reg.aside { transform: translate(-28px, 0); opacity: 1; }
   .gd .fade { transition: opacity .6s .5s; }
   .gd .fade.off { opacity: 0; transition-delay: 0s; }
-  .gd .strapR { transform-origin: 326px 183px; transition: transform .6s ease; }
-  .gd .strapR.loose { transform: translate(6px, 26px) rotate(26deg); }
-  .gd .knob { transform-origin: 354px 81px; transition: transform .9s cubic-bezier(.4,.1,.2,1); }
+  .gd .strapR { transition: transform .6s ease; }
+  .gd .strapR.loose { transform: translate(0, 4px) rotate(14deg); }
+  .gd .knob { transition: transform .9s cubic-bezier(.4,.1,.2,1); }
   .gd .knob.open { transform: rotate(-270deg); }
   .gd .needle-g { transition: transform 1.2s cubic-bezier(.4,.1,.2,1); }
   .gd .ring-g { transition: transform .7s cubic-bezier(.3,.7,.2,1); }
@@ -140,118 +110,42 @@
 
 <div class="gd" id="gd" role="group" aria-label="Gréage et dégréage du bloc, étape par étape">
 
-  <!-- 1. La scène -->
-  <figure class="gd-card gd-stage">
-    <svg id="gd-scene" viewBox="0 0 640 410" role="img" aria-label="Vue de côté d'un bloc de plongée avec son gilet, son détendeur et son manomètre, montés ou démontés étape par étape">
-      <line class="floor" x1="30" y1="392" x2="610" y2="392"/>
+  <!-- 1. L'en-tête -->
+  <div class="gd-head" aria-live="polite">
+    <span class="gd-num" id="gd-num" aria-hidden="true">1</span>
+    <div>
+      <p class="gd-title" id="gd-title"></p>
+      <p class="gd-meta" id="gd-meta">Gréage · étape 1 / 13</p>
+    </div>
+  </div>
 
-      <!-- Gilet, derrière le bloc -->
-      <g id="gd-bcd" class="slide off">
-        <rect class="bcd" x="250" y="140" width="140" height="205" rx="26"/>
-        <rect class="bcd" x="256" y="116" width="22" height="40" rx="8"/>
-        <rect class="bcd" x="362" y="116" width="22" height="40" rx="8"/>
-        <rect class="bcd-pad" x="262" y="296" width="116" height="30" rx="10"/>
-        <text class="lbl" x="238" y="254" text-anchor="end">Gilet</text>
-        <line class="lead" x1="242" y1="250" x2="256" y2="250"/>
-      </g>
-
-      <!-- Bloc et robinet -->
-      <g>
-        <rect class="cyl-dark" x="282" y="378" width="76" height="14" rx="4"/>
-        <rect class="cyl" x="285" y="110" width="70" height="282" rx="30"/>
-        <rect class="cyl-shine" x="296" y="130" width="9" height="230" rx="4"/>
-        <rect class="band" x="285" y="300" width="70" height="10"/>
-        <text class="cyl-text" x="320" y="214">12 L</text>
-        <text class="cyl-text" x="320" y="230">200 bar</text>
-        <rect class="cyl-dark" x="308" y="94" width="24" height="22" rx="3"/>
-        <rect class="brass" x="298" y="64" width="44" height="34" rx="6"/>
-        <rect class="brass-dark" x="288" y="73" width="12" height="16" rx="2"/>
-        <g id="gd-knob" class="knob">
-          <circle class="brass-dark" cx="354" cy="81" r="14"/>
-          <rect class="brass" x="338" y="77" width="32" height="8" rx="4"/>
-        </g>
-        <text class="lbl" id="gd-valve" x="395" y="96">Robinet fermé</text>
-        <line class="lead" x1="369" y1="86" x2="392" y2="92"/>
-        <text class="lbl" x="412" y="304">Bloc</text>
-        <line class="lead" x1="357" y1="300" x2="406" y2="300"/>
-      </g>
-
-      <!-- Sangle, devant le bloc -->
-      <g id="gd-strap" class="slide off">
-        <rect class="cyl-dark" x="250" y="176" width="76" height="14" rx="3"/>
-        <g id="gd-strapR" class="strapR loose">
-          <rect class="cyl-dark" x="326" y="176" width="64" height="14" rx="3"/>
-        </g>
-        <rect class="brass" x="320" y="171" width="14" height="24" rx="3"/>
-        <text class="lbl" x="412" y="187">Sangle</text>
-        <line class="lead" x1="394" y1="183" x2="406" y2="183"/>
-      </g>
-
-      <!-- Premier étage -->
-      <g id="gd-reg" class="slide-reg off">
-        <rect class="reg" x="236" y="62" width="54" height="36" rx="8"/>
-        <rect class="reg" x="286" y="70" width="12" height="20" rx="2"/>
-        <circle class="mouth" cx="252" cy="62" r="4"/>
-        <circle class="mouth" cx="270" cy="62" r="4"/>
-        <text class="lbl" x="226" y="58" text-anchor="end">Premier étage</text>
-        <line class="lead" x1="228" y1="62" x2="238" y2="70"/>
-      </g>
-
-      <!-- Flexibles, deuxième étage et octopus -->
-      <g id="gd-hoses" class="fade off">
-        <path class="hose" d="M270,66 C270,10 470,0 480,112"/>
-        <circle class="reg" cx="480" cy="112" r="17"/>
-        <circle class="brass" cx="480" cy="112" r="6"/>
-        <rect class="mouth" x="470" y="124" width="20" height="14" rx="6"/>
-        <text class="lbl" x="480" y="156" text-anchor="middle">Deuxième étage</text>
-        <path class="hose-octo" d="M280,66 C285,30 540,20 545,195"/>
-        <circle class="octo" cx="545" cy="195" r="15"/>
-        <rect class="mouth" x="536" y="206" width="18" height="12" rx="5"/>
-        <text class="lbl" x="545" y="240" text-anchor="middle">Octopus</text>
-      </g>
-
-      <!-- Flexible d'inflateur -->
-      <g id="gd-infl" class="fade off">
-        <path class="hose-infl" d="M244,92 C214,100 224,124 264,126"/>
-        <rect class="brass" x="260" y="120" width="12" height="12" rx="3"/>
-      </g>
-
-      <!-- Manomètre -->
-      <g id="gd-gauge" class="fade off">
-        <path class="hose" d="M246,94 C190,120 150,190 150,244"/>
-        <circle class="gauge-face" cx="150" cy="276" r="34"/>
-        <g id="gd-ticks"></g>
-        <g id="gd-needle" class="needle-g" style="transform: translate(150px, 276px) rotate(-120deg)">
-          <line class="needle" x1="0" y1="6" x2="0" y2="-26"/>
-        </g>
-        <circle class="hub" cx="150" cy="276" r="3.5"/>
-        <text class="readout" id="gd-readout" x="150" y="334">0 bar</text>
-        <text class="lbl" x="150" y="354" text-anchor="middle">Manomètre</text>
-      </g>
-
-      <!-- Bulles : test des détendeurs, purge -->
-      <g>
-        <circle class="bub" cx="488" cy="92" r="3.5"/>
-        <circle class="bub" cx="496" cy="82" r="2.5"/>
-        <circle class="bub" cx="482" cy="76" r="3"/>
-        <circle class="bub" cx="551" cy="176" r="3"/>
-        <circle class="bub" cx="544" cy="166" r="2.5"/>
-      </g>
-
-      <!-- Repère de l'étape -->
-      <g id="gd-ring" class="ring-g" style="transform: translate(320px, 250px) scale(2.4)">
-        <circle class="ring" r="30"/>
-      </g>
-    </svg>
+  <!-- 2. La scène -->
+  <figure class="gd-stage">
+<svg id="gd-scene" viewBox="0 -18 640 418" role="img" aria-label="Vue d'un bloc de plongée avec son gilet, son détendeur et son manomètre, montés ou démontés étape par étape">
+<rect y="-18" width="640" height="418" fill="#eaf5f6"/><rect y="384" width="640" height="16" fill="#dfe9ea"/><path d="M0 384 H640" stroke="#083d40" stroke-opacity=".35" stroke-width="2.5"/>
+<!-- Gilet, derrière le bloc -->
+<g id="gd-bcd" class="slide off"><g transform="translate(320 232) scale(1.42)"><path d="M-30 -100 Q0 -56 30 -100 L64 -96 Q72 -52 82 -22 Q92 38 86 84 Q84 100 66 100 H-66 Q-84 100 -86 84 Q-92 38 -82 -22 Q-72 -52 -64 -96 Z" fill="#0b6466" stroke="#083d40" stroke-width="3" stroke-linejoin="round" /></g><path d="M238 104 C186 100 172 140 178 186" fill="none" stroke="#083d40" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M238 104 C186 100 172 140 178 186" fill="none" stroke="#5d7177" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M238 104 C186 100 172 140 178 186" fill="none" stroke="#c9d3d5" stroke-width="11" stroke-dasharray="2.5 5"/><rect x="166" y="184" width="24" height="46" rx="7" fill="#ffffff" stroke="#083d40" stroke-width="2.5"/><circle cx="178" cy="198" r="6" fill="#ffb43b" stroke="#083d40" stroke-width="2"/><circle cx="178" cy="216" r="6" fill="#c0540f" stroke="#083d40" stroke-width="2"/><path d="M438 330 H474" fill="none" stroke="#ffffff" stroke-width="5"/><path d="M438 330 H474" fill="none" stroke="#083d40" stroke-width="2"/><rect x="481.0" y="317" width="62" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" x="512" y="334.5" text-anchor="middle">Gilet</text></g>
+<!-- Bloc et robinet -->
+<g><g transform="translate(320 384) scale(1.5)"><path d="M-40 -134 C-40 -158 -26 -170 -10 -173 V-180 H10 V-173 C26 -170 40 -158 40 -134 V-12 H-40 Z" fill="#c9d3d5" stroke="#083d40" stroke-width="2.5" stroke-linejoin="round" /><path d="M-40 -134 C-40 -158 -26 -170 -10 -173 V-180 H10 V-173 C26 -170 40 -158 40 -134 Z" fill="#ffffff" stroke="#083d40" stroke-width="2.5" stroke-linejoin="round" /><path d="M-28 -124 V-26" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-opacity=".7"/><path d="M-22 -154 H-4 M0 -154 H12 M16 -154 H22 M-28 -145 H-14 M-10 -145 H10 M14 -145 H28" stroke="#4a5a5f" stroke-width="1.8" stroke-linecap="round"/><rect x="-26" y="-96" width="52" height="30" rx="5" fill="#ffffff" stroke="#083d40" stroke-width="2"/><text x="0" y="-76" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#083d40">12 L</text><path d="M-44 -24 H44 V-6 Q44 0 38 0 H-38 Q-44 0 -44 -6 Z" fill="#083d40" stroke="#083d40" stroke-width="2.5" stroke-linejoin="round" /></g><g transform="translate(320 384) scale(1.5)"><rect x="-14" y="-188" width="28" height="9" rx="2" fill="#c9d3d5" stroke="#083d40" stroke-width="2.5"/><rect x="-34" y="-205" width="18" height="14" rx="2" fill="#c9d3d5" stroke="#083d40" stroke-width="2.5"/><rect x="14" y="-202" width="20" height="8" rx="2" fill="#4a5a5f" stroke="#083d40" stroke-width="2"/><rect x="-18" y="-210" width="36" height="24" rx="4" fill="#c9d3d5" stroke="#083d40" stroke-width="2.5"/></g><g transform="translate(384 87)"><g id="gd-knob" class="knob"><g transform="scale(.34)"><g><g transform="rotate(0)"><g transform="rotate(0)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(30)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(60)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(90)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(120)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(150)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(180)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(210)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(240)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(270)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(300)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><g transform="rotate(330)"><rect x="-7" y="-66" width="14" height="20" rx="6" fill="#083d40"/></g><circle r="56" fill="#4a5a5f" stroke="#083d40" stroke-width="4"/><path d="M0 -44 V-26" stroke="#ffb43b" stroke-width="8" stroke-linecap="round"/><circle r="14" fill="#c9d3d5" stroke="#083d40" stroke-width="3"/></g></g></g></g></g><path d="M404 87 H430" fill="none" stroke="#ffffff" stroke-width="5"/><path d="M404 87 H430" fill="none" stroke="#083d40" stroke-width="2"/><rect x="411.0" y="74.0" width="122" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" id="gd-valve" x="472" y="91.5" text-anchor="middle">Robinet fermé</text><path d="M382 366 H474" fill="none" stroke="#ffffff" stroke-width="5"/><path d="M382 366 H474" fill="none" stroke="#083d40" stroke-width="2"/><rect x="484.5" y="353" width="55" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" x="512" y="370.5" text-anchor="middle">Bloc</text></g>
+<!-- Sangle -->
+<g id="gd-strap" class="slide off"><g transform="translate(262 236)"><g id="gd-strapR" class="strapR loose"><rect x="0" y="-11" width="122" height="22" rx="3" fill="#ffb43b" stroke="#083d40" stroke-width="2.5"/></g></g><rect x="248" y="221" width="20" height="30" rx="3" fill="#083d40" stroke="#083d40" stroke-width="2.5"/><rect x="374" y="220" width="26" height="32" rx="5" fill="#ffffff" stroke="#083d40" stroke-width="2.5"/><path d="M400 236 H466" fill="none" stroke="#ffffff" stroke-width="5"/><path d="M400 236 H466" fill="none" stroke="#083d40" stroke-width="2"/><rect x="465.5" y="223" width="69" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" x="500" y="240.5" text-anchor="middle">Sangle</text></g>
+<!-- Flexible d'inflateur, manomètre -->
+<g id="gd-infl" class="fade off"><path d="M239 120 C239 178 136 146 146 236 C150 262 178 258 178 236" fill="none" stroke="#083d40" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M239 120 C239 178 136 146 146 236 C150 262 178 258 178 236" fill="none" stroke="#5d7177" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="171" y="226" width="14" height="14" rx="3" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/></g>
+<g id="gd-gauge" class="fade off"><path d="M216.5 120 C216.5 176 96 160 92 226" fill="none" stroke="#083d40" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M216.5 120 C216.5 176 96 160 92 226" fill="none" stroke="#5d7177" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(92 272) scale(0.7667)"><circle r="60" fill="#083d40"/><circle r="53" fill="#ffffff" stroke="#ffb43b" stroke-width="3"/><path d="M-30.41 30.41 A43 43 0 0 1 -43 -2.633e-15" fill="none" stroke="#c0540f" stroke-width="9"/><path d="M-34.65 34.65 L-28.28 28.28" stroke="#083d40" stroke-width="2.6"/><path d="M-45.27 18.75 L-40.65 16.84" stroke="#083d40" stroke-width="1.4"/><path d="M-49 -3e-15 L-40 -2.449e-15" stroke="#083d40" stroke-width="2.6"/><path d="M-45.27 -18.75 L-40.65 -16.84" stroke="#083d40" stroke-width="1.4"/><path d="M-34.65 -34.65 L-28.28 -28.28" stroke="#083d40" stroke-width="2.6"/><path d="M-18.75 -45.27 L-16.84 -40.65" stroke="#083d40" stroke-width="1.4"/><path d="M0 -49 L0 -40" stroke="#083d40" stroke-width="2.6"/><path d="M18.75 -45.27 L16.84 -40.65" stroke="#083d40" stroke-width="1.4"/><path d="M34.65 -34.65 L28.28 -28.28" stroke="#083d40" stroke-width="2.6"/><path d="M45.27 -18.75 L40.65 -16.84" stroke="#083d40" stroke-width="1.4"/><path d="M49 -3e-15 L40 -2.449e-15" stroke="#083d40" stroke-width="2.6"/><path d="M45.27 18.75 L40.65 16.84" stroke="#083d40" stroke-width="1.4"/><path d="M34.65 34.65 L28.28 28.28" stroke="#083d40" stroke-width="2.6"/><text x="-21.21" y="24.21" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#083d40">0</text><text x="-30" y="3" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#083d40">50</text><text x="-21.21" y="-18.21" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#083d40">100</text><text x="0" y="-27" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#083d40">150</text><text x="21.21" y="-18.21" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#083d40">200</text><text x="30" y="3" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#083d40">250</text><text x="21.21" y="24.21" text-anchor="middle" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#083d40">300</text><g id="gd-needle" class="needle-g" style="transform: rotate(-135deg)"><path d="M-3 8 L0 -38 L3 8 Z" fill="#083d40"/></g><circle r="6" fill="#ffb43b" stroke="#083d40" stroke-width="2.5"/></g><text class="readout" id="gd-readout" x="92" y="337">0 bar</text><rect x="46.5" y="349" width="91" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" x="92" y="366.5" text-anchor="middle">Manomètre</text></g>
+<!-- Flexibles, deuxième étage et octopus -->
+<g id="gd-hoses" class="fade off"><path d="M216.5 54 C216.5 -34 640 -40 600 196" fill="none" stroke="#083d40" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M216.5 54 C216.5 -34 640 -40 600 196" fill="none" stroke="#ffb43b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M239 54 C239 -12 566 -30 572 92" fill="none" stroke="#083d40" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M239 54 C239 -12 566 -30 572 92" fill="none" stroke="#5d7177" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(596 204)"><g transform="scale(0.8)"><path d="M-11 20 Q0 34 11 20" fill="#ffb43b" stroke="#083d40" stroke-width="2.5" stroke-linejoin="round" /><rect x="18" y="-8" width="17" height="16" rx="5" fill="#4a5a5f" stroke="#083d40" stroke-width="2"/><circle r="24" fill="#ffb43b" stroke="#083d40" stroke-width="2.5"/><circle r="11" fill="#ffffff" stroke="#083d40" stroke-width="2"/></g></g><g transform="translate(572 100)"><g transform="scale(0.8)"><path d="M-11 20 Q0 34 11 20" fill="#4a5a5f" stroke="#083d40" stroke-width="2.5" stroke-linejoin="round" /><rect x="18" y="-8" width="17" height="16" rx="5" fill="#ffb43b" stroke="#083d40" stroke-width="2"/><circle r="24" fill="#4a5a5f" stroke="#083d40" stroke-width="2.5"/><circle r="11" fill="#c9d3d5" stroke="#083d40" stroke-width="2"/></g></g><rect x="502.5" y="131" width="127" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" x="566" y="148.5" text-anchor="middle">Deuxième étage</text><rect x="556.0" y="235" width="76" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" x="594" y="252.5" text-anchor="middle">Octopus</text></g>
+<!-- Premier étage et son bouchon -->
+<g id="gd-reg" class="slide-reg off"><g transform="translate(231.5 87) scale(1.25)"><g transform="scale(-1 1)"><rect x="-30" y="-12" width="16" height="24" rx="3" fill="#eef8f8" stroke="#083d40" stroke-width="2.5"/><rect x="-18" y="-20" width="48" height="40" rx="9" fill="#c9d3d5" stroke="#083d40" stroke-width="2.5"/><rect x="28" y="-13" width="13" height="26" rx="4" fill="#083d40" stroke="#083d40" stroke-width="2.5"/><path d="M-6 -20 V-26 M12 -20 V-26 M-6 20 V26 M12 20 V26" stroke="#083d40" stroke-width="9"/><g id="gd-cap" class="fade off"><path d="M-46 -17 H-26 V17 H-46 Q-52 0 -46 -17 Z" fill="#ffb43b" stroke="#083d40" stroke-width="2.5" stroke-linejoin="round" /></g></g></g><path d="M217.5 91 L160 124 H152" fill="none" stroke="#ffffff" stroke-width="5"/><path d="M217.5 91 L160 124 H152" fill="none" stroke="#083d40" stroke-width="2"/><rect x="34.0" y="111" width="120" height="26" rx="13" fill="#ffffff" stroke="#ffb43b" stroke-width="2.5"/><text class="lbl" x="94" y="128.5" text-anchor="middle">Premier étage</text></g>
+<!-- Bulles -->
+<g><circle class="bub" cx="604" cy="82" r="4"/><circle class="bub" cx="612" cy="70" r="3"/><circle class="bub" cx="600" cy="64" r="3.5"/><circle class="bub" cx="626" cy="182" r="3.5"/><circle class="bub" cx="620" cy="172" r="3"/></g>
+<!-- Repère de l'étape -->
+<g id="gd-ring" class="ring-g" style="transform: translate(320px, 250px) scale(2.4)"><circle class="ring" r="30"/></g>
+</svg>
   </figure>
 
-  <!-- 2. L'étape en cours -->
-  <section class="gd-card gd-step">
-    <div aria-live="polite">
-      <p class="gd-meta" id="gd-meta">Gréage · étape 1 / 13</p>
-      <p class="gd-title" id="gd-title"></p>
-      <p class="gd-text" id="gd-text"></p>
-    </div>
+  <!-- 3. L'étape en cours -->
+  <section class="gd-step">
+    <p class="gd-text" id="gd-text" aria-live="polite"></p>
     <p class="gd-check"><b>À vérifier :</b> <span id="gd-check"></span></p>
     <div class="gd-controls">
       <button id="gd-prev" type="button">← Précédent</button>
@@ -262,8 +156,8 @@
     <p class="gd-track-legend" aria-hidden="true"><span>Gréage</span><span>Dégréage</span></p>
   </section>
 
-  <!-- 3. La note -->
-  <p class="gd-card gd-note">Ces étapes sont des repères généraux de plongée, pas un extrait du manuel FSGT. Le manuel demande de savoir gréer et dégréer son bloc, octopus compris, et de vérifier son matériel et celui de ses équipiers, sans imposer d'ordre de montage. Confirme l'ordre avec ton instructeur. Source : <a href="https://plongee-fsgt.org/manuels-et-livrets/">manuels et livrets FSGT Plongée</a>.</p>
+  <!-- 4. La note -->
+  <p class="gd-note">Ces étapes sont des repères généraux de plongée, pas un extrait du manuel FSGT. Le manuel demande de savoir gréer et dégréer son bloc, octopus compris, et de vérifier son matériel et celui de ses équipiers, sans imposer d'ordre de montage. Confirme l'ordre avec ton instructeur. Source : <a href="https://plongee-fsgt.org/manuels-et-livrets/">manuels et livrets FSGT Plongée</a>.</p>
 </div>
 
 <script>
@@ -276,71 +170,61 @@
     { t: "Contrôler le bloc",
       x: "Lis les marquages du bloc : volume, pression de service, dates de contrôle. Le robinet est fermé.",
       c: "dates de contrôle valides.",
-      s: { bcd: 0, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 250, 2.4] },
+      s: { bcd: 0, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 250, 3.4] },
     { t: "Placer le gilet",
       x: "Pose le gilet dos contre le bloc, robinet au-dessus. Passe la sangle sans la serrer.",
       c: "le gilet est centré sur le bloc.",
-      s: { bcd: 1, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 235, 3.2] },
+      s: { bcd: 1, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 232, 5] },
     { t: "Serrer la sangle",
       x: "Serre la sangle et ferme la boucle, puis soulève l'ensemble par la poignée du gilet.",
       c: "le bloc ne glisse pas et ne tourne pas.",
-      s: { bcd: 1, tight: 1, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 183, 1.9] },
+      s: { bcd: 1, tight: 1, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 236, 2.5] },
     { t: "Monter le détendeur",
       x: "Retire le bouchon, contrôle le joint, puis fixe le premier étage sur le robinet (DIN vissé ou étrier serré).",
       c: "le premier étage est en butée et l'octopus est facile à repérer.",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [265, 80, 1.5] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [236, 87, 1.6] },
     { t: "Brancher l'inflateur et le manomètre",
       x: "Branche le flexible d'inflateur sur le gilet. Le manomètre est sur la sortie haute pression.",
       c: "les raccords tiennent, le manomètre indique 0 bar.",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 0, bub: 0 }, ring: [245, 96, 1.4] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 0, bub: 0 }, ring: [190, 150, 2.6] },
     { t: "Ouvrir le robinet",
       x: "Ouvre lentement et complètement, manomètre tenu à l'écart du visage.",
       c: "pas de sifflement.",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 0 }, ring: [354, 81, 1.1] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 0 }, ring: [384, 87, 0.95] },
     { t: "Lire la pression",
       x: "Lis la pression : environ 200 bar pour un bloc plein. Observe l'aiguille quelques secondes.",
       c: "l'aiguille ne retombe pas (sinon, fuite).",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 0 }, ring: [150, 276, 1.4] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 0 }, ring: [92, 272, 1.62] },
     { t: "Tester l'ensemble",
       x: "Respire dans le détendeur puis dans l'octopus. Gonfle le gilet et teste les purges.",
       c: "respiration facile, aucune fuite.",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 1 }, ring: [480, 112, 1.3] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 1, psi: 200, bub: 1 }, ring: [572, 100, 1.05] },
     { t: "Fermer le robinet",
       x: "Ferme le robinet complètement, sans forcer en fin de course.",
       c: "robinet fermé avant toute purge.",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 200, bub: 0 }, ring: [354, 81, 1.1] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 200, bub: 0 }, ring: [384, 87, 0.95] },
     { t: "Purger le détendeur",
       x: "Appuie sur la purge du deuxième étage jusqu'à vider le circuit.",
       c: "le manomètre indique 0 bar.",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 0, bub: 1 }, ring: [480, 112, 1.3] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 1, gauge: 1, valve: 0, psi: 0, bub: 1 }, ring: [572, 100, 1.05] },
     { t: "Débrancher l'inflateur",
       x: "Débranche le flexible d'inflateur du gilet, sans tirer sur les flexibles.",
       c: "les raccords se libèrent sans effort.",
-      s: { bcd: 1, tight: 1, reg: 1, infl: 0, gauge: 1, valve: 0, psi: 0, bub: 0 }, ring: [245, 110, 1.4] },
+      s: { bcd: 1, tight: 1, reg: 1, infl: 0, gauge: 1, valve: 0, psi: 0, bub: 0 }, ring: [178, 232, 0.9] },
     { t: "Démonter le détendeur",
       x: "Retire le premier étage du robinet et remets tout de suite le bouchon de protection.",
       c: "bouchon en place et sec avant le rinçage.",
-      s: { bcd: 1, tight: 1, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [265, 80, 1.5] },
+      s: { bcd: 1, tight: 1, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0, cap: 1 }, ring: [200, 87, 1.9] },
     { t: "Retirer le gilet et ranger",
       x: "Desserre la sangle, retire le gilet, rince à l'eau douce et laisse sécher à l'ombre.",
       c: "matériel rincé, sec, bloc posé de façon stable.",
-      s: { bcd: 0, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 235, 3.2] }
+      s: { bcd: 0, tight: 0, reg: 0, infl: 0, gauge: 0, valve: 0, psi: 0, bub: 0 }, ring: [320, 232, 5] }
   ];
 
   var $ = function (id) { return document.getElementById("gd-" + id); };
   var svg = $("scene");
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var current = 0, timer = null, shownPsi = 0, tweenId = null;
-
-  // Graduations du manomètre (0 à 250 bar, de -120° à +120°)
-  [-120, -72, -24, 24, 72, 120].forEach(function (a) {
-    var l = document.createElementNS("http://www.w3.org/2000/svg", "line");
-    l.setAttribute("class", "tick");
-    l.setAttribute("x1", 0); l.setAttribute("y1", -26);
-    l.setAttribute("x2", 0); l.setAttribute("y2", -30);
-    l.setAttribute("transform", "translate(150 276) rotate(" + a + ")");
-    $("ticks").appendChild(l);
-  });
 
   // Barre de progression : un segment cliquable par étape
   var track = $("track");
@@ -360,7 +244,7 @@
   function setPressure(target) {
     if (tweenId) cancelAnimationFrame(tweenId);
     var from = shownPsi, t0 = null, dur = reduce ? 1 : 1200;
-    $("needle").style.transform = "translate(150px, 276px) rotate(" + (-120 + 240 * target / 250) + "deg)";
+    $("needle").style.transform = "rotate(" + (-135 + 270 * target / 300) + "deg)";
     function frame(t) {
       if (t0 === null) t0 = t;
       var k = Math.min(1, (t - t0) / dur);
@@ -376,6 +260,7 @@
     current = Math.max(0, Math.min(steps.length - 1, i));
     var st = steps[current], s = st.s;
     $("meta").textContent = (current < GREAGE ? "Gréage" : "Dégréage") + " · étape " + (current + 1) + " / " + steps.length;
+    $("num").textContent = current + 1;
     $("title").textContent = st.t;
     $("text").textContent = st.x;
     $("check").textContent = st.c;
@@ -383,7 +268,9 @@
     $("bcd").classList.toggle("off", !s.bcd);
     $("strap").classList.toggle("off", !s.bcd);
     $("strapR").classList.toggle("loose", !s.tight);
-    $("reg").classList.toggle("off", !s.reg);
+    $("reg").classList.toggle("off", !s.reg && !s.cap);
+    $("reg").classList.toggle("aside", !!s.cap);
+    $("cap").classList.toggle("off", !s.cap);
     $("hoses").classList.toggle("off", !s.reg);
     $("infl").classList.toggle("off", !s.infl);
     $("gauge").classList.toggle("off", !s.gauge);

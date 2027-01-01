@@ -25,20 +25,51 @@
 #     3. ajouter en tete de liste une nouvelle version « a venir », vide.
 #
 #  Une version dont la date est vide n'est pas publiee : l'affichage
-#  devra l'ignorer.
+#  l'ignore.
 #
-#  Ce fichier n'est PAS encore lu par la generation du site. Il le sera
-#  en ajoutant  --metadata-file=conf/nouveautes.yaml  a la commande de
-#  index.md, avec un bloc correspondant dans le gabarit de l'accueil.
+#  Le site affiche ce journal quand on clique sur le numero de version
+#  (conf/nouveautes.html). Les fiches le lisent par conf/filtre.lua ; la
+#  page d'accueil, par  --metadata-file=conf/nouveautes.yaml  dans la
+#  commande de index.md. Apres modification, regenerer toutes les pages.
 # =====================================================================
 nouveautes:
 
   - version: "à venir"
     date: ""
     resume: ""
-    ajouts: []
+    ajouts:
+      - "Nouveau document : **Calendrier type PA20, les plongées une par une**. Un exemple de progression en 10 plongées, avec les prérequis, le thème, les exercices et la validation possible de chacune."
     modifications: []
     corrections: []
+
+  - version: "1.1.0"
+    date: "1er janvier 2027"
+    resume: "Des animations dans toutes les fiches de savoir-faire, un nouveau document pour réviser le PA20, une nouvelle présentation du site et un compte qui vous suit d'un appareil à l'autre."
+    ajouts:
+      - "Nouveau document : **Certification PA20, les compétences module par module**. Une page par module (Surface, EAR, EAO, Théorie, CAFSAN), à imprimer pour réviser et cocher ses acquis."
+      - "Trois animations dans la fiche de la compétence 07 (poumon-ballast) : le principe, le décollage du fond, et les étapes pour s'entraîner."
+      - "Quatre animations dans les fiches de la compétence 08 (gilet) : pourquoi le gilet travaille, se stabiliser et purger à la remontée (08a), puis le gilet pendant toute la plongée (08b)."
+      - "Quatre animations dans les fiches de la compétence 09 (vidage de masque) : les quatre temps de l'exercice, respirer sans masque et vider son masque (09a), puis vider son masque en évolution (09b)."
+      - "Cinq animations dans les fiches de la compétence 10 (signes) : les gestes les plus courants, répondre à un signe et signaler un problème (10a), puis les signes au fil de la plongée, à la lampe et en surface (10b)."
+      - "Quatre animations dans la fiche de la compétence 11 (récupérer son détendeur) : par le 1er étage, par la cuisse, où est passé le détendeur, et que faire si tu ne le trouves pas."
+      - "Quatre animations dans la fiche de la compétence 12 (source d'air de secours, en receveur) : les étapes du receveur, repérer l'octopus, l'apnée jusqu'au donneur et respirer sur l'octopus."
+      - "Quatre animations dans la fiche de la compétence 13 (source d'air de secours, en donneur) : les étapes du donneur, préparer son octopus, prendre son équipier en charge et le conduire jusqu'au moniteur."
+      - "Quatre animations dans la fiche de la compétence 14 (remontée à vitesse contrôlée) : la remontée en cinq temps, juger sa vitesse sans instrument, gérer l'air pendant la remontée, puis l'arrêt à 3 m et l'approche de la surface."
+      - "Quatre animations dans la fiche de la compétence 15 (assister un plongeur en difficulté) : l'assistance en six temps, réagir selon la situation, tenir son équipier et remonter à deux, puis en surface avec son équipier."
+      - "Quatre animations dans la fiche de la compétence 16 (plongée autonome) : du briefing au débriefing, préparer sa plongée et son briefing, pendant la plongée, puis lancer son parachute de palier."
+      - "Des réglages d'espacement dans le panneau Réglages : espace avant et après les paragraphes, les titres, les listes, les tableaux, les images, les blocs de code et les lignes horizontales, et listes serrées ou aérées."
+      - "Un réglage pour afficher ou masquer l'ascenseur de la page (la barre de défilement)."
+      - "Vos réglages de lecture et votre avatar sont enregistrés avec votre compte : vous les retrouvez en vous connectant sur un autre appareil."
+      - "Un clic sur le numéro de version, en haut de la page, affiche les nouveautés de cette version et des précédentes."
+    modifications:
+      - "La connexion avec son adresse mail est maintenant obligatoire pour lire le corpus. Un code reçu par mail confirme que l'adresse est bien la vôtre."
+      - "Fiche de la compétence 01 (connaître l'équipement) : sept animations remplacent les schémas du bloc, du détendeur, du gilet, du lestage, du masque, de la combinaison et des instruments. L'animation de gréage pas à pas est redessinée dans le même style."
+      - "Nouvelle présentation du site, sur ordinateur et téléphone : accueil repensé, titres plus lisibles, fiches numérotées dans la bibliothèque."
+      - "Les sigles et abréviations sont expliqués par des notes de bas de page, dans tous les documents et sur la page d'accueil. Elles remplacent les mots soulignés en pointillés et s'affichent aussi au survol du numéro."
+      - "De nouvelles explications s'ajoutent, par exemple OK, bar, PI, PLS, RCP et BAVU."
+      - "Les réglages s'ouvrent dans une grande fenêtre, rangés en quatre rubriques : Affichage, Texte, Espacements et Volet."
+    corrections:
+      - "Tous les documents ont maintenant leur PDF, à jour avec le texte en ligne. Il manquait celui de plusieurs fiches."
 
   - version: "1.0.0"
     date: "29 décembre 2026"

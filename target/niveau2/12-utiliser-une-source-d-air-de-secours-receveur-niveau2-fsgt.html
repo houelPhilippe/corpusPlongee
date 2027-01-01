@@ -10,7 +10,7 @@
 <!-- Flux Atom des documents du projet, ecrit a la racine des pages par
      « Compiler le projet en HTML ». -->
 <link rel="alternate" type="application/atom+xml" title="Documents du projet" href="../flux.xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
 <!-- Theme choisi applique avant le premier rendu : pas de flash clair en
      theme sombre. Meme cle de stockage que la liseuse autonome. -->
 <script>(function(){try{var s=JSON.parse(localStorage.getItem('liseuse:v1:settings')||'{}');if(/^(auto|light|sepia|dark)/.test(s.theme))document.documentElement.setAttribute('data-liseuse',s.theme);if(s.tocScroll==='hide')document.documentElement.setAttribute('data-toc-scroll','hide');}catch(e){}})();</script>
@@ -413,7 +413,475 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--font-san
   .lsr-doc .pagebreak{border-top:0;margin:0}
 }
 </style>
-</head>
+<style>
+/* Polices du site, servies par le site lui-meme (licences dans resources/fonts) */
+@font-face{font-family:"Bricolage Grotesque";src:url("../resources/fonts/bricolage-grotesque.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("../resources/fonts/ibm-plex-sans.woff2") format("woff2");font-weight:100 700;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("../resources/fonts/ibm-plex-sans-italic.woff2") format("woff2");font-weight:100 700;font-style:italic;font-display:swap}
+</style>
+<!--
+  design.html : habillage commun a TOUTES les pages (couleurs, polices, formes).
+
+  Les deux gabarits (modele.template.html et modele-accueil.template.html)
+  l'incluent par la ligne  $design()$  placee juste avant la fin de l'en-tete.
+  Il vient apres les styles d'origine et les remplace : pour changer
+  l'apparence du site, c'est ici, une seule fois. Le signe dollar est reserve
+  a Pandoc : l'ecrire en double.
+  Apres modification :  python conf/reporter-design.py .  reporte ce bloc dans
+  les pages de target/ sans relancer Pandoc.
+
+  Polices : resources/fonts/ (declarees dans chaque gabarit, car leur chemin
+  depend du dossier de la page).
+-->
+<style id="design">
+/* ---------- 1. Jetons ---------- */
+:root{--radius-sm:4px;--radius-md:8px;--radius-lg:14px;--bar-h:56px;--sidebar-w:304px;--font-sans:"IBM Plex Sans",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--font-title:"Bricolage Grotesque","IBM Plex Sans",system-ui,"Segoe UI",sans-serif;--eau-haut:#0e7284;--eau-bas:#073a4b;--signal:#ffb43b;--on-signal:#0c2430}
+:root,[data-theme="light"],[data-liseuse="light"],:root[data-liseuse="light"]{--chrome:#f2f7f8;--page:#ffffff;--raised:#ffffff;--ink:#0c2430;--ink-muted:#4a626c;--rule:#d9e5e8;--rule-strong:#7b929b;--accent:#006b7b;--on-accent:#ffffff;--accent-ink:#006273;--accent-soft:#dcf0f3;--mark:#ffe3a6;--mark-active:#ffb43b;--on-mark:#0c2430;--code-bg:#f0f6f7;--focus:#006b7b;--shadow-popover:0 16px 40px -8px rgba(7,58,75,.28);--c-info:#006273;--c-success:#23683a;--c-warning:#9a4a00;--c-caution:#755b00;--c-danger:#a8231b}
+[data-theme="sepia"],[data-liseuse="sepia"],:root[data-liseuse="sepia"]{--chrome:#ece3d0;--page:#f7f0e0;--raised:#fcf8ed;--ink:#33291b;--ink-muted:#5f523c;--rule:#dacdb1;--rule-strong:#84714f;--accent:#1d5b4d;--on-accent:#fbf6e9;--accent-ink:#1d5b4d;--accent-soft:#dbe4cd;--code-bg:#eee5d1;--focus:#1d5b4d;--eau-haut:#2b6c5d;--eau-bas:#173f37}
+[data-theme="dark"],[data-liseuse="dark"],:root[data-liseuse="dark"]{--chrome:#0a1a22;--page:#0e212a;--raised:#162d38;--ink:#e3eef1;--ink-muted:#a2b8c0;--rule:#233d49;--rule-strong:#66808b;--accent:#5accd8;--on-accent:#06202a;--accent-ink:#74d6e0;--accent-soft:#15404b;--mark:#d9b64a;--mark-active:#ffcf5c;--on-mark:#0c1a20;--code-bg:#142a34;--focus:#74d6e0;--shadow-popover:0 16px 40px -8px rgba(0,0,0,.6);--c-info:#74d6e0;--c-success:#86c98a;--c-warning:#f0a35a;--c-caution:#e2c45a;--c-danger:#f28b82;--eau-haut:#0c5564;--eau-bas:#07202b}
+@media (prefers-color-scheme:dark){:root:root:not([data-theme="light"]):not([data-liseuse="light"]):not([data-liseuse="sepia"]):not([data-liseuse="dark"]){--chrome:#0a1a22;--page:#0e212a;--raised:#162d38;--ink:#e3eef1;--ink-muted:#a2b8c0;--rule:#233d49;--rule-strong:#66808b;--accent:#5accd8;--on-accent:#06202a;--accent-ink:#74d6e0;--accent-soft:#15404b;--mark:#d9b64a;--mark-active:#ffcf5c;--on-mark:#0c1a20;--code-bg:#142a34;--focus:#74d6e0;--shadow-popover:0 16px 40px -8px rgba(0,0,0,.6);--c-info:#74d6e0;--c-success:#86c98a;--c-warning:#f0a35a;--c-caution:#e2c45a;--c-danger:#f28b82;--eau-haut:#0c5564;--eau-bas:#07202b}}
+
+/* ---------- 2. Barre du haut, boutons, champs ---------- */
+.lsr-toolbar,.lsr-searchbar{flex:none;background:var(--page)}
+.lsr-toolbar__title strong{font:650 16px/20px var(--font-title)}
+.lsr-toolbar__title > span{font-size:13px}
+.lsr-iconbtn{height:36px;min-width:36px;font-size:14px}
+.lsr-iconbtn[aria-pressed="true"],.lsr-iconbtn[aria-expanded="true"]{border-color:transparent}
+.lsr-btn{height:36px;font-size:14px;border-color:var(--rule)}
+.lsr-btn:hover{border-color:var(--accent)}
+.lsr-search{height:36px;border-color:var(--rule-strong)}
+.lsr-search input{font-size:15px}
+.lsr-searchbar__count{font-size:13px}
+.lsr-seg{gap:2px;padding:3px;border:0;background:var(--code-bg);overflow:visible}
+.lsr-seg button{height:32px;border:0;border-radius:6px;font-size:14px;color:var(--ink-muted)}
+.lsr-seg button:hover{color:var(--ink)}
+.lsr-seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.lsr-seg button:focus-visible{outline-offset:1px}
+.lsr-field > legend,.lsr-field > label,.lsr-field__label,.lsr-toc__head{font:600 14px/18px var(--font-sans);letter-spacing:0;text-transform:none;color:var(--ink-muted)}
+.lsr-panel{border-color:var(--rule);gap:20px;padding:20px}
+.lsr-panel__head h2{font:650 19px/24px var(--font-title)}
+.lsr-global strong,.lsr-hitlist strong{font-size:15px;line-height:20px}
+.lsr-global span,.lsr-hitlist span{font-size:14px;line-height:19px}
+
+legend{margin-bottom:6px}
+
+/* ---------- 3. Volet ---------- */
+.lsr-sidebar{overflow-anchor:none}
+.lsr-sidebar__photo{border:0;border-radius:var(--radius-md)}
+.lsr-toc__head{padding:0 var(--space-2);margin-bottom:var(--space-3)}
+#pane-toc .lsr-toc__head,#pane-lib .lsr-toc__head{display:none}
+.lsr-toc a,.lsr-lib a,.pt-side a{font-size:14px;line-height:19px;padding-top:6px;padding-bottom:6px}
+.lsr-toc a[data-level="1"]{font-weight:400;color:var(--ink-muted)}
+.lsr-toc a[aria-current="location"]{color:var(--accent-ink);font-weight:600}
+.lsr-toc__chev,.pt-side__chev{height:31px}
+.lsr-lib summary{font-size:14px;padding:6px var(--space-2)}
+.lsr-lib ol,.pt-side .pt-side__docs{margin-left:0;padding-left:0;border-left:0}
+.lsr-lib a strong,.pt-side__doc a strong{font-weight:400}
+.lsr-lib a[aria-current] strong{font-weight:600}
+/* « competence 05 du niveau II FSGT - Titre » : dans le volet, 05 puis le titre.
+   Le texte entier reste dans la page (recherche, info-bulle). */
+.lsr-lib a:has(.doc-pre),.pt-side .pt-side__doc a:has(.doc-pre){display:grid;grid-template-columns:34px minmax(0,1fr);white-space:normal}
+.doc-pre{font-size:0;line-height:0}
+.doc-pre::before{content:attr(data-n);font-size:13px;line-height:19px;font-weight:600;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+
+.lsr-toolbar__title .doc-pre::before{font:650 16px/20px var(--font-title);color:var(--accent-ink);margin-right:.4em}
+/* Tiret qui separait « competence 05 » du titre : inutile sur deux lignes. */
+.doc-sep{font-size:0}
+
+/* ---------- 4. Barre de lecture ---------- */
+.lsr-status{grid-template-columns:minmax(0,1fr);background:var(--page);font-size:13px}
+.lsr-progress__tick{opacity:.35;width:1px;margin-left:0}
+.lsr-progress__thumb{border-color:var(--page);background:var(--accent);width:14px;height:14px;top:-1px;margin-left:-7px}
+
+/* ---------- 5. Le document ---------- */
+.lsr-doc :is(h1,h2,h3,h4){font-family:var(--font-title);font-weight:650}
+.lsr-doc h2{font-size:1.65em;line-height:1.18;letter-spacing:-.012em;margin-top:2.2em;padding:0;border:0}
+.lsr-doc h3{font-size:1.24em;margin-top:1.8em}
+.lsr-doc h4{font-size:1.06em}
+.lsr-doc :is(h5,h6){font-size:.95em;text-transform:none;letter-spacing:0}
+.lsr-doc li::marker{color:var(--accent-ink)}
+.lsr-doc #title-block-header{padding:0 0 1.6em;margin-bottom:2em}
+.lsr-doc #title-block-header h1,.pt-card__title a{display:block}
+.lsr-doc #title-block-header h1{font:650 2.5em/1.08 var(--font-title);letter-spacing:-.022em}
+.lsr-doc #title-block-header h1::first-letter,.pt-card__title a::first-letter{text-transform:uppercase}
+.lsr-doc #title-block-header h1:has(strong){font:400 1.06em/1.4 var(--font-sans);letter-spacing:0;color:var(--ink-muted)}
+.lsr-doc #title-block-header h1 strong{display:block;margin-top:.18em;font:650 2.35em/1.08 var(--font-title);letter-spacing:-.022em;color:var(--ink)}
+.lsr-doc #title-block-header h1 strong::first-letter{text-transform:uppercase}
+.lsr-doc #title-block-header .subtitle{font-size:1.06em;margin:.7em 0 0}
+.lsr-doc #title-block-header .abstract-title{font-size:.9em;letter-spacing:0;text-transform:none}
+.lsr-doc :is(img){border-radius:var(--radius-md)}
+.lsr-doc .citation .cite-key{font-family:inherit;font-size:.92em}
+.lsr-doc blockquote{border-left:0;background:var(--accent-soft)}
+.lsr-doc table{border-collapse:separate;border-spacing:0}
+.lsr-doc caption{text-align:center;text-wrap:balance}
+.lsr-doc table.bordered :is(th,td){border:0;border-bottom:1px solid var(--rule)}
+.lsr-doc :is(th,td){padding:.65em .6em}
+.lsr-doc thead th,.lsr-doc table.bordered thead th{background:var(--accent-soft);border-bottom:0;color:var(--ink)}
+.lsr-doc thead tr:first-child th:first-child{border-top-left-radius:var(--radius-md)}
+.lsr-doc thead tr:first-child th:last-child{border-top-right-radius:var(--radius-md)}
+.lsr-doc table.striped tbody tr:nth-child(even){background:none}
+.lsr-doc tbody tr:hover{background:var(--code-bg)!important}
+.lsr-doc .callout{border:0;border-radius:var(--radius-md);background:color-mix(in srgb,var(--callout-color) 9%,var(--page))}
+.lsr-doc .callout .callout-header{background:none;border:0;padding:.9em 1.1em .1em;font:650 1.04em/1.3 var(--font-title)}
+.lsr-doc .callout .callout-body{padding:.45em 1.1em 1em}
+#lsr-tip{border:1px solid var(--rule);border-radius:var(--radius-md);font-size:15px}
+
+/* ---------- 6. Accueil ---------- */
+.pt-hero{position:relative;margin:0;padding:0;border:0;text-align:left;color:#fff;background:linear-gradient(var(--eau-haut),var(--eau-bas))}
+/* La surface : la barre du haut est l'air, la page commence sous l'eau. */
+.pt-hero::before{content:"";position:absolute;inset:-1px 0 auto;height:18px;background:var(--page);-webkit-mask:var(--vague) 0 0/240px 18px repeat-x;mask:var(--vague) 0 0/240px 18px repeat-x;--vague:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 18' preserveAspectRatio='none'%3E%3Cpath d='M0 0H240V9C200 9 160 17 120 9S40 1 0 9Z'/%3E%3C/svg%3E")}
+.pt-hero__in{max-width:1180px;margin:0 auto;padding:clamp(56px,9vh,104px) clamp(16px,4vw,40px) clamp(40px,7vh,72px)}
+.pt-hero h1{margin:0;font:700 clamp(42px,7vw,84px)/.98 var(--font-title);letter-spacing:-.035em;color:#fff}
+.pt-hero__badge{display:block;margin:.7em 0 0;padding:0;background:none;color:#fff;font:600 clamp(19px,2.2vw,24px)/1.3 var(--font-title);letter-spacing:0;text-transform:none}
+.pt-hero__lead{max-width:62ch;margin:.7em 0 0;color:#e2f1f4;font:400 18px/1.6 var(--font-sans)}
+.pt-actions{justify-content:flex-start;gap:var(--space-3);margin-top:var(--space-6)}
+.pt-actions .lsr-search{flex:1 1 320px;max-width:460px;height:48px;padding:0 var(--space-4);border:0;background:var(--raised)}
+.pt-actions .lsr-search input{font-size:16px}
+.pt-select{flex:0 1 260px;min-width:0;height:48px;border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:500 15px/20px var(--font-sans)}
+.pt-select:hover{background:rgba(255,255,255,.1)}
+.pt-select :is(option,optgroup){background:var(--raised);color:var(--ink)}
+.pt-hero .pt-select:focus-visible,.pt-hero .lsr-search:focus-within{outline:3px solid var(--signal)}
+[data-view="lot"] .pt-hero,[data-view="search"] .pt-hero{margin:0;padding:0}
+[data-view="lot"] .pt-hero__in,[data-view="search"] .pt-hero__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4) var(--space-6);padding-top:40px;padding-bottom:24px}
+[data-view="lot"] .pt-hero h1,[data-view="search"] .pt-hero h1{font-size:28px;letter-spacing:-.02em}
+[data-view="lot"] .pt-hero .pt-actions,[data-view="search"] .pt-hero .pt-actions{flex:0 1 680px;min-width:0;margin:0}
+.pt-wrap{padding-top:clamp(32px,5vh,56px)}
+.pt-intro{max-width:var(--read-width,38em);margin:var(--space-8) 0 0}
+/* Premiere ligne de index.md, si elle est toute en gras : un titre d'ouverture. */
+.pt-intro > p:first-child > strong:only-child{font:650 28px/1.2 var(--font-title);letter-spacing:-.015em}
+.pt-intro section.footnotes ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:var(--space-6)}
+
+.pt-bar{margin-bottom:var(--space-6)}
+.pt-bar h2,.pt-lot__head,.pt-card__title{text-wrap:balance}
+.pt-bar h2,.pt-lot__head{font:650 28px/1.15 var(--font-title);letter-spacing:-.015em}
+.pt-lot__head{border:0;padding:0}
+.pt-count,.pt-card__count{padding:0;background:none;color:var(--ink-muted);font:400 15px/20px var(--font-sans)}
+
+.pt-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:var(--space-6) var(--space-5)}
+.pt-card,.pt-card:hover{border:0;border-radius:var(--radius-md);background:none;overflow:visible}
+.pt-card:focus-within{outline-offset:6px}
+.pt-card__img{height:auto;aspect-ratio:600/260;border-radius:var(--radius-md);outline:0 solid var(--accent)}
+.pt-card:hover .pt-card__img{outline-width:3px}
+.pt-card__body{padding:var(--space-3) 0 0;gap:6px}
+.pt-card__title{font:400 14px/19px var(--font-sans)}
+.pt-card__title a{color:var(--ink-muted)}
+.pt-card__title a strong{display:block;margin-top:2px;font:650 19px/1.22 var(--font-title);letter-spacing:-.008em;color:var(--ink)}
+.pt-card__title a strong::first-letter{text-transform:uppercase}
+.pt-card:hover .pt-card__title a strong{color:var(--accent-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
+.pt-card__desc{font-size:15px;line-height:1.5}
+.card-wrapper .pt-card__desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.lot-card .pt-card__title a{font:650 26px/1.12 var(--font-title);letter-spacing:-.018em;color:var(--ink)}
+.pt-card__go{align-self:flex-start;margin-top:var(--space-3);padding:12px 20px;border-radius:var(--radius-md);background:var(--signal);color:var(--on-signal);font:600 16px/20px var(--font-sans)}
+/* Un seul groupe : sa vignette prend toute la largeur. */
+@media (min-width:760px){
+  .lot-card:only-child{grid-column:1/-1;flex-direction:row;align-items:center;gap:clamp(24px,4vw,56px)}
+  .lot-card:only-child .pt-card__img{flex:0 0 52%;width:52%}
+  .lot-card:only-child .pt-card__body{padding:0}
+  .lot-card:only-child .pt-card__title a{font-size:clamp(28px,3.4vw,42px)}
+  .lot-card:only-child .pt-card__desc{font-size:17px;line-height:1.6}
+}
+@media (max-width:699px){
+  .lsr-toolbar{gap:0;padding:0 var(--space-2)}
+  .lsr-toolbar__group{gap:0}
+  .lsr-toolbar__sep{display:none}
+  .lsr-toolbar .lsr-iconbtn{padding:0}
+  .lsr-doc #title-block-header h1 strong{font-size:1.85em}
+  .lsr-doc h2{font-size:1.45em}
+  .pt-select{flex:1 1 100%}
+  .lsr-doc table{font-size:.86em}
+  .lsr-doc :is(th,td){padding:.55em .5em}
+}
+/* ---------- 7. Fenetre des reglages : rubriques a gauche, un reglage par ligne ---------- */
+#settings{inset:0;margin:auto;width:min(940px,calc(100% - 32px));height:min(700px,calc(100% - 32px));max-width:none;max-height:none;overflow:hidden;z-index:31}
+.lsr-voile{position:absolute;inset:0;z-index:30;background:rgba(8,20,22,.45);visibility:hidden;transition:visibility 0s .4s;opacity:0}
+#settings:not([hidden]) + .lsr-voile{visibility:visible;opacity:1;transition:none}
+.lsr-panel-wrap .lsr-reg{position:relative;box-sizing:border-box;width:100%;height:100%;padding:0;gap:0;overflow:hidden;grid-template:auto minmax(0,1fr) auto/232px minmax(0,1fr);grid-template-areas:"titre corps" "nav corps" "pied corps";background:linear-gradient(90deg,var(--chrome) 232px,var(--raised) 232px)}
+.lsr-reg__titre{grid-area:titre;margin:0;padding:24px 20px 14px;font:650 18px/24px var(--font-title)}
+.lsr-reg__nav{grid-area:nav;display:flex;flex-direction:column;gap:2px;padding:0 10px;overflow:auto}
+.lsr-reg__nav button{flex:none;padding:10px;border:0;border-radius:var(--radius-md);background:none;color:var(--ink);font:500 15px/20px var(--font-sans);text-align:left;cursor:pointer}
+.lsr-reg__nav button:hover{background:var(--code-bg)}
+.lsr-reg__nav button[aria-current]{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+.lsr-reg__nav button:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+.lsr-reg__pied{grid-area:pied;display:grid;gap:var(--space-3);justify-items:start;padding:16px 20px 20px;font:400 13px/18px var(--font-sans);color:var(--ink-muted)}
+.lsr-reg__corps{grid-area:corps;overflow-y:auto;overscroll-behavior:contain;padding:22px 32px 28px;scrollbar-width:thin;scrollbar-color:var(--rule-strong) transparent}
+.lsr-reg #set-close{position:absolute;top:18px;right:18px;z-index:1;background:var(--raised)}
+.lsr-reg h3{margin:0 48px 0 0;font:650 24px/30px var(--font-title);letter-spacing:-.01em}
+.lsr-reg h4{margin:26px 0 0;font:650 17px/22px var(--font-title)}
+.lsr-reg__intro{max-width:60ch;margin:2px 0 8px;font:400 15px/21px var(--font-sans);color:var(--ink-muted)}
+.lsr-ligne{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.lsr-ligne:last-child{border-bottom:0}
+.lsr-ligne__texte{flex:1 1 0;min-width:0;max-width:52ch}
+.lsr-ligne__nom{display:block;font:600 15px/20px var(--font-sans);color:var(--ink)}
+.lsr-ligne__aide{margin:3px 0 0;font:400 14px/20px var(--font-sans);color:var(--ink-muted)}
+.lsr-ligne__cmd{flex:none;display:flex;align-items:center;gap:12px;max-width:100%}
+.lsr-reg .lsr-seg button{padding:0 14px}
+.lsr-reg .lsr-swatches{grid-template-columns:repeat(4,72px)}
+.lsr-reg .lsr-ligne__cmd input[type="range"]{width:200px;height:24px;margin:0;accent-color:var(--accent)}
+.lsr-reg .lsr-field__value{min-width:48px;font-size:15px;text-align:right}
+.lsr-reg .lsr-swatch{align-content:center}
+.lsr-ligne + .lsr-reg__intro{margin-top:16px}
+.lsr-inter{position:relative;flex:none;width:44px;height:26px;padding:0;border:0;border-radius:13px;background:var(--rule-strong);cursor:pointer}
+.lsr-inter::before{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--page)}
+.lsr-inter[aria-checked="true"]{background:var(--accent)}
+.lsr-inter[aria-checked="true"]::before{left:21px}
+.lsr-inter:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media (forced-colors:active){.lsr-inter{border:1px solid}.lsr-inter::before{background:ButtonText}}
+@media (prefers-reduced-motion:no-preference){.lsr-inter::before{transition:left .12s ease-out}}
+.lsr-esp__grille{display:grid;grid-template-columns:minmax(0,1fr) 76px 76px;gap:0 10px;align-items:center;font:500 15px/20px var(--font-sans)}
+.lsr-esp__tete{padding-bottom:4px;font-size:13px;font-weight:400;color:var(--ink-muted)}
+.lsr-esp__rang{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule)}
+.lsr-esp__large{grid-column:1/3}
+.lsr-esp input{box-sizing:border-box;width:100%;height:34px;padding:0 6px 0 10px;border:1px solid var(--rule-strong);border-radius:6px;background:var(--page);color:var(--ink);font:400 15px/20px var(--font-sans);font-variant-numeric:tabular-nums}
+.lsr-esp input[data-change]{border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.lsr-esp input:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.lsr-esp .lsr-btn{margin-top:20px}
+@media (pointer:coarse){.lsr-esp input{height:40px;font-size:16px}}
+@media (max-width:759px){
+  #settings{width:calc(100% - 16px);height:calc(100% - 16px)}
+  .lsr-panel-wrap .lsr-reg{grid-template:auto auto minmax(0,1fr) auto/minmax(0,1fr);grid-template-areas:"titre" "nav" "corps" "pied";background:var(--raised)}
+  .lsr-reg__titre{padding:16px 64px 10px 16px}
+  .lsr-reg #set-close{top:10px;right:10px}
+  .lsr-reg__nav{flex-direction:row;padding:0 10px 8px;border-bottom:1px solid var(--rule);scrollbar-width:none}
+  .lsr-reg__nav button{padding:8px 10px;font-size:14px}
+  .lsr-reg__corps{padding:16px 16px 20px}
+  .lsr-reg h3{margin-right:0}
+  .lsr-reg__pied{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;border-top:1px solid var(--rule)}
+  .lsr-ligne:not(.est-inter){flex-direction:column;align-items:stretch}
+  .lsr-ligne:not(.est-inter) .lsr-ligne__texte{flex:none}
+  .lsr-ligne__cmd > .lsr-seg,.lsr-reg .lsr-ligne__cmd input[type="range"]{flex:1;width:auto;min-width:0}
+  .lsr-reg .lsr-seg button{padding:0 6px}
+  .lsr-reg .lsr-swatches{flex:1;grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+/* Reglage « Ascenseur de la page » : masque, la page defile toujours a la
+   molette, au clavier et au toucher. */
+:root[data-page-scroll="hide"] #viewport{scrollbar-width:none;-ms-overflow-style:none}
+:root[data-page-scroll="hide"] #viewport::-webkit-scrollbar{display:none;width:0;height:0}
+@media print{.lsr-voile{display:none}}
+@media print{.pt-hero{background:none;color:#000}.pt-hero h1,.pt-hero__lead,.pt-hero__badge{color:#000}.pt-hero::before{display:none}}
+</style>
+<script>
+/* Titres : « competence 05 du niveau 2 FSGT - Titre » est ecrit d'un trait dans
+   les fiches ; a l'ecran, le debut passe au-dessus du titre, sans son tiret. Le
+   texte de la page ne change pas, on ne fait que l'envelopper. */
+document.addEventListener('DOMContentLoaded',function(){
+  function enveloppe(noeud,debut,classe){var r=document.createRange(),s=document.createElement('span');r.setStart(noeud,debut);r.setEnd(noeud,noeud.data.length);s.className=classe;r.surroundContents(s);return s;}
+  document.querySelectorAll('#title-block-header h1.title,.lib-item').forEach(function(t){
+    var n=t.firstChild,m;
+    if(n&&n.nodeType===3&&t.querySelector('strong')&&(m=/\s*[-\u2013\u2014]\s*$/.exec(n.data)))enveloppe(n,m.index,'doc-sep');
+  });
+  var d=document.getElementById('doc-title'),n=d&&d.firstChild,m=n&&n.nodeType===3&&/^(comp\S*|th\S*)\s+(\d+[a-z]?)\s[^-\u2013\u2014]*[-\u2013\u2014]\s*/i.exec(n.data);
+  if(m&&m[0].length<n.data.length){d.title=n.data.trim();n.splitText(m[0].length);enveloppe(n,0,'doc-pre').setAttribute('data-n',m[2]);}
+});
+/* Fenetre des reglages. Les gabarits decrivent les commandes ; ce bloc les
+   range en rubriques, un reglage par ligne, sans toucher a leur fonctionnement.
+   Une commande absente de la page (l'accueil en a moins) est simplement sautee ;
+   une commande inconnue d'ici est ajoutee a la fin de la premiere rubrique. */
+(function(){
+  var CLE='liseuse:v1:ascenseur',racine=document.documentElement;
+  function lire(){var v;try{v=localStorage.getItem(CLE);}catch(e){}racine.setAttribute('data-page-scroll',v==='hide'?'hide':'show');}
+  lire(); /* tout de suite, avant l'affichage */
+  var RUBRIQUES=[
+    ['affichage','Affichage','L’aspect général des pages.',[
+      ['theme','Thème','« Auto » suit le réglage clair ou sombre de votre appareil.'],
+      ['mode','Mode de lecture','Faire défiler le document, ou le lire page par page.'],
+      ['ascenseur','Ascenseur de la page','La barre de défilement au bord de la page. Masquée, la page défile toujours à la molette, au clavier et au doigt.']]],
+    ['texte','Texte','La présentation du texte des documents.',[
+      ['font','Police',''],
+      ['size','Taille du texte',''],
+      ['leading','Interligne','L’espace entre deux lignes d’un même paragraphe.'],
+      ['width','Largeur du texte','« Pleine » occupe toute la place disponible.'],
+      ['align','Alignement','Justifié, le texte est aligné des deux côtés, sauf dans les tableaux.']]],
+    ['espacements','Espacements','En pixels. Entre deux blocs qui se suivent, seul le plus grand des deux espaces compte.',[]],
+    ['volet','Volet','La colonne du sommaire et de la bibliothèque.',[
+      ['tocSide','Position du volet',''],
+      ['tocw','Largeur du volet','Vous pouvez aussi faire glisser le bord du volet.'],
+      ['tocScroll','Ascenseur du volet','La barre de défilement du volet. Masquée, le volet défile toujours.']]]];
+  document.addEventListener('DOMContentLoaded',function(){
+    var fen=document.getElementById('settings'),pan=fen&&fen.querySelector('.lsr-panel');if(!pan)return;
+    function el(nom,classe,texte){var n=document.createElement(nom);if(classe)n.className=classe;if(texte)n.textContent=texte;return n;}
+    function interrupteur(){var b=el('button','lsr-inter');b.type='button';b.setAttribute('role','switch');return b;}
+    var asc=interrupteur();
+    function montrerAsc(){asc.setAttribute('aria-checked',String(racine.getAttribute('data-page-scroll')!=='hide'));}
+    function garderAsc(v){try{if(v)localStorage.setItem(CLE,v);else localStorage.removeItem(CLE);}catch(e){}racine.setAttribute('data-page-scroll',v||'show');montrerAsc();}
+    asc.addEventListener('click',function(){garderAsc(racine.getAttribute('data-page-scroll')==='hide'?'':'hide');});
+    montrerAsc();
+    window.addEventListener('storage',function(e){if(e.key===CLE||e.key===null){lire();montrerAsc();}});
+
+    /* Les commandes du gabarit, par nom de reglage. */
+    function commande(cle){
+      if(cle==='ascenseur')return [asc];
+      var r=pan.querySelector('#r-'+cle);if(r)return [r,pan.querySelector('#v-'+cle)];
+      var b=pan.querySelector('[data-set="'+cle+'"]');if(!b)return null;
+      var g=b.parentNode;
+      if(cle!=='tocScroll')return [g];
+      /* Oui / non : l'interrupteur actionne les deux boutons d'origine, caches. */
+      var oui=g.querySelector('[data-val="show"]'),non=g.querySelector('[data-val="hide"]'),i=interrupteur();
+      function voir(){i.setAttribute('aria-checked',String(oui.getAttribute('aria-pressed')==='true'));}
+      i.addEventListener('click',function(){(i.getAttribute('aria-checked')==='true'?non:oui).click();});
+      new MutationObserver(voir).observe(oui,{attributes:true,attributeFilter:['aria-pressed']});
+      voir();g.hidden=true;g.style.display='none';return [i,g];
+    }
+    var titre=el('h2','lsr-reg__titre','Réglages'),nav=el('nav','lsr-reg__nav'),corps=el('div','lsr-reg__corps'),pied=el('div','lsr-reg__pied');
+    titre.id='reg-titre';nav.setAttribute('aria-label','Rubriques des réglages');corps.tabIndex=-1;
+    var rubriques=[];
+    RUBRIQUES.forEach(function(r){
+      var sec=el('section');sec.id='reg-'+r[0];sec.setAttribute('aria-labelledby','reg-h-'+r[0]);
+      var h=el('h3','',r[1]);h.id='reg-h-'+r[0];sec.appendChild(h);sec.appendChild(el('p','lsr-reg__intro',r[2]));
+      var n=0;
+      r[3].forEach(function(l){
+        var c=commande(l[0]);if(!c)return;n++;
+        var ligne=el('div','lsr-ligne'),texte=el('div','lsr-ligne__texte'),cmd=el('div','lsr-ligne__cmd'),plage=c[0].type==='range';
+        var nom=el(plage?'label':'span','lsr-ligne__nom',l[1]);nom.id='reg-n-'+l[0];texte.appendChild(nom);
+        if(l[2]){var aide=el('p','lsr-ligne__aide',l[2]);aide.id='reg-a-'+l[0];texte.appendChild(aide);c[0].setAttribute('aria-describedby',aide.id);}
+        if(plage)nom.htmlFor=c[0].id;
+        else{if(c[0].classList.contains('lsr-inter'))ligne.classList.add('est-inter');else c[0].setAttribute('role','group');c[0].setAttribute('aria-labelledby',nom.id);}
+        c.forEach(function(x){if(x)cmd.appendChild(x);});
+        ligne.appendChild(texte);ligne.appendChild(cmd);sec.appendChild(ligne);
+      });
+      if(!n&&r[0]!=='espacements')return;
+      var b=el('button','',r[1]);b.type='button';b.addEventListener('click',function(){ouvrir(r[0]);});
+      nav.appendChild(b);corps.appendChild(sec);rubriques.push([r[0],b,sec]);
+    });
+    [].forEach.call(pan.querySelectorAll('.lsr-field'),function(f){if(f.querySelector('input,button,select'))rubriques[0][2].appendChild(f);});
+    var note=pan.querySelector('.lsr-field__hint');
+    if(note)corps.querySelector('#reg-texte').appendChild(el('p','lsr-reg__intro','Largeur, interligne, alignement et volet se règlent depuis un document.'));
+    var fermer=pan.querySelector('#set-close'),raz=pan.querySelector('#set-reset');
+    pied.appendChild(el('span','','Enregistré automatiquement'));pied.appendChild(raz);
+    pan.textContent='';pan.classList.add('lsr-reg');
+    [titre,nav,corps,pied,fermer].forEach(function(x){pan.appendChild(x);});
+    pan.removeAttribute('aria-label');
+    fen.setAttribute('role','dialog');fen.setAttribute('aria-modal','true');fen.setAttribute('aria-labelledby','reg-titre');
+    var voile=el('div','lsr-voile');fen.parentNode.insertBefore(voile,fen.nextSibling);
+    raz.addEventListener('click',function(){garderAsc('');});
+
+    function ouvrir(cle){
+      rubriques.forEach(function(r){var ici=r[0]===cle;r[2].hidden=!ici;if(ici)r[1].setAttribute('aria-current','true');else r[1].removeAttribute('aria-current');});
+      corps.scrollTop=0;document.dispatchEvent(new Event('lsr-rubrique'));
+    }
+    ouvrir('affichage');
+    new MutationObserver(function(){if(!fen.hidden)nav.querySelector('[aria-current]').focus();}).observe(fen,{attributes:true,attributeFilter:['hidden']});
+    /* La touche Tab reste dans la fenetre. */
+    fen.addEventListener('keydown',function(e){
+      if(e.key!=='Tab')return;
+      var f=[].filter.call(fen.querySelectorAll('button,input'),function(x){return x.offsetParent&&!x.disabled;}),un=f[0],der=f[f.length-1],a=document.activeElement;
+      if(e.shiftKey&&(a===un||!fen.contains(a))){e.preventDefault();der.focus();}
+      else if(!e.shiftKey&&a===der){e.preventDefault();un.focus();}
+    });
+  });
+})();
+
+/* Reglages d'espacement, en pixels : ajoutes au panneau de toutes les pages et
+   memorises par le navigateur, a part des autres reglages. Une valeur que le
+   lecteur n'a pas touchee n'est pas enregistree : c'est l'habillage ci-dessus
+   qui decide. La feuille est posee tout de suite, avant l'affichage. */
+(function(){
+  var CLE='liseuse:v1:espacements',MAX=200,E;
+  /* Hors reglages : gabarit de mesure, animations, bloc de titre, notes, references. */
+  var HORS='.esp-mesure,.esp-mesure *,.gd *,#title-block-header *,section.footnotes,section.footnotes *,#refs *';
+  function sel(s,plus){return '.lsr-doc '+s+':where(:not('+HORS+(plus?','+plus:'')+'))';}
+  var DANS='li *,td *,th *,figcaption *';
+  var LIGNES=[['p','Paragraphe',sel('p',DANS)]];
+  for(var n=1;n<7;n++)LIGNES.push(['h'+n,'Titre '+n,sel('h'+n)+(n===1?',.lsr-doc #title-block-header h1:where(:not(.esp-mesure *))':'')]);
+  LIGNES.push(
+    ['ul','Liste à puces',sel('ul',DANS)],
+    ['ol','Liste numérotée',sel('ol',DANS)],
+    ['table','Tableau',sel('table','td *')],
+    ['figure','Image',[sel('figure','td *'),sel('.callout-body figure'),sel('pre.diagramme','figure *'),sel('p','p:not(:has(> img[data-fig-align]))')].join()],
+    ['pre','Bloc de code',sel('pre','.diagramme')+','+sel('div.sourceCode')],
+    ['hr','Ligne horizontale',sel('hr')]);
+  var ECART={serree:'0',aeree:'.8em'};
+  function borne(v){v=Math.round(parseFloat(v));return isNaN(v)?null:Math.min(MAX,Math.max(0,v));}
+  function lire(){
+    var o={};try{o=JSON.parse(localStorage.getItem(CLE)||'{}')||{};}catch(e){}
+    E={liste:ECART[o.liste]?o.liste:'normale',fin:borne(o.fin),v:{}};
+    LIGNES.forEach(function(l){var c=o.v&&o.v[l[0]];if(c)E.v[l[0]]=[borne(c[0]),borne(c[1])];});
+  }
+  function poser(){
+    var css='',listes=E.liste!=='normale'||E.fin!==null;
+    LIGNES.forEach(function(l){
+      var c=E.v[l[0]]||[null,null],r='';
+      if(c[0]!==null)r+='margin-top:'+c[0]+'px;';
+      if(c[1]!==null){r+='margin-bottom:'+c[1]+'px;';if(l[0]==='ul'||l[0]==='ol')listes=true;}
+      if(r)css+=l[2]+'{'+r+'}\n';
+    });
+    if(ECART[E.liste])css+=sel('li')+'{margin-bottom:'+ECART[E.liste]+'}\n'+sel('li > :is(ul,ol)')+'{margin-top:'+ECART[E.liste]+'}\n'+sel('li > p')+'{margin-bottom:'+ECART[E.liste]+'}\n';
+    /* La marge du dernier element ne doit pas s'ajouter a l'espace apres la liste. */
+    if(listes)css+=sel('li:last-child')+','+sel('li > :last-child')+'{margin-bottom:0}\n';
+    if(E.fin!==null)css+=sel(':is(ul,ol)',DANS)+'{padding-bottom:'+E.fin+'px}\n';
+    var f=document.getElementById('espacements');
+    if(!f){f=document.createElement('style');f.id='espacements';document.head.appendChild(f);}
+    f.textContent=css;
+  }
+  lire();poser();
+
+  document.addEventListener('DOMContentLoaded',function(){
+    var bloc=document.getElementById('reg-espacements'),doc=document.querySelector('.lsr-doc');
+    if(!bloc)return;
+    function champ(cle,i,nom){return '<input type="number" inputmode="numeric" min="0" max="'+MAX+'" step="1" data-esp="'+cle+'" data-cote="'+i+'" aria-label="'+nom+', en pixels">';}
+    function grille(cles){
+      var h='<div class="lsr-esp__grille"><span></span><span class="lsr-esp__tete">Avant</span><span class="lsr-esp__tete">Après</span>';
+      LIGNES.forEach(function(l){
+        if(cles.indexOf(l[0])<0)return;
+        h+='<div class="lsr-esp__rang"><span>'+l[1]+'</span>'+champ(l[0],0,l[1]+', espace avant')+champ(l[0],1,l[1]+', espace après')+'</div>';
+        if(l[0]==='ol')h+='<div class="lsr-esp__rang"><span class="lsr-esp__large">En plus, après le dernier élément</span>'+champ('fin',1,'Espace ajouté après le dernier élément d’une liste')+'</div>';
+      });
+      return h+'</div>';
+    }
+    bloc.classList.add('lsr-esp');
+    bloc.insertAdjacentHTML('beforeend','<h4>Paragraphes et titres</h4>'+grille(['p','h1','h2','h3','h4','h5','h6'])+
+      '<h4>Listes</h4><div class="lsr-ligne" role="group" aria-labelledby="reg-n-liste"><div class="lsr-ligne__texte"><span class="lsr-ligne__nom" id="reg-n-liste">Écart entre les éléments</span></div><div class="lsr-ligne__cmd"><div class="lsr-seg"><button type="button" data-esp-liste="serree">Serrée</button><button type="button" data-esp-liste="normale">Normale</button><button type="button" data-esp-liste="aeree">Aérée</button></div></div></div>'+grille(['ul','ol'])+
+      '<h4>Autres blocs</h4>'+grille(['table','figure','pre','hr'])+'<button type="button" class="lsr-btn">Rétablir les espacements</button>');
+    var champs=[].slice.call(bloc.querySelectorAll('input'));
+
+    /* Espacements d'origine, a la taille de texte en cours : mesures sur un
+       document vide que les reglages n'atteignent pas. */
+    function origine(){
+      var m=document.createElement('div'),o={fin:[0,0]};
+      m.className='lsr-doc esp-mesure';m.hidden=true;if(doc)m.style.setProperty('--read-size',getComputedStyle(doc).fontSize);
+      m.innerHTML='<i></i>'+LIGNES.map(function(l){return l[0]==='h1'?'<div id="title-block-header"><h1 data-m="h1">'+(document.querySelector('#title-block-header h1 strong')?'<strong></strong>':'')+'</h1></div>':'<'+l[0]+' data-m="'+l[0]+'"></'+l[0]+'>';}).join('')+'<i></i>';
+      document.body.appendChild(m);
+      [].forEach.call(m.querySelectorAll('[data-m]'),function(x){var c=getComputedStyle(x);o[x.getAttribute('data-m')]=[borne(c.marginTop)||0,borne(c.marginBottom)||0];});
+      m.remove();return o;
+    }
+    function valeur(c){var k=c.dataset.esp;return k==='fin'?E.fin:(E.v[k]||[null,null])[+c.dataset.cote];}
+    function montrer(saufLui){
+      var o=origine();
+      champs.forEach(function(c){
+        var v=valeur(c);c.toggleAttribute('data-change',v!==null);
+        if(c!==saufLui)c.value=v===null?o[c.dataset.esp][+c.dataset.cote]:v;
+      });
+      [].forEach.call(bloc.querySelectorAll('[data-esp-liste]'),function(b){b.setAttribute('aria-pressed',String(b.dataset.espListe===E.liste));});
+    }
+    function appliquer(saufLui){
+      poser();montrer(saufLui);
+      /* En affichage « Pages », le decoupage est a refaire : la page le fait
+         elle-meme quand la taille du texte est (re)donnee. */
+      if(document.querySelector('.lsr-viewport.is-paged'))document.getElementById('r-size').dispatchEvent(new Event('input'));
+    }
+    function garder(){try{localStorage.setItem(CLE,JSON.stringify(E));}catch(e){}}
+    function raz(){E={liste:'normale',fin:null,v:{}};try{localStorage.removeItem(CLE);}catch(e){}appliquer();}
+    bloc.addEventListener('input',function(e){
+      var c=e.target,k=c.dataset.esp;if(!k)return;
+      var v=borne(c.value); /* champ vide : retour a l'espacement d'origine */
+      if(k==='fin')E.fin=v;else{E.v[k]=E.v[k]||[null,null];E.v[k][+c.dataset.cote]=v;}
+      garder();appliquer(c);
+    });
+    bloc.addEventListener('change',function(){montrer();});
+    bloc.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;
+      if(!b.dataset.espListe){raz();return;}
+      E.liste=b.dataset.espListe;garder();appliquer();
+    });
+    /* La taille du texte change les valeurs d'origine affichees. */
+    document.addEventListener('lsr-rubrique',function(){montrer();});
+    document.getElementById('r-size').addEventListener('input',function(){montrer();});
+    document.getElementById('set-reset').addEventListener('click',raz);
+    /* Change dans une autre page (autre onglet, ou cadre du plein ecran). */
+    window.addEventListener('storage',function(e){if(e.key===CLE||e.key===null){lire();appliquer();}});
+    montrer();
+  });
+})();
+</script></head>
 <body>
 <div class="lsr-app" id="app" data-sidebar="open">
   <header class="lsr-toolbar">
@@ -421,7 +889,7 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--font-san
     <a class="lsr-iconbtn" href="../index.html" aria-label="Accueil de la bibliothèque" title="Accueil"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 8 3l5.5 4.5"/><path d="M4 6.5v6.5h8V6.5"/></svg></a>
     <div class="lsr-toolbar__title"><strong id="doc-title">compétence 12 du niveau 2 FSGT - Utiliser une source d’air de secours, en receveur</strong><span id="doc-meta"><span>Compétence
 Niveau
-II</span><span>version 1.0.0</span><span id="doc-stats"></span><span id="doc-modified" title="Dernière mise à jour"><time datetime="2026-12-16T22:20:44">2026-12-16T22:20:44</time></span></span></div>
+II</span><span><button class="nvt-ouvrir" type="button" data-version="1.1.0" title="Voir les nouveautés de cette version">version 1.1.0</button></span><span id="doc-stats"></span><span id="doc-modified" title="Dernière mise à jour"><time datetime="2026-12-30T23:32:00">2026-12-30T23:32:00</time></span></span></div>
     <div class="lsr-toolbar__group">
       <button class="lsr-iconbtn" id="btn-search" aria-label="Rechercher" aria-expanded="false" title="Rechercher (/)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4"/><path d="M10 10l3.5 3.5"/></svg></button>
       <a class="lsr-iconbtn" href="../resources/pdf/niveau2/12-utiliser-une-source-d-air-de-secours-receveur-niveau2-fsgt.pdf" target="_blank" rel="noopener" title="Ouvrir la version PDF"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h5.5l3.5 3.5v7.5h-9z"/><path d="M9 2.5V6h3.5"/><path d="M5.5 10.5h5"/></svg><span class="lsr-label">PDF</span></a>
@@ -453,18 +921,18 @@ II</span><span>version 1.0.0</span><span id="doc-stats"></span><span id="doc-mod
 id="toc-ce-que-demande-la-fsgt-fsgt">1. / Ce que demande la FSGT
 [FSGT]</a>
 <ul>
-<li><a href="#objectif-manuel-pa20-juillet-2024-p.-6"
-id="toc-objectif-manuel-pa20-juillet-2024-p.-6">1.1 / Objectif (manuel
-PA20, juillet 2024, p. 6)</a></li>
+<li><a href="#objectif-manuel-pa20-juillet-2024-p.page-6"
+id="toc-objectif-manuel-pa20-juillet-2024-p.page-6">1.1 / Objectif
+(manuel PA20, juillet 2024, p. 6)</a></li>
 <li><a href="#thèmes-évalués" id="toc-thèmes-évalués">1.2 / Thèmes
 évalués</a></li>
 <li><a href="#prérequis" id="toc-prérequis">1.3 / Prérequis</a></li>
 <li><a href="#conditions-de-réalisation"
 id="toc-conditions-de-réalisation">1.4 / Conditions de
 réalisation</a></li>
-<li><a href="#dans-le-manuel-pe40-septembre-2022"
-id="toc-dans-le-manuel-pe40-septembre-2022">1.5 / Dans le manuel PE40
-(septembre 2022)</a></li>
+<li><a href="#dans-le-manuel-pe40pe40-septembre-2022"
+id="toc-dans-le-manuel-pe40pe40-septembre-2022">1.5 / Dans le manuel
+PE40 (septembre 2022)</a></li>
 <li><a href="#dans-le-manuel-pa20-de-2012-version-8"
 id="toc-dans-le-manuel-pa20-de-2012-version-8">1.6 / Dans le manuel PA20
 de 2012 (version 8)</a></li>
@@ -510,6 +978,9 @@ tester</a></li>
             <ol>
               <li><a href="../niveau2/00-niveau2-fsgt-competences-chronologie.html">compétences
 à acquérir - <strong>Niveau 2 (PA20) FSGT</strong></a></li>
+              <li><a href="../niveau2/00b-certification-pa20-competences-par-module-niveau2-fsgt.html">certification
+PA20 (Open Water) - <strong>Les compétences, module par
+module</strong></a></li>
               <li><a href="../niveau2/01-equipement-a-connaitre-niveau2-fsgt.html">compétence
 01 du niveau II FSGT - <strong>Connaître l’équipement</strong></a></li>
               <li><a href="../niveau2/02-se-mettre-a-leau-et-sortir-niveau2-fsgt.html">compétence
@@ -595,7 +1066,7 @@ fonds</strong></a></li>
           </details>
         </div>
       </nav>
-      <script>/* Info-bulle = titre complet, en texte brut (les titres peuvent contenir du gras) */document.querySelectorAll('#lib ol a').forEach(function(a){a.title=a.textContent.replace(/\s+/g," ").trim();});</script>
+      <script>/* Info-bulle = titre complet, en texte brut ; puis « 05 » a la place de « compétence 05 du niveau… - » (design.html) */document.querySelectorAll('#lib ol a').forEach(function(a){a.title=a.textContent.replace(/\s+/g," ").trim();var t=a.firstChild,m;if(!t||t.nodeType!==3||!a.querySelector('strong'))return;m=/\d+[a-z]?/.exec(/^\s*(comp|th)/i.test(t.data)?t.data:'');var s=document.createElement('span');s.className='doc-pre';s.setAttribute('data-n',m?m[0]:'');a.replaceChild(s,t);s.appendChild(t);var r=document.createElement('span');while(s.nextSibling)r.appendChild(s.nextSibling);a.appendChild(r);});</script>
     </aside>
     <div class="lsr-scrim" id="scrim"></div>
     <button class="lsr-resizer" id="resizer" role="separator" aria-orientation="vertical" aria-label="Largeur du volet" aria-valuemin="200" aria-valuemax="560" aria-valuenow="296" title="Glisser pour ajuster la largeur du volet (double-clic : réinitialiser)"></button>
@@ -615,23 +1086,23 @@ prend l’air d’un autre. Le <strong>donneur</strong> est celui qui lui
 fournit cet air, avec sa source d’air de secours, en général son
 <strong>octopus</strong> (un second détendeur branché sur sa
 bouteille).</p>
-<h3 id="objectif-manuel-pa20-juillet-2024-p.-6">1.1 / Objectif (manuel
-PA20, juillet 2024, p. 6)</h3>
+<h3 id="objectif-manuel-pa20-juillet-2024-p.page-6">1.1 / Objectif
+(manuel PA20, juillet 2024, p.<a href="#fn1" class="footnote-ref"
+id="fnref1" role="doc-noteref"><sup>1</sup></a> 6)</h3>
 <p>Gérer une situation critique causée par une <strong>panne
 d’air</strong>, en évitant une <strong>remontée incontrôlée</strong>, et
 donc une surpression pulmonaire.</p>
-<p>↪ <em><span class="comment"
-data-comment-text="Du latin « confer » : se reporter à"
-title="Du latin « confer » : se reporter à">Cf.</span> Commission Formation – <span class="comment"
-data-comment-text="Commission fédérale d&#39;activité : à la FSGT, le collectif qui organise une activité, ici la plongée"
-title="Commission fédérale d&#39;activité : à la FSGT, le collectif qui organise une activité, ici la plongée">CFA</span> Plongée <span class="citation"
+<p>↪ <em>Cf.<a href="#fn2" class="footnote-ref" id="fnref2"
+role="doc-noteref"><sup>2</sup></a> Commission Formation – CFA<a
+href="#fn3" class="footnote-ref" id="fnref3"
+role="doc-noteref"><sup>3</sup></a> Plongée <span class="citation"
 data-cites="PA20">[<a
 href="https://plongee-fsgt.org/wp-content/uploads/2026/03/MdM-OW_PA-20-2024-07.pdf"
 data-ref="ref-PA20" target="_blank" rel="noopener"><span
-class="cite-key">@PA20</span></a>]</span></em> ↪ <em>Cf. <span class="comment"
-data-comment-text="Fédération sportive et gymnique du travail"
-title="Fédération sportive et gymnique du travail">FSGT</span> <span
-class="citation" data-cites="ManuelsLivrets">[<a
+class="cite-key">@PA20</span></a>]</span></em> ↪ <em>Cf. FSGT<a
+href="#fn4" class="footnote-ref" id="fnref4"
+role="doc-noteref"><sup>4</sup></a> <span class="citation"
+data-cites="ManuelsLivrets">[<a
 href="https://plongee-fsgt.org/manuels-et-livrets/"
 data-ref="ref-ManuelsLivrets"><span
 class="cite-key">@ManuelsLivrets</span></a>]</span></em></p>
@@ -643,20 +1114,19 @@ class="cite-key">@ManuelsLivrets</span></a>]</span></em></p>
 </ol>
 <h3 id="prérequis">1.3 / Prérequis</h3>
 <ul>
-<li>Le lâcher et reprise d’embout (<span class="comment"
-data-comment-text="Lâcher et reprendre l&#39;embout"
-title="Lâcher et reprendre l&#39;embout">LRE</span>, compétence 5).</li>
+<li>Le lâcher et reprise d’embout (LRE<a href="#fn5"
+class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>,
+compétence 5).</li>
 <li>L’apnée.</li>
-<li>Le réflexe expiratoire (<span class="comment"
-data-comment-text="Remonter en expirant, embout en bouche"
-title="Remonter en expirant, embout en bouche">REEB</span>, compétence 6).</li>
+<li>Le réflexe expiratoire (REEB<a href="#fn6" class="footnote-ref"
+id="fnref6" role="doc-noteref"><sup>6</sup></a>, compétence 6).</li>
 <li>Le déplacement et l’équilibre en immersion.</li>
 </ul>
 <h3 id="conditions-de-réalisation">1.4 / Conditions de réalisation</h3>
 <ul>
-<li>En <span class="comment"
-data-comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"
-title="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde">EAR</span>, sur un fond de <strong>6 m maximum</strong>.</li>
+<li>En EAR<a href="#fn7" class="footnote-ref" id="fnref7"
+role="doc-noteref"><sup>7</sup></a>, sur un fond de <strong>6 m
+maximum</strong>.</li>
 <li>La prise du détendeur de secours se fait <strong>après une apnée
 dynamique de quelques mètres</strong>.</li>
 <li><strong>Déplacements horizontaux uniquement.</strong></li>
@@ -664,16 +1134,14 @@ dynamique de quelques mètres</strong>.</li>
 main</strong> pendant tout l’exercice.</li>
 </ul>
 <p>Comme toutes les compétences de l’EAR, elle doit être acquise en EAR
-avant d’être mise en œuvre en espace aquatique ouvert (<span class="comment"
-data-comment-text="Espace aquatique ouvert : mer, lac, carrière, c&#39;est-à-dire le milieu naturel"
-title="Espace aquatique ouvert : mer, lac, carrière, c&#39;est-à-dire le milieu naturel">EAO</span>). Elle n’a
-pas de version « b » dans le module Évolution du <span class="comment"
-data-comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"
-title="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface">PA20</span>.</p>
-<h3 id="dans-le-manuel-pe40-septembre-2022">1.5 / Dans le manuel <span class="comment"
-data-comment-text="Plongeur encadré à 40 m : plonge jusqu&#39;à 40 m sous la direction d&#39;un guide de palanquée"
-title="Plongeur encadré à 40 m : plonge jusqu&#39;à 40 m sous la direction d&#39;un guide de palanquée">PE40</span>
-(septembre 2022)</h3>
+avant d’être mise en œuvre en espace aquatique ouvert (EAO<a href="#fn8"
+class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>).
+Elle n’a pas de version « b » dans le module Évolution du PA20<a
+href="#fn9" class="footnote-ref" id="fnref9"
+role="doc-noteref"><sup>9</sup></a>.</p>
+<h3 id="dans-le-manuel-pe40pe40-septembre-2022">1.5 / Dans le manuel
+PE40<a href="#fn10" class="footnote-ref" id="fnref10"
+role="doc-noteref"><sup>10</sup></a> (septembre 2022)</h3>
 <p>La compétence 8b, « Utiliser une source d’air de secours, comme
 receveur », reprend l’exercice <strong>dans la zone des 35 m, sans prise
 de profondeur</strong>.</p>
@@ -788,10 +1256,16 @@ style="width: 95%; margin-left: auto; margin-right: auto">
 </table>
 <p>Le tableau est un repère général : le manuel ne décrit pas les
 gestes.</p>
+<figure>
+<img src="../resources/images/les-etapes-du-receveur.svg"
+style="width:85.0%" data-fig-align="center"
+alt="Les étapes du receveur : alerter, rejoindre le donneur en apnée, respirer sur son octopus, se tenir, évoluer jusqu’au moniteur" />
+<figcaption aria-hidden="true">Les étapes du receveur : alerter,
+rejoindre le donneur en apnée, respirer sur son octopus, se tenir,
+évoluer jusqu’au moniteur</figcaption>
+</figure>
 <h2 id="repères-généraux">3. / Repères généraux</h2>
-<p>Cette section n’est pas tirée des manuels <span class="comment"
-data-comment-text="Fédération sportive et gymnique du travail"
-title="Fédération sportive et gymnique du travail">FSGT</span>. Ce sont des repères
+<p>Cette section n’est pas tirée des manuels FSGT. Ce sont des repères
 courants en plongée, à vérifier avec ton instructeur.</p>
 <h3 id="pourquoi-cet-exercice">3.1 / Pourquoi cet exercice</h3>
 <ul>
@@ -810,16 +1284,30 @@ eux-mêmes l’octopus : le briefing doit le dire.</li>
 <li>Surveille ton manomètre pendant la plongée : la plupart des pannes
 d’air se préviennent.</li>
 </ul>
+<figure>
+<img src="../resources/images/reperer-l-octopus.svg" style="width:85.0%"
+data-fig-align="center"
+alt="Avant la plongée : repérer l’octopus de chacun, savoir ce que l’équipier donnera, surveiller son manomètre" />
+<figcaption aria-hidden="true">Avant la plongée : repérer l’octopus de
+chacun, savoir ce que l’équipier donnera, surveiller son
+manomètre</figcaption>
+</figure>
 <h3 id="pendant-lapnée">3.3 / Pendant l’apnée</h3>
 <ul>
-<li>Souffle un mince filet de bulles, comme au <span class="comment"
-data-comment-text="Remonter en expirant, embout en bouche"
-title="Remonter en expirant, embout en bouche">REEB</span> : ne bloque pas ta
+<li>Souffle un mince filet de bulles, comme au REEB : ne bloque pas ta
 respiration.</li>
 <li>Va droit vers le donneur, à l’horizontale, sans remonter.</li>
 <li>Garde ton détendeur en main : si le donneur n’est pas prêt, tu peux
 le remettre en bouche (en exercice).</li>
 </ul>
+<figure>
+<img src="../resources/images/apnee-jusqu-au-donneur.svg"
+style="width:85.0%" data-fig-align="center"
+alt="Pendant l’apnée : souffler un mince filet de bulles, aller droit vers le donneur, garder son détendeur en main" />
+<figcaption aria-hidden="true">Pendant l’apnée : souffler un mince filet
+de bulles, aller droit vers le donneur, garder son détendeur en
+main</figcaption>
+</figure>
 <h3 id="sur-loctopus">3.4 / Sur l’octopus</h3>
 <ul>
 <li>Laisse le donneur te présenter l’octopus, ou prends-le là où il est
@@ -828,9 +1316,17 @@ rangé, selon la consigne du briefing.</li>
 de surpression.</li>
 <li>Respire <strong>lentement et profondément</strong> : le stress fait
 accélérer la respiration.</li>
-<li>Tiens-toi au donneur et laisse-le guider. Réponds à ses signes OK
-?</li>
+<li>Tiens-toi au donneur et laisse-le guider. Réponds à ses signes OK<a
+href="#fn11" class="footnote-ref" id="fnref11"
+role="doc-noteref"><sup>11</sup></a> ?</li>
 </ul>
+<figure>
+<img src="../resources/images/respirer-sur-l-octopus.svg"
+style="width:85.0%" data-fig-align="center"
+alt="Sur l’octopus : le prendre, le purger avant d’inspirer, respirer lentement, se tenir au donneur" />
+<figcaption aria-hidden="true">Sur l’octopus : le prendre, le purger
+avant d’inspirer, respirer lentement, se tenir au donneur</figcaption>
+</figure>
 <h3 id="erreurs-fréquentes">3.5 / Erreurs fréquentes</h3>
 <ul>
 <li>Attendre la dernière bouffée pour signaler la panne d’air.</li>
@@ -844,9 +1340,7 @@ horizontal.</li>
 <h3 id="lien-avec-les-autres-compétences">3.6 / Lien avec les autres
 compétences</h3>
 <ul>
-<li><strong><span class="comment"
-data-comment-text="Lâcher et reprendre l&#39;embout"
-title="Lâcher et reprendre l&#39;embout">LRE</span> (compétence 5)</strong> et <strong>REEB (compétence
+<li><strong>LRE (compétence 5)</strong> et <strong>REEB (compétence
 6)</strong> : l’expiration quand l’embout est hors de la bouche.</li>
 <li><strong>Signes (compétence 10a)</strong> : le signe panne d’air et
 les signes OK pendant le déplacement.</li>
@@ -915,6 +1409,41 @@ target="_blank"
 rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CERTIFICATION-PLONGEUR-NIVEAU-2.pdf</a></div>
 </div>
 </div>
+<section id="footnotes" class="footnotes footnotes-end-of-document"
+role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>Page.<a href="#fnref1" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Du latin « confer » : se reporter à.<a href="#fnref2"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Commission fédérale d’activité : à la FSGT, le collectif
+qui organise une activité, ici la plongée.<a href="#fnref3"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Fédération sportive et gymnique du travail.<a
+href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Lâcher et reprendre l’embout.<a href="#fnref5"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Remonter en expirant, embout en bouche.<a href="#fnref6"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Espace aquatique restreint : piscine, fosse ou eau calme
+et peu profonde.<a href="#fnref7" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Espace aquatique ouvert : mer, lac, carrière,
+c’est-à-dire le milieu naturel.<a href="#fnref8" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Plongeur autonome à 20 m : plonge sans encadrant, sur
+des sites connus, sans palier de décompression obligatoire et avec
+assistance de surface.<a href="#fnref9" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>Plongeur encadré à 40 m : plonge jusqu’à 40 m sous la
+direction d’un guide de palanquée.<a href="#fnref10"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>« Tout va bien » ou « d’accord ». Sous l’eau, le signe
+se fait en joignant le pouce et l’index.<a href="#fnref11"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
           </article>
         </div>
       </div>
@@ -1931,12 +2460,13 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
     if (m) t.textContent = 'mis à jour le ' + m[3] + '/' + m[2] + '/' + m[1] + (m[4] ? ' à ' + m[4] + ':' + m[5] : '');
   })();
   buildToc(); buildLib();
-  applyToc(); applyTheme(); syncPanel(); applyTab();
+  applyToc(); applyTheme(); syncPanel();
   app.dataset.sidebar = narrowMQ.matches ? 'closed' : 'open';
   q1('#btn-toc').setAttribute('aria-pressed', String(!narrowMQ.matches));
   var sq = null; try { sq = new URLSearchParams(location.search).get('sq'); } catch (e) {}
   var target = hashTarget(), saved = parseFloat(store(POS_KEY));
   relayout(target || sq ? 0 : (isNaN(saved) ? 0 : saved));
+  applyTab();
   if (target) goTo(target, true);
   if (sq) { q1('#q').value = sq; setSearch(true, 'doc'); }
   window.addEventListener('load', function () {
@@ -1949,6 +2479,180 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
 })();
 </script>
 <!--
+  nouveautes.html : fenetre des nouveautes, ouverte par un clic sur le numero
+  de version, dans l'en-tete de TOUTES les pages.
+
+  Les deux gabarits l'incluent par la ligne  $nouveautes()$ . Le texte vient
+  de conf/nouveautes.yaml : lu par conf/filtre.lua pour les fiches, et par
+  --metadata-file=conf/nouveautes.yaml  pour la page d'accueil. Une version
+  sans date n'est pas publiee : elle n'est pas affichee.
+  Le signe dollar est reserve a Pandoc : l'ecrire en double.
+-->
+<style>
+.nvt-ouvrir{line-height:inherit;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px;cursor:pointer}
+.nvt-ouvrir:hover{color:var(--accent-ink)}
+:is(.nvt-ouvrir,#nouveautes button,#nouveautes summary):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.lsr-toolbar__title .nvt-ouvrir:focus-visible{outline-offset:-2px}
+#nouveautes{box-sizing:border-box;width:680px;max-width:calc(100% - 32px);max-height:calc(100% - 48px);margin:auto;padding:0;overflow:hidden;border:0;border-radius:var(--radius-lg);background:var(--raised);color:var(--ink);box-shadow:var(--shadow-popover)}
+#nouveautes[open]{display:flex;flex-direction:column}
+#nouveautes::backdrop{background:rgba(8,20,22,.45)}
+.nvt-tete{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:18px 18px 14px 28px;border-bottom:1px solid var(--rule)}
+.nvt-tete h2{margin:0;font:650 24px/30px var(--font-title);letter-spacing:-.01em}
+.nvt-corps{flex:1 1 auto;min-height:0;overflow-y:auto;padding:6px 28px 24px}
+.nvt-corps details + details{border-top:1px solid var(--rule)}
+.nvt-corps summary{padding:14px 0;font:650 18px/24px var(--font-title);cursor:pointer}
+.nvt-corps summary span{font:400 14px/20px var(--font-sans);color:var(--ink-muted)}
+.nvt-corps h3{margin:18px 0 8px;font:600 15px/20px var(--font-sans);color:var(--accent-ink)}
+.nvt-corps p,.nvt-corps li{font:400 15px/1.5 var(--font-sans)}
+.nvt-corps p{margin:0}
+.nvt-corps ul{margin:0 0 16px;padding-left:20px}
+.nvt-corps li{margin:0 0 8px}
+@media print{#nouveautes{display:none}}
+</style>
+
+<dialog id="nouveautes" aria-labelledby="nvt-titre">
+  <div class="nvt-tete"><h2 id="nvt-titre">Nouveautés</h2><button class="lsr-iconbtn" id="nvt-fermer" type="button" aria-label="Fermer" title="Fermer (Échap)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+  <div class="nvt-corps">
+    <details data-version="1.1.0">
+      <summary>Version 1.1.0 <span>· 1er janvier 2027</span></summary>
+      <p>Des animations dans toutes les fiches de savoir-faire, un
+nouveau document pour réviser le PA20, une nouvelle présentation du site
+et un compte qui vous suit d’un appareil à l’autre.</p>
+      <h3>Ajouts</h3>
+      <ul>
+        <li>Nouveau document : <strong>Certification PA20, les
+compétences module par module</strong>. Une page par module (Surface,
+EAR, EAO, Théorie, CAFSAN), à imprimer pour réviser et cocher ses
+acquis.</li>
+        <li>Trois animations dans la fiche de la compétence 07
+(poumon-ballast) : le principe, le décollage du fond, et les étapes pour
+s’entraîner.</li>
+        <li>Quatre animations dans les fiches de la compétence 08
+(gilet) : pourquoi le gilet travaille, se stabiliser et purger à la
+remontée (08a), puis le gilet pendant toute la plongée (08b).</li>
+        <li>Quatre animations dans les fiches de la compétence 09
+(vidage de masque) : les quatre temps de l’exercice, respirer sans
+masque et vider son masque (09a), puis vider son masque en évolution
+(09b).</li>
+        <li>Cinq animations dans les fiches de la compétence 10 (signes)
+: les gestes les plus courants, répondre à un signe et signaler un
+problème (10a), puis les signes au fil de la plongée, à la lampe et en
+surface (10b).</li>
+        <li>Quatre animations dans la fiche de la compétence 11
+(récupérer son détendeur) : par le 1er étage, par la cuisse, où est
+passé le détendeur, et que faire si tu ne le trouves pas.</li>
+        <li>Quatre animations dans la fiche de la compétence 12 (source
+d’air de secours, en receveur) : les étapes du receveur, repérer
+l’octopus, l’apnée jusqu’au donneur et respirer sur l’octopus.</li>
+        <li>Quatre animations dans la fiche de la compétence 13 (source
+d’air de secours, en donneur) : les étapes du donneur, préparer son
+octopus, prendre son équipier en charge et le conduire jusqu’au
+moniteur.</li>
+        <li>Quatre animations dans la fiche de la compétence 14
+(remontée à vitesse contrôlée) : la remontée en cinq temps, juger sa
+vitesse sans instrument, gérer l’air pendant la remontée, puis l’arrêt à
+3 m et l’approche de la surface.</li>
+        <li>Quatre animations dans la fiche de la compétence 15
+(assister un plongeur en difficulté) : l’assistance en six temps, réagir
+selon la situation, tenir son équipier et remonter à deux, puis en
+surface avec son équipier.</li>
+        <li>Quatre animations dans la fiche de la compétence 16 (plongée
+autonome) : du briefing au débriefing, préparer sa plongée et son
+briefing, pendant la plongée, puis lancer son parachute de palier.</li>
+        <li>Des réglages d’espacement dans le panneau Réglages : espace
+avant et après les paragraphes, les titres, les listes, les tableaux,
+les images, les blocs de code et les lignes horizontales, et listes
+serrées ou aérées.</li>
+        <li>Un réglage pour afficher ou masquer l’ascenseur de la page
+(la barre de défilement).</li>
+        <li>Vos réglages de lecture et votre avatar sont enregistrés
+avec votre compte : vous les retrouvez en vous connectant sur un autre
+appareil.</li>
+        <li>Un clic sur le numéro de version, en haut de la page,
+affiche les nouveautés de cette version et des précédentes.</li>
+      </ul>
+      <h3>Modifications</h3>
+      <ul>
+        <li>La connexion avec son adresse mail est maintenant
+obligatoire pour lire le corpus. Un code reçu par mail confirme que
+l’adresse est bien la vôtre.</li>
+        <li>Fiche de la compétence 01 (connaître l’équipement) : sept
+animations remplacent les schémas du bloc, du détendeur, du gilet, du
+lestage, du masque, de la combinaison et des instruments. L’animation de
+gréage pas à pas est redessinée dans le même style.</li>
+        <li>Nouvelle présentation du site, sur ordinateur et téléphone :
+accueil repensé, titres plus lisibles, fiches numérotées dans la
+bibliothèque.</li>
+        <li>Les sigles et abréviations sont expliqués par des notes de
+bas de page, dans tous les documents et sur la page d’accueil. Elles
+remplacent les mots soulignés en pointillés et s’affichent aussi au
+survol du numéro.</li>
+        <li>De nouvelles explications s’ajoutent, par exemple OK, bar,
+PI, PLS, RCP et BAVU.</li>
+        <li>Les réglages s’ouvrent dans une grande fenêtre, rangés en
+quatre rubriques : Affichage, Texte, Espacements et Volet.</li>
+      </ul>
+      <h3>Corrections</h3>
+      <ul>
+        <li>Tous les documents ont maintenant leur PDF, à jour avec le
+texte en ligne. Il manquait celui de plusieurs fiches.</li>
+      </ul>
+    </details>
+    <details data-version="1.0.0">
+      <summary>Version 1.0.0 <span>· 29 décembre 2026</span></summary>
+      <p>Première version en ligne du corpus, consacrée à la préparation
+du PA20 (niveau 2 FSGT).</p>
+      <h3>Ajouts</h3>
+      <ul>
+        <li>29 documents : le parcours complet du niveau 2 FSGT, puis
+une fiche par compétence et par thème de théorie.</li>
+        <li>Une page d’accueil avec une recherche sur toute la
+bibliothèque.</li>
+        <li>Un bouton « Plein écran » sur la page d’accueil, comme dans
+les fiches (touche F).</li>
+        <li>Une connexion avec son adresse mail, demandée à la première
+visite puis mémorisée par le navigateur. Recevoir des mails au sujet du
+corpus reste facultatif.</li>
+        <li>Un avatar à personnaliser (dessin, couleur ou photo), en
+haut à droite une fois connecté.</li>
+        <li>Dans toutes les fiches et sur la page d’accueil, les sigles
+soulignés en pointillés affichent leur signification au survol ou au
+toucher.</li>
+        <li>Deux animations dans la fiche de la compétence 05 (lâcher et
+reprendre l’embout) : le déroulé de l’exercice, et les étapes pour
+s’entraîner.</li>
+        <li>Quatre animations dans la fiche de la compétence 06
+(remonter en expirant) : pourquoi il faut expirer en remontant, pourquoi
+l’embout reste en bouche, pourquoi le gilet est vide, et le déroulé de
+l’exercice.</li>
+      </ul>
+      <h3>Modifications</h3>
+      <ul>
+        <li>Le plein écran reste actif quand on passe d’un document à
+l’autre, jusqu’à ce qu’on reclique sur le bouton.</li>
+      </ul>
+    </details>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var fen = document.getElementById('nouveautes'), corps = fen.querySelector('.nvt-corps');
+  var versions = [].slice.call(fen.querySelectorAll('details'));
+  [].forEach.call(document.querySelectorAll('.nvt-ouvrir'), function (b) {
+    b.addEventListener('click', function () {
+      /* La version du site est depliee, les precedentes restent repliees. */
+      var ici = versions.filter(function (d) { return d.dataset.version === b.dataset.version; })[0] || versions[0];
+      versions.forEach(function (d) { d.open = d === ici; });
+      fen.showModal(); corps.scrollTop = 0;
+    });
+  });
+  document.getElementById('nvt-fermer').addEventListener('click', function () { fen.close(); });
+  fen.addEventListener('click', function (e) { if (e.target === fen) fen.close(); });
+  /* Les raccourcis de la page (S, R, F, fleches...) ne jouent pas derriere la fenetre. */
+  fen.addEventListener('keydown', function (e) { e.stopPropagation(); });
+})();
+</script><!--
   compte.html : connexion du lecteur (par son mail) et avatar.
 
   Morceau de gabarit commun a TOUTES les pages. Les deux gabarits
@@ -1958,15 +2662,22 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
   On le modifie donc ici, une seule fois. Le signe dollar est reserve a
   Pandoc : l'ecrire en double.
 
-  - Sans compte garde dans ce navigateur, la page demande de se connecter :
-    c'est le cas a la premiere visite. Ensuite, plus rien n'est demande, sauf
-    apres « Se deconnecter » ou si le navigateur a efface ses donnees.
-  - Le mail part vers le service /api/lecteurs (conf/serveur.py), qui le
-    garde en base avec la date et l'heure de creation. Si le service ne
-    repond pas, le lecteur peut quand meme continuer sa lecture.
-  - L'avatar reste dans le navigateur. Le mail n'etant pas verifie, il ne
-    prouve pas l'identite du lecteur : le service ne renvoie donc rien.
-  - Ce n'est pas une protection : les pages restent des fichiers publics.
+  - La connexion est obligatoire : sans compte garde dans ce navigateur, la
+    page la demande et ne se lit pas. Ensuite, plus rien n'est demande, sauf
+    apres « Se deconnecter » ou si le navigateur a efface ses donnees. Un
+    lecteur deja connecte continue de lire meme si le service est en panne.
+    Page ouverte comme un simple fichier (sans serveur) : rien n'est demande.
+  - L'adresse est verifiee : le service y envoie un code, a saisir ici. Le
+    navigateur recoit alors un jeton, dans un cookie que les pages ne lisent
+    pas ; sans lui, le service ne rend ni ne modifie rien.
+  - Le service /api/lecteurs (conf/serveur.py) garde un fichier JSON par
+    lecteur : mail, date et heure de creation, accord pour les mails, avatar
+    et reglages.
+  - Les reglages restent lus et ecrits dans le navigateur par les pages ; ce
+    bloc les copie sur le serveur peu apres chaque changement, et les reprend
+    a la connexion sur un autre appareil. Un nouveau reglage memorise sous une
+    autre cle est a ajouter a REGLAGES, et a reglages_valides de serveur.py.
+  - Ce n'est pas une protection du contenu : les pages restent des fichiers publics.
 -->
 <style>
 .cpt-avatar{display:inline-flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box;width:28px;height:28px;border-radius:50%;background-color:var(--accent);background-size:cover;background-position:center;color:#fff;font:600 13px/1 var(--font-sans);text-transform:uppercase;user-select:none}
@@ -1979,7 +2690,10 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
 .cpt .cpt-id{display:flex;align-items:center;gap:var(--space-3);min-width:0}
 .cpt .cpt-id strong{min-width:0;overflow-wrap:anywhere;font:600 14px/1.35 var(--font-sans);color:var(--ink)}
 .cpt :is(form,#cpt-profil){display:grid;gap:var(--space-4);margin:0}
-.cpt input[type="email"]{box-sizing:border-box;width:100%;height:40px;padding:0 var(--space-3);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:400 16px/1.2 var(--font-sans)}
+.cpt .cpt-etape{display:grid;gap:var(--space-4)}
+.cpt .cpt-suite{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-2)}
+.cpt #cpt-code{font-size:22px;letter-spacing:.3em;font-variant-numeric:tabular-nums}
+.cpt :is(#cpt-mail,#cpt-code){box-sizing:border-box;width:100%;height:40px;padding:0 var(--space-3);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:400 16px/1.2 var(--font-sans)}
 .cpt .cpt-accord{display:flex;align-items:flex-start;gap:var(--space-2);font:400 14px/1.4 var(--font-sans);color:var(--ink);cursor:pointer}
 .cpt .cpt-accord input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:var(--accent)}
 .cpt .cpt-valider{justify-content:center;height:40px;border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
@@ -2016,7 +2730,7 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
       <label class="cpt-accord"><input id="cpt-mails" type="checkbox"><span>Recevoir des mails au sujet du corpus de plongée</span></label>
       <p class="cpt-erreur" id="cpt-erreur2" role="alert" hidden></p>
       <div class="lsr-panel__foot"><button class="lsr-btn" id="cpt-sortir" type="button">Se déconnecter</button><button class="lsr-btn" id="cpt-supprimer" type="button">Supprimer mon compte</button></div>
-      <p>L'avatar reste dans ce navigateur : se déconnecter l'efface, mais votre compte est conservé.</p>
+      <p>Vos réglages et votre avatar vous suivent sur vos autres appareils. Se déconnecter les efface de ce navigateur, pas de votre compte.</p>
     </div>
   </section>
 </div>
@@ -2024,14 +2738,19 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
 <dialog class="cpt" id="cpt-porte" aria-labelledby="cpt-bienvenue">
   <div class="lsr-panel">
     <h2 id="cpt-bienvenue">Bienvenue</h2>
-    <p>Pour votre première visite, indiquez votre adresse mail. Ce navigateur s'en souviendra ensuite.</p>
+    <p id="cpt-intro"></p>
     <form id="cpt-form" novalidate>
-      <div class="lsr-field"><label for="cpt-mail">Votre adresse mail</label><input id="cpt-mail" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="cpt-erreur"></div>
-      <label class="cpt-accord"><input id="cpt-accord" type="checkbox"><span>J'accepte de recevoir des mails au sujet du corpus de plongée (facultatif).</span></label>
+      <div class="cpt-etape" id="cpt-etape1">
+        <div class="lsr-field"><label for="cpt-mail">Votre adresse mail</label><input id="cpt-mail" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="cpt-erreur"></div>
+        <label class="cpt-accord"><input id="cpt-accord" type="checkbox"><span>J'accepte de recevoir des mails au sujet du corpus de plongée (facultatif).</span></label>
+      </div>
+      <div class="cpt-etape" id="cpt-etape2" hidden>
+        <div class="lsr-field"><label for="cpt-code">Code à 6 chiffres</label><input id="cpt-code" type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="12" aria-describedby="cpt-erreur"></div>
+      </div>
       <p class="cpt-erreur" id="cpt-erreur" role="alert" hidden></p>
-      <button class="lsr-btn cpt-valider" id="cpt-valider" type="submit">Se connecter</button>
-      <button class="lsr-btn" id="cpt-passer" type="button" style="justify-content:center" hidden>Continuer sans me connecter</button>
-      <p>Votre adresse est enregistrée avec la date et l'heure de création du compte. Nous ne vous écrirons que si vous cochez la case. Vous pourrez changer d'avis ou supprimer votre compte à tout moment.</p>
+      <button class="lsr-btn cpt-valider" id="cpt-valider" type="submit">Recevoir un code</button>
+      <div class="cpt-suite" id="cpt-suite" hidden><button class="lsr-btn" id="cpt-renvoyer" type="button">Renvoyer un code</button><button class="lsr-btn" id="cpt-changer" type="button">Changer d'adresse</button></div>
+      <p id="cpt-note">Le site enregistre votre adresse, la date et l'heure de création du compte, votre avatar et vos réglages de lecture. Nous ne vous écrirons que si vous cochez la case. Vous pourrez changer d'avis ou supprimer votre compte à tout moment.</p>
     </form>
   </div>
 </dialog>
@@ -2039,18 +2758,23 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
 <script>
 (function () {
   'use strict';
-  var CLE = 'liseuse:v2:compte', PASSE = 'liseuse:v2:sans-compte', API = '/api/lecteurs';
+  var CLE = 'liseuse:v2:compte', VU = 'liseuse:v2:synchro', ATTENTE = 'liseuse:v2:code', API = '/api/lecteurs';
   var DESSINS = [['', 'Initiale'], ['🐠', 'Poisson'], ['🐢', 'Tortue'], ['🐙', 'Poulpe'], ['🐬', 'Dauphin'], ['🦈', 'Requin'],
     ['🐳', 'Baleine'], ['🦀', 'Crabe'], ['🐡', 'Poisson-globe'], ['🐚', 'Coquillage'], ['🤿', 'Masque et tuba'], ['⚓', 'Ancre']];
   var COULEURS = [['#0b6466', 'Turquoise'], ['#1f5fa8', 'Bleu'], ['#5b4a9e', 'Violet'], ['#a8231b', 'Rouge'], ['#a14f00', 'Orange'], ['#2e6b30', 'Vert']];
+  /* Reglages des pages : nom sur le serveur, cle dans le navigateur, et s'ils y sont en JSON. */
+  var REGLAGES = [['settings', 'liseuse:v1:settings', true], ['espacements', 'liseuse:v1:espacements', true], ['ascenseur', 'liseuse:v1:ascenseur', false]];
+  var EXIGE = /^https?:$/.test(location.protocol) && !/\.localhost$/.test(location.hostname);
   function el(id) { return document.getElementById(id); }
   var app = el('app'), panneau = el('compte'), porte = el('cpt-porte'), groupe = app && app.querySelector('.lsr-toolbar__group');
   if (!groupe) return;
   app.appendChild(panneau);
   try { localStorage.removeItem('liseuse:v1:compte'); } catch (e) {} /* ancienne version, sans base */
 
-  /* ---------- Etat : { mail, mails, dessin, couleur, photo } ou null ---------- */
-  function lire() {
+  /* ---------- Etat : { confirme, mail, mails, dessin, couleur, photo, envoye, version } ou null ----------
+     confirme : adresse verifiee dans ce navigateur, sinon il faut se connecter ;
+     envoye : empreinte de ce que le serveur a deja ; version : celle qu'il a donnee. */
+  function souvenir() {
     var c; try { c = JSON.parse(localStorage.getItem(CLE)); } catch (e) {}
     if (!c || typeof c.mail !== 'string' || !c.mail) return null;
     if (!DESSINS.some(function (d) { return d[0] === c.dessin; })) c.dessin = '';
@@ -2058,14 +2782,14 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
     if (!/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(c.photo || '')) c.photo = '';
     return c;
   }
+  function lire() { var c = souvenir(); return c && c.confirme ? c : null; }
   function ecrire(c) {
     try {
       if (c) localStorage.setItem(CLE, JSON.stringify(c)); else localStorage.removeItem(CLE);
       return true;
     } catch (e) { return false; }
   }
-  var compte = lire(), passe = false;
-  try { passe = sessionStorage.getItem(PASSE) === '1'; } catch (e) {}
+  var compte = lire();
 
   var bouton = document.createElement('button');
   bouton.type = 'button'; bouton.id = 'btn-compte'; bouton.className = 'lsr-iconbtn';
@@ -2104,7 +2828,7 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
     bouton.title = compte ? 'Mon compte (' + compte.mail + ')' : 'Se connecter';
     bouton.setAttribute('aria-label', compte ? 'Mon compte, modifier l\'avatar' : 'Se connecter');
     /* app.inert : un document en plein ecran recouvre cette page, c'est lui qui demande. */
-    ouvrirPorte(!compte && !passe && !app.inert);
+    ouvrirPorte(EXIGE && !compte && !app.inert);
     if (!compte) { ouvrir(false); return; }
     peindre(el('cpt-apercu'), compte);
     el('cpt-adresse').textContent = compte.mail;
@@ -2123,7 +2847,7 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
     var c = lire(); if (!c) { compte = null; afficher(); return; }
     Object.keys(m).forEach(function (k) { c[k] = m[k]; });
     if (!ecrire(c)) { erreur('cpt-erreur2', 'Votre navigateur n\'a pas pu enregistrer ce changement.'); return; }
-    erreur('cpt-erreur2'); compte = c; afficher();
+    erreur('cpt-erreur2'); compte = c; afficher(); surveiller();
   }
 
   /* ---------- Ouverture et fermeture du panneau ---------- */
@@ -2136,18 +2860,14 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
   function ouvrirPorte(oui) {
     if (oui === porte.open) return;
     if (!oui) { porte.close(); return; }
-    erreur('cpt-erreur'); el('cpt-passer').hidden = true;
-    porte.showModal(); el('cpt-mail').focus();
+    erreur('cpt-erreur');
+    porte.showModal(); montrerEtape();
   }
   /* Echap ne dispense pas de se connecter ; certains navigateurs ferment
      quand meme la fenetre a la seconde pression, on la rouvre alors. */
   porte.addEventListener('cancel', function (e) { e.preventDefault(); });
-  porte.addEventListener('close', function () { if (!compte && !passe && !app.inert) ouvrirPorte(true); });
+  porte.addEventListener('close', function () { if (EXIGE && !compte && !app.inert) ouvrirPorte(true); });
   porte.addEventListener('keydown', function (e) { e.stopPropagation(); });
-  el('cpt-passer').addEventListener('click', function () {
-    passe = true; try { sessionStorage.setItem(PASSE, '1'); } catch (e) {}
-    ouvrirPorte(false);
-  });
   bouton.addEventListener('click', function () { if (compte) ouvrir(panneau.hidden); else ouvrirPorte(true); });
   el('cpt-fermer').addEventListener('click', function () { ouvrir(false); bouton.focus(); });
   ['pointerdown', 'focusin'].forEach(function (ev) {
@@ -2162,58 +2882,192 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
   }, true);
   panneau.addEventListener('keydown', function (e) { e.stopPropagation(); });
 
-  /* ---------- Service d'enregistrement ----------
-     demande : { accord: true ou false } cree le compte ou change l'accord,
-     { supprimer: true } l'efface. */
-  function envoyer(mail, demande) {
+  /* ---------- Service des comptes (voir conf/serveur.py) ---------- */
+  function envoyer(mail, demande, fin) {
+    var arret = new AbortController(), t = setTimeout(function () { arret.abort(); }, 30000);
     demande.mail = mail;
-    var arret = new AbortController(), t = setTimeout(function () { arret.abort(); }, 10000);
     return fetch(API, {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: arret.signal,
-      body: JSON.stringify(demande)
+      keepalive: !!fin, body: JSON.stringify(demande)
     }).then(function (r) {
-      clearTimeout(t);
-      if (r.status !== 204) throw new Error(r.status === 400 ? 'adresse' : 'service');
-    }, function () { clearTimeout(t); throw new Error('service'); });
-  }
-  function texteErreur(e) {
-    return e.message === 'adresse' ? 'Cette adresse mail n\'est pas valide.'
-      : 'Le service de connexion ne répond pas. Rien n\'a été enregistré, réessayez plus tard.';
+      if (r.status === 204) return null;
+      if (r.status !== 200) throw new Error({ 400: 'adresse', 401: 'inconnu', 422: 'code', 429: 'trop', 502: 'mail' }[r.status] || 'service');
+      return r.json();
+    }).finally(function () { clearTimeout(t); });
   }
 
+  /* ---------- Reglages et avatar : copie sur le serveur ---------- */
+  function brut(cle) { try { return localStorage.getItem(cle); } catch (e) { return null; } }
+  function bruts() { return JSON.stringify(REGLAGES.map(function (g) { return brut(g[1]); })); }
+  function photographier(c) {
+    var t = bruts() + c.dessin + c.couleur + c.photo, h = 5381;
+    for (var i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0;
+    return t.length + '-' + h;
+  }
+  function objet(v) { return v && typeof v === 'object' && !Array.isArray(v) ? v : null; }
+  function reglages() {
+    var o = {};
+    REGLAGES.forEach(function (g) {
+      var v = brut(g[1]);
+      if (g[2]) { try { v = objet(JSON.parse(v)); } catch (e) { v = null; } } else v = v || null;
+      o[g[0]] = v;
+    });
+    return o;
+  }
+  /* Rend vrai si la page doit etre rechargee pour appliquer les reglages recus. */
+  function recevoir(c, d) {
+    var avant = bruts();
+    c.mails = !!d.accord;
+    if (d.avatar) { c.dessin = d.avatar.dessin; c.couleur = d.avatar.couleur; if (typeof d.avatar.photo === 'string') c.photo = d.avatar.photo; }
+    if (d.reglages) REGLAGES.forEach(function (g) {
+      var v = d.reglages[g[0]];
+      try { if (v) localStorage.setItem(g[1], g[2] ? JSON.stringify(v) : v); else localStorage.removeItem(g[1]); } catch (e) {}
+    });
+    c.version = d.version;
+    if (d.version) c.envoye = photographier(c); /* sinon le serveur n'a encore rien : il reste a lui envoyer */
+    return ecrire(c) && bruts() !== avant;
+  }
+  var enCours = false, minuterie;
+  function copier(fin) {
+    clearTimeout(minuterie);
+    var c = lire(); if (!c || !EXIGE || (enCours && !fin)) return Promise.resolve();
+    var vue = photographier(c); if (vue === c.envoye) return Promise.resolve();
+    enCours = true;
+    return envoyer(c.mail, { action: 'changer', avatar: { dessin: c.dessin, couleur: c.couleur, photo: c.photo }, reglages: reglages() }, fin).then(function (d) {
+      var n = lire(); if (!n || n.mail !== c.mail) return;
+      n.envoye = vue; n.version = d.version; if (ecrire(n)) compte = n;
+      enCours = false; if (photographier(n) !== vue) surveiller();
+    }).catch(function (x) { if (x.message === 'inconnu') perdu(); /* sinon : nouvel essai au prochain changement ou a la prochaine page */ })
+      .finally(function () { enCours = false; });
+  }
+  function surveiller() { clearTimeout(minuterie); minuterie = setTimeout(copier, 1200); }
+  /* Les pages enregistrent leurs reglages elles-memes : apres chaque geste, on
+     regarde si quelque chose a change. */
+  ['click', 'input', 'change', 'keyup', 'pointerup'].forEach(function (ev) { document.addEventListener(ev, surveiller, true); });
+  window.addEventListener('pagehide', function () { copier(true); });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') copier(true); });
+
+  /* Ce navigateur n'est plus connecte pour le serveur (compte efface ailleurs, ou
+     adresse jamais verifiee) : on redemande la connexion, sans rien effacer ici. */
+  function perdu() {
+    var c = souvenir(); if (c) { c.confirme = false; ecrire(c); }
+    compte = null; afficher();
+  }
+
+  /* A l'ouverture d'un onglet : un autre appareil a pu changer les reglages.
+     Un changement fait ici et pas encore envoye passe d'abord. */
+  function synchroniser() {
+    if (!compte || !EXIGE) return;
+    if (photographier(compte) !== compte.envoye && compte.version) { copier(); return; }
+    try { if (sessionStorage.getItem(VU)) { copier(); return; } } catch (e) {}
+    var mail = compte.mail;
+    envoyer(mail, { action: 'lire' }).then(function (d) {
+      try { sessionStorage.setItem(VU, '1'); } catch (e) { return; } /* sans memoire d'onglet, ne jamais recharger */
+      var c = lire(); if (!c || c.mail !== mail) return;
+      if (d.version && d.version !== c.version && (!c.version || photographier(c) === c.envoye)) {
+        if (recevoir(c, d)) { location.reload(); return; }
+      } else { c.mails = !!d.accord; ecrire(c); }
+      compte = c; afficher(); copier();
+    }).catch(function (x) { if (x.message === 'inconnu') perdu(); });
+  }
+
+  function texteErreur(e) {
+    return {
+      adresse: 'Cette adresse mail n\'est pas acceptée. Vérifiez-la.',
+      code: 'Ce code n\'est pas le bon, ou il n\'est plus valable. Vérifiez le dernier mail reçu, ou demandez un autre code.',
+      trop: 'Trop de demandes. Attendez un peu avant de réessayer.',
+      mail: 'Le mail n\'a pas pu être envoyé. Réessayez dans quelques minutes.'
+    }[e.message] || 'Le service de connexion ne répond pas. Rien n\'a été enregistré, réessayez dans quelques minutes.';
+  }
+
+  /* ---------- Connexion en deux temps : l'adresse, puis le code recu ----------
+     attente : { mail, accord, essai, fin } pendant la saisie du code. Gardee pour
+     l'onglet : sur un telephone, aller lire le mail peut recharger la page. */
+  var attente = null;
+  try { attente = JSON.parse(sessionStorage.getItem(ATTENTE)); } catch (e) {}
+  if (!attente || !attente.mail || !(attente.fin > Date.now())) attente = null;
+  function attendre(a) {
+    attente = a;
+    try { if (a) sessionStorage.setItem(ATTENTE, JSON.stringify(a)); else sessionStorage.removeItem(ATTENTE); } catch (e) {}
+    montrerEtape();
+  }
+  function montrerEtape() {
+    var deux = !!attente;
+    el('cpt-etape1').hidden = deux; el('cpt-etape2').hidden = !deux; el('cpt-suite').hidden = !deux; el('cpt-note').hidden = deux;
+    el('cpt-bienvenue').textContent = deux ? 'Saisissez votre code' : 'Bienvenue';
+    el('cpt-valider').textContent = deux ? 'Se connecter' : 'Recevoir un code';
+    el('cpt-intro').textContent = !deux ? 'Connectez-vous avec votre adresse mail pour lire le corpus. Vous recevrez un code pour confirmer qu\'elle est bien la vôtre, puis ce navigateur s\'en souviendra.'
+      : attente.essai ? 'Essai en local : aucun mail n\'est envoyé. Le code pour ' + attente.mail + ' est affiché dans la fenêtre noire du serveur.'
+      : 'Un mail vient d\'être envoyé à ' + attente.mail + '. Le code est valable 15 minutes. S\'il n\'arrive pas, regardez dans les courriers indésirables.';
+    el('cpt-code').value = '';
+    if (!deux && !el('cpt-mail').value) { var c = souvenir(); if (c) el('cpt-mail').value = c.mail; }
+    if (porte.open) el(deux ? 'cpt-code' : 'cpt-mail').focus();
+  }
+  function demanderCode(mail, accord) {
+    return envoyer(mail, { action: 'code' }).then(function (d) {
+      attendre({ mail: mail, accord: accord, essai: d.essai, fin: Date.now() + 15 * 60000 });
+      var b = el('cpt-renvoyer'); b.disabled = true; setTimeout(function () { b.disabled = false; }, 30000);
+    });
+  }
+  function confirmer(code) {
+    var mail = attente.mail;
+    return envoyer(mail, { action: 'confirmer', code: code, accord: attente.accord }).then(function (d) {
+      var avant = bruts(), a = souvenir(), c = { mail: mail, mails: false, dessin: '', couleur: COULEURS[0][0], photo: '' };
+      if (a && a.mail.toLowerCase() === mail.toLowerCase()) { c.dessin = a.dessin; c.couleur = a.couleur; c.photo = a.photo; }
+      else if (a) effacerReglages(); /* ils etaient ceux d'un autre lecteur */
+      c.confirme = true;
+      recevoir(c, d);
+      try { sessionStorage.setItem(VU, '1'); } catch (e) {}
+      attendre(null);
+      if (bruts() !== avant) { location.reload(); return; }
+      compte = lire() || c; /* stockage bloque : le compte vaudra pour cette page seulement */
+      el('cpt-mail').value = ''; el('cpt-accord').checked = false; afficher(); bouton.focus(); copier();
+    });
+  }
+  /* Une seule demande a la fois ; une erreur s'affiche sous le champ. */
+  function occuper(promesse) {
+    var b = el('cpt-valider'); b.disabled = true; erreur('cpt-erreur');
+    promesse.catch(function (x) { erreur('cpt-erreur', texteErreur(x)); if (attente) el('cpt-code').select(); })
+      .then(function () { b.disabled = false; });
+  }
   el('cpt-form').addEventListener('submit', function (e) {
     e.preventDefault();
-    var champ = el('cpt-mail'), mail = champ.value.trim(), accord = el('cpt-accord').checked, b = el('cpt-valider');
-    if (b.disabled) return;
-    erreur('cpt-erreur');
+    if (el('cpt-valider').disabled) return;
+    if (attente) {
+      var code = el('cpt-code').value.replace(/\D/g, '');
+      if (code.length !== 6) { erreur('cpt-erreur', 'Le code comporte 6 chiffres.'); el('cpt-code').focus(); return; }
+      occuper(confirmer(code)); return;
+    }
+    var champ = el('cpt-mail'), mail = champ.value.trim();
     if (!champ.checkValidity() || !/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(mail)) {
       erreur('cpt-erreur', 'Saisissez une adresse mail complète, par exemple prenom@exemple.fr.');
       champ.focus(); return;
     }
-    b.disabled = true;
-    envoyer(mail, { accord: accord }).then(function () {
-      var c = { mail: mail, mails: accord, dessin: '', couleur: COULEURS[0][0], photo: '' };
-      ecrire(c); /* stockage bloque : le compte vaudra pour cette page seulement */
-      compte = c; champ.value = ''; el('cpt-accord').checked = false; afficher(); bouton.focus();
-    }).catch(function (x) { 
-      erreur('cpt-erreur', texteErreur(x));
-      if (x.message !== 'adresse') el('cpt-passer').hidden = false;
-    }).then(function () { b.disabled = false; });
+    occuper(demanderCode(mail, el('cpt-accord').checked));
   });
+  el('cpt-renvoyer').addEventListener('click', function () { if (attente) occuper(demanderCode(attente.mail, attente.accord)); });
+  el('cpt-changer').addEventListener('click', function () { erreur('cpt-erreur'); attendre(null); });
 
   el('cpt-mails').addEventListener('change', function () {
     var c = this, voulu = c.checked;
     c.disabled = true; erreur('cpt-erreur2');
-    envoyer(compte.mail, { accord: voulu }).then(function () { modifier({ mails: voulu }); }, function (x) {
+    envoyer(compte.mail, { action: 'changer', accord: voulu }).then(function () { modifier({ mails: voulu }); }, function (x) {
+      if (x.message === 'inconnu') { perdu(); return; }
       c.checked = !voulu; erreur('cpt-erreur2', texteErreur(x));
     }).then(function () { c.disabled = false; });
   });
 
+  /* Les reglages sont ceux du lecteur : le suivant repart de ceux d'origine. */
+  function effacerReglages() { REGLAGES.forEach(function (g) { try { localStorage.removeItem(g[1]); } catch (e) {} }); }
   function oublier() {
-    passe = false; try { sessionStorage.removeItem(PASSE); } catch (e) {}
-    ecrire(null); compte = null; afficher();
+    effacerReglages();
+    try { sessionStorage.removeItem(VU); } catch (e) {}
+    ecrire(null); compte = null; location.reload();
   }
-  el('cpt-sortir').addEventListener('click', oublier);
+  el('cpt-sortir').addEventListener('click', function () {
+    this.disabled = true;
+    copier(true).then(function () { return envoyer(compte.mail, { action: 'deconnexion' }); }).catch(function () {}).then(oublier);
+  });
 
   /* Supprimer demande deux clics : le premier arme le bouton. */
   var suppr = el('cpt-supprimer'), arme = false;
@@ -2221,11 +3075,11 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
   suppr.addEventListener('click', function () {
     if (!arme) { armer(true); return; }
     suppr.disabled = true; erreur('cpt-erreur2');
-    envoyer(compte.mail, { supprimer: true }).then(oublier, function (x) { armer(false); erreur('cpt-erreur2', texteErreur(x)); })
+    envoyer(compte.mail, { action: 'supprimer' }).then(oublier, function (x) { armer(false); if (x.message === 'inconnu') { perdu(); return; } erreur('cpt-erreur2', texteErreur(x)); })
       .then(function () { suppr.disabled = false; });
   });
 
-  /* ---------- Photo : recadree au carre et reduite, elle ne quitte pas le navigateur ---------- */
+  /* ---------- Photo : recadree au carre et reduite ---------- */
   el('cpt-photo').addEventListener('click', function () { el('cpt-fichier').click(); });
   el('cpt-fichier').addEventListener('change', function () {
     var f = this.files[0]; this.value = ''; if (!f) return;
@@ -2236,7 +3090,9 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
       x.fillStyle = '#fff'; x.fillRect(0, 0, 160, 160);
       x.drawImage(img, (img.naturalWidth - n) / 2, (img.naturalHeight - n) / 2, n, n, 0, 0, 160, 160);
       URL.revokeObjectURL(url);
-      modifier({ photo: c.toDataURL('image/jpeg', 0.85) });
+      var q = 0.85, photo; /* le service accepte 30 000 caracteres */
+      do { photo = c.toDataURL('image/jpeg', q); q -= 0.1; } while (photo.length > 30000 && q > 0.1);
+      modifier({ photo: photo });
     };
     img.onerror = function () { URL.revokeObjectURL(url); erreur('cpt-erreur2', 'Cette image n\'a pas pu être lue.'); };
     img.src = url;
@@ -2248,7 +3104,7 @@ rel="noopener">https://plongee-fsgt.org/wp-content/uploads/2026/01/LIVRET-DE-CER
   });
   window.addEventListener('pageshow', function (e) { if (e.persisted) { compte = lire(); afficher(); } });
   afficher();
+  synchroniser();
 })();
-</script>
-</body>
+</script></body>
 </html>

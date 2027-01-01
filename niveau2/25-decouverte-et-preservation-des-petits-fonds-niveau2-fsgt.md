@@ -17,7 +17,7 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 25 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
@@ -25,18 +25,18 @@ Le thème 25 du module Théorie, « à l'écrit ou à l'oral », est formulé ai
 
 Comme le thème 24, il est séparé des thèmes 17 à 23 : il ne fait pas partie des connaissances à comprendre avant la première plongée en milieu naturel.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / L'environnement dans les compétences pratiques
 
-Le respect du milieu revient dans plusieurs compétences du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} :
+Le respect du milieu revient dans plusieurs compétences du PA20[^pa20] :
 
--   **Compétence 8a** (gilet en [EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}) : « Optimiser l'équilibre et les déplacements (prévention essoufflement et préservation de l'environnement) ».
+-   **Compétence 8a** (gilet en EAR[^ear]) : « Optimiser l'équilibre et les déplacements (prévention essoufflement et préservation de l'environnement) ».
 -   **Compétence 16** (évoluer en autonomie) : « Comportements et déplacements conformes au respect de l'environnement ».
 -   **Livret PA20** : la compétence 16 y devient « Planifier, organiser, évoluer de façon autonome **et dans le respect de l'environnement** ».
 
-### 1.3 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.3 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 Le thème 13, « Découverte de l'environnement subaquatique et sensibilisation à sa préservation », reprend le même sujet, sans se limiter aux petits fonds.
 
@@ -53,7 +53,7 @@ Le thème 13, « Découverte de l'environnement subaquatique et sensibilisation 
 ### 1.5 / Dans le manuel de 2012 (version 8)
 
 -   Le même thème figurait déjà au programme du PA20 (thème 19).
--   Le manuel présentait aussi le **cursus Environnement subaquatique** de la FSGT, en trois niveaux : plongeur ([PES]{.comment comment-text="Plongeur en environnement subaquatique"}), formateur ([FES]{.comment comment-text="Formateur en environnement subaquatique"}) et moniteur ([MES]{.comment comment-text="Moniteur en environnement subaquatique"}). Le premier niveau, le PES, porte sur la plongée d'observation, l'organisation de la vie subaquatique et le respect de l'environnement.
+-   Le manuel présentait aussi le **cursus Environnement subaquatique** de la FSGT, en trois niveaux : plongeur (PES[^pes]), formateur (FES[^fes]) et moniteur (MES[^mes]). Le premier niveau, le PES, porte sur la plongée d'observation, l'organisation de la vie subaquatique et le respect de l'environnement.
 
 ### 1.6 / Ce que les documents ne précisent pas
 
@@ -80,13 +80,13 @@ Le tableau est un repère général : les espèces varient beaucoup d'une régio
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à compléter avec ton club et les tutoriels de la commission environnement de la FSGT.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à compléter avec ton club et les tutoriels de la commission environnement de la FSGT.
 
 ### 3.1 / Pourquoi les petits fonds
 
 -   Entre la surface et une vingtaine de mètres, il y a **beaucoup de lumière** : les algues et les plantes y poussent, et toute une vie s'y concentre.
 -   C'est aussi la zone **la plus fréquentée** par les plongeurs, les nageurs et les bateaux : elle est fragile.
--   C'est l'espace du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} : celui que tu vas explorer en autonomie.
+-   C'est l'espace du PA20 : celui que tu vas explorer en autonomie.
 
 ### 3.2 / Observer
 
@@ -133,7 +133,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 5.  Pourquoi une lampe est-elle utile, même de jour ?
 6.  Où le bateau doit-il jeter l'ancre ?
 7.  Quels équipements risquent de traîner sur le fond ?
-8.  Où trouver les tutoriels de la [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} sur l'environnement ?
+8.  Où trouver les tutoriels de la FSGT sur l'environnement ?
 
 **Réponses** : 1. Il y a beaucoup de lumière : les algues et les plantes y poussent, et toute une vie s'y concentre. 2. Une bonne flottabilité, pour rester à distance du fond. 3. Non : on ne prélève rien, même un coquillage vide, qui peut servir d'abri. 4. Cela modifie leur comportement. 5. Elle révèle les couleurs, qui disparaissent avec la profondeur, et éclaire les failles. 6. Sur le sable ou sur une bouée, jamais dans un herbier. 7. Le détendeur de secours, le manomètre, les palmes. 8. Sur le site internet Plongée FSGT, page de la commission environnement.
 
@@ -141,3 +141,23 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pes]: Plongeur en environnement subaquatique.
+
+[^fes]: Formateur en environnement subaquatique.
+
+[^mes]: Moniteur en environnement subaquatique.

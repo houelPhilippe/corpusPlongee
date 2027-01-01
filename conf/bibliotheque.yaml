@@ -32,7 +32,7 @@ collection: "Corpus plongée"
 #  (documents + portail d'accueil).
 #  Laisser vide ou supprimer la ligne pour ne rien afficher.
 # ---------------------------------------------------------------------
-version: "1.0.0"
+version: "1.1.0"
 
 library-basedir: "../"
 
@@ -54,6 +54,10 @@ library:
       - title: "compétences à acquérir - **Niveau 2 (PA20) FSGT**"
         href: "niveau2/00-niveau2-fsgt-competences-chronologie.html"
         abstarct: "Ce document donne le parcours complet du niveau 2 FSGT (CMAS 2 étoiles), dans l'ordre du livret P2 de septembre 2025. On commence par le PA20, plongeur autonome à 20 m : surface, savoir-faire en piscine puis en milieu naturel, théorie. On continue avec le PE40, plongeur encadré à 40 m. Il précise aussi les conditions d'accès et de délivrance du brevet, et se termine par un glossaire des sigles."
+        photo: "resources/images/competences-dans-l-ordre.svg"
+      - title: "certification PA20 (Open Water) - **Les compétences, module par module**"
+        href: "niveau2/00b-certification-pa20-competences-par-module-niveau2-fsgt.html"
+        abstarct: "Toutes les compétences du livret de certification Plongeur autonome 20 m (Open Water) de septembre 2025, avec une page par module : Surface, Savoir-faire fondamentaux (EAR), Évolution (EAO), Théorie et Savoir-faire pratiques du CAFSAN. Pour chacune : ce que la FSGT attend, l'essentiel à retenir et une case à cocher. À imprimer pour réviser et suivre ses progrès, en complément du livret officiel."
         photo: "resources/images/competences-dans-l-ordre.svg"
       - title: "compétence 01 du niveau II FSGT - **Connaître l'équipement**"
         href: "niveau2/01-equipement-a-connaitre-niveau2-fsgt.html"

@@ -224,7 +224,7 @@ function Code(el)
   if not FORMAT:match("latex") then return nil end
   local tex = pandoc.write(pandoc.Pandoc({ pandoc.Plain({ el }) }), "latex",
                            { wrap_text = "none" })
-  tex = tex:gsub("%s+$", "")
+  tex = tex:gsub("[ \t\r\n]+$", "")
   return pandoc.RawInline("latex", "\\inlinecode{" .. tex .. "}")
 end
 
@@ -341,7 +341,7 @@ local function unfloat_figures(blocks)
       if cap and #cap > 0 then
         local tex = pandoc.write(pandoc.Pandoc(cap), "latex", { wrap_text = "none" })
         out:insert(pandoc.RawBlock("latex",
-          "\\captionof{figure}{" .. tex:gsub("%s+$", "") .. "}"))
+          "\\captionof{figure}{" .. tex:gsub("[ \t\r\n]+$", "") .. "}"))
       end
       -- Conserve la cible des renvois ( ![...](x){#fig-truc} ).
       if f.identifier and f.identifier ~= "" then
@@ -356,7 +356,7 @@ end
 -- Sortie PDF : \begin{calloutbox}{<options tcolorbox>}{<titre>} ... .
 local function callout_latex(el, def, title, body)
   local doc = pandoc.Pandoc({ pandoc.Plain(title) })
-  local title_tex = pandoc.write(doc, "latex"):gsub("%s+$", "")
+  local title_tex = pandoc.write(doc, "latex"):gsub("[ \t\r\n]+$", "")
 
   local opts = "breakable,enhanced,arc=1.5mm,boxrule=0.6pt,"
     .. "left=2.5mm,right=2.5mm,top=1.5mm,bottom=1.5mm,"
@@ -755,10 +755,14 @@ function Table(t)
 
   -- Legende nettoyee (sans le bloc d'attributs) : on re-tokenise le texte
   -- en Str/Space pour un rendu propre.
-  local cleaned = s:gsub("%s*{.-}%s*$", "")
+  -- Les blancs sont nommes en clair, et non par « %s » ou « %S » : ces classes
+  -- suivent la table ctype de la build de Lua. Sous Windows, l'octet A0 y passe
+  -- pour un blanc ; or « à » s'ecrit C3 A0 : la lettre etait coupee en deux et
+  -- devenait illisible dans la legende.
+  local cleaned = s:gsub("[ \t\r\n]*{.-}[ \t\r\n]*$", "")
   local inlines = {}
   local first = true
-  for word in cleaned:gmatch("%S+") do
+  for word in cleaned:gmatch("[^ \t\r\n]+") do
     if not first then table.insert(inlines, pandoc.Space()) end
     table.insert(inlines, pandoc.Str(word))
     first = false
@@ -1207,6 +1211,18 @@ function Pandoc(doc)
     if href and href ~= "" then
       publish_twin(href)
       doc.meta["docx-href"] = pandoc.MetaString(page_link(href))
+    end
+  end
+
+  -- $nouveautes$ : journal des versions, pour la fenetre ouverte par le numero
+  -- de version (conf/nouveautes.html). Lu ici, apres la passe sur le texte, et
+  -- non par --metadata-file : ses mots fausseraient le temps de lecture.
+  if FORMAT:match("html") and not doc.meta["nouveautes"] then
+    local journal = io.open("conf/nouveautes.yaml", "r")
+    if journal then
+      local texte = journal:read("*a")
+      journal:close()
+      doc.meta["nouveautes"] = pandoc.read("---\n" .. texte .. "\n---\n", "markdown").meta["nouveautes"]
     end
   end
 

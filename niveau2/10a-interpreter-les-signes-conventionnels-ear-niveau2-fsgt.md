@@ -13,16 +13,16 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/signes-conventionnels.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T23:12:00"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectifs (manuel PA20, juillet 2024, p. 5)
+### 1.1 / Objectifs (manuel PA20, juillet 2024, p.[^page] 5)
 
 -   **Connaître les signes**, sans intervention directe demandée, **sauf en cas de panne d'air**.
 -   **Être capable d'informer le moniteur** du problème rencontré et de **répondre à ses questions**.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]* ↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]* ↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Les signes évalués
 
@@ -45,11 +45,11 @@ Le manuel liste douze signes :
 
 En immersion, **à tout moment de la plongée**.
 
-Comme toutes les compétences de l'[EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}).
+Comme toutes les compétences de l'EAR[^ear], elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert (EAO[^eao]).
 
 ### 1.4 / La suite : la compétence 10b, en EAO
 
-Le module Évolution du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} demande ensuite d'interpréter les signes **en évolution**. Le manuel situe cet exercice dans la zone de **12 à 18 m** ; les livrets disent seulement « en évolution », sans profondeur.
+Le module Évolution du PA20[^pa20] demande ensuite d'interpréter les signes **en évolution**. Le manuel situe cet exercice dans la zone de **12 à 18 m** ; les livrets disent seulement « en évolution », sans profondeur.
 
 Voir la [fiche de la compétence 10b](10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.md){target="_blank"}.
 
@@ -64,7 +64,7 @@ Les signes formaient les savoir-faire 9a (EAR) et 9b (EAO), « Interprétation e
 
 ### 1.6 / Dans le manuel PE40 (septembre 2022)
 
-Le [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} n'a pas de compétence dédiée aux signes.
+Le PE40[^pe40] n'a pas de compétence dédiée aux signes.
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
@@ -108,9 +108,11 @@ Le livret PA20 et le livret Plongeur Niveau 2 (septembre 2025) placent la compé
 
 Le tableau est un repère général : le manuel ne décrit pas les gestes, et certains varient d'un club ou d'une fédération à l'autre.
 
+![Les huit gestes les plus courants : OK, non OK, monter, descendre, panne d'air, essoufflement, froid, toi et moi](../resources/images/les-gestes-les-plus-courants.svg){fig-align="center" width=85%}
+
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Pourquoi des signes
 
@@ -125,9 +127,11 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ### 3.3 / Répondre à un signe
 
--   **Toute question appelle une réponse.** Un « OK ? » du moniteur attend un « OK » ou un « non OK ».
+-   **Toute question appelle une réponse.** Un « OK[^ok] ? » du moniteur attend un « OK » ou un « non OK ».
 -   Un ordre (monter, descendre, stop) se confirme par un OK avant d'agir.
 -   Si tu ne comprends pas un signe, ne réponds pas OK : montre que tu n'as pas compris.
+
+![Répondre à un signe : répondre à une question, confirmer un ordre, dire qu'on n'a pas compris](../resources/images/repondre-a-un-signe.svg){fig-align="center" width=85%}
 
 ### 3.4 / Signaler un problème
 
@@ -135,6 +139,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 2.  Fais le signe « ça ne va pas ».
 3.  Montre d'où vient le problème : l'oreille, le masque, le détendeur, le froid…
 4.  En cas de panne d'air, fais le signe **tout de suite** et va vers ton équipier : c'est le seul cas où une action immédiate est demandée.
+
+![Signaler un problème : attirer l'attention, « ça ne va pas », montrer l'endroit, et le cas de la panne d'air](../resources/images/signaler-un-probleme.svg){fig-align="center" width=85%}
 
 ### 3.5 / Pièges fréquents
 
@@ -146,8 +152,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 ### 3.6 / Lien avec les autres compétences
 
 -   **Panne d'air** : le signe déclenche l'utilisation d'une source d'air de secours, comme receveur ou comme donneur (compétences 12 et 13). La prévention de l'essoufflement et du froid fait partie des connaissances théoriques (point 21).
--   **Essoufflement** : à rapprocher de la maîtrise de la ventilation, travaillée avec le [REEB]{.comment comment-text="Remonter en expirant, embout en bouche"} (compétence 6).
--   **[10b, en [EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}](10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.md){target="_blank"}** : les mêmes signes, en évolution.
+-   **Essoufflement** : à rapprocher de la maîtrise de la ventilation, travaillée avec le REEB[^reeb] (compétence 6).
+-   **[10b, en EAO](10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.md){target="_blank"}** : les mêmes signes, en évolution.
 
 ## 4\. / Pour te tester
 
@@ -164,3 +170,23 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.
+
+[^reeb]: Remonter en expirant, embout en bouche.

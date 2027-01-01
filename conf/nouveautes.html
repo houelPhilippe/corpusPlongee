@@ -1,0 +1,90 @@
+<!--
+  nouveautes.html : fenetre des nouveautes, ouverte par un clic sur le numero
+  de version, dans l'en-tete de TOUTES les pages.
+
+  Les deux gabarits l'incluent par la ligne  $$nouveautes()$$ . Le texte vient
+  de conf/nouveautes.yaml : lu par conf/filtre.lua pour les fiches, et par
+  --metadata-file=conf/nouveautes.yaml  pour la page d'accueil. Une version
+  sans date n'est pas publiee : elle n'est pas affichee.
+  Le signe dollar est reserve a Pandoc : l'ecrire en double.
+-->
+<style>
+.nvt-ouvrir{line-height:inherit;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px;cursor:pointer}
+.nvt-ouvrir:hover{color:var(--accent-ink)}
+:is(.nvt-ouvrir,#nouveautes button,#nouveautes summary):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.lsr-toolbar__title .nvt-ouvrir:focus-visible{outline-offset:-2px}
+#nouveautes{box-sizing:border-box;width:680px;max-width:calc(100% - 32px);max-height:calc(100% - 48px);margin:auto;padding:0;overflow:hidden;border:0;border-radius:var(--radius-lg);background:var(--raised);color:var(--ink);box-shadow:var(--shadow-popover)}
+#nouveautes[open]{display:flex;flex-direction:column}
+#nouveautes::backdrop{background:rgba(8,20,22,.45)}
+.nvt-tete{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:18px 18px 14px 28px;border-bottom:1px solid var(--rule)}
+.nvt-tete h2{margin:0;font:650 24px/30px var(--font-title);letter-spacing:-.01em}
+.nvt-corps{flex:1 1 auto;min-height:0;overflow-y:auto;padding:6px 28px 24px}
+.nvt-corps details + details{border-top:1px solid var(--rule)}
+.nvt-corps summary{padding:14px 0;font:650 18px/24px var(--font-title);cursor:pointer}
+.nvt-corps summary span{font:400 14px/20px var(--font-sans);color:var(--ink-muted)}
+.nvt-corps h3{margin:18px 0 8px;font:600 15px/20px var(--font-sans);color:var(--accent-ink)}
+.nvt-corps p,.nvt-corps li{font:400 15px/1.5 var(--font-sans)}
+.nvt-corps p{margin:0}
+.nvt-corps ul{margin:0 0 16px;padding-left:20px}
+.nvt-corps li{margin:0 0 8px}
+@media print{#nouveautes{display:none}}
+</style>
+
+<dialog id="nouveautes" aria-labelledby="nvt-titre">
+  <div class="nvt-tete"><h2 id="nvt-titre">Nouveautés</h2><button class="lsr-iconbtn" id="nvt-fermer" type="button" aria-label="Fermer" title="Fermer (Échap)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+  <div class="nvt-corps">
+$for(nouveautes)$
+$if(nouveautes.date)$
+    <details data-version="$nouveautes.version$">
+      <summary>Version $nouveautes.version$ <span>· $nouveautes.date$</span></summary>
+$if(nouveautes.resume)$
+      <p>$nouveautes.resume$</p>
+$endif$
+$if(nouveautes.ajouts)$
+      <h3>Ajouts</h3>
+      <ul>
+$for(nouveautes.ajouts)$
+        <li>$nouveautes.ajouts$</li>
+$endfor$
+      </ul>
+$endif$
+$if(nouveautes.modifications)$
+      <h3>Modifications</h3>
+      <ul>
+$for(nouveautes.modifications)$
+        <li>$nouveautes.modifications$</li>
+$endfor$
+      </ul>
+$endif$
+$if(nouveautes.corrections)$
+      <h3>Corrections</h3>
+      <ul>
+$for(nouveautes.corrections)$
+        <li>$nouveautes.corrections$</li>
+$endfor$
+      </ul>
+$endif$
+    </details>
+$endif$
+$endfor$
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var fen = document.getElementById('nouveautes'), corps = fen.querySelector('.nvt-corps');
+  var versions = [].slice.call(fen.querySelectorAll('details'));
+  [].forEach.call(document.querySelectorAll('.nvt-ouvrir'), function (b) {
+    b.addEventListener('click', function () {
+      /* La version du site est depliee, les precedentes restent repliees. */
+      var ici = versions.filter(function (d) { return d.dataset.version === b.dataset.version; })[0] || versions[0];
+      versions.forEach(function (d) { d.open = d === ici; });
+      fen.showModal(); corps.scrollTop = 0;
+    });
+  });
+  document.getElementById('nvt-fermer').addEventListener('click', function () { fen.close(); });
+  fen.addEventListener('click', function (e) { if (e.target === fen) fen.close(); });
+  /* Les raccourcis de la page (S, R, F, fleches...) ne jouent pas derriere la fenetre. */
+  fen.addEventListener('keydown', function (e) { e.stopPropagation(); });
+})();
+</script>

@@ -13,17 +13,17 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/source-d-air-de-secours-receveur.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T23:32:00"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
 Le **receveur** est le plongeur en panne d'air, qui prend l'air d'un autre. Le **donneur** est celui qui lui fournit cet air, avec sa source d'air de secours, en général son **octopus** (un second détendeur branché sur sa bouteille).
 
-### 1.1 / Objectif (manuel PA20, juillet 2024, p. 6)
+### 1.1 / Objectif (manuel PA20, juillet 2024, p.[^page] 6)
 
 Gérer une situation critique causée par une **panne d'air**, en évitant une **remontée incontrôlée**, et donc une surpression pulmonaire.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]* ↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]* ↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués
 
@@ -33,21 +33,21 @@ Gérer une situation critique causée par une **panne d'air**, en évitant une *
 
 ### 1.3 / Prérequis
 
--   Le lâcher et reprise d'embout ([LRE]{.comment comment-text="Lâcher et reprendre l'embout"}, compétence 5).
+-   Le lâcher et reprise d'embout (LRE[^lre], compétence 5).
 -   L'apnée.
--   Le réflexe expiratoire ([REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}, compétence 6).
+-   Le réflexe expiratoire (REEB[^reeb], compétence 6).
 -   Le déplacement et l'équilibre en immersion.
 
 ### 1.4 / Conditions de réalisation
 
--   En [EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}, sur un fond de **6 m maximum**.
+-   En EAR[^ear], sur un fond de **6 m maximum**.
 -   La prise du détendeur de secours se fait **après une apnée dynamique de quelques mètres**.
 -   **Déplacements horizontaux uniquement.**
 -   Le plongeur assisté **garde son propre détendeur en main** pendant tout l'exercice.
 
-Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}). Elle n'a pas de version « b » dans le module Évolution du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}.
+Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert (EAO[^eao]). Elle n'a pas de version « b » dans le module Évolution du PA20[^pa20].
 
-### 1.5 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.5 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 La compétence 8b, « Utiliser une source d'air de secours, comme receveur », reprend l'exercice **dans la zone des 35 m, sans prise de profondeur**.
 
@@ -99,9 +99,11 @@ Le livret PA20 et le livret Plongeur Niveau 2 (septembre 2025) placent la compé
 
 Le tableau est un repère général : le manuel ne décrit pas les gestes.
 
+![Les étapes du receveur : alerter, rejoindre le donneur en apnée, respirer sur son octopus, se tenir, évoluer jusqu'au moniteur](../resources/images/les-etapes-du-receveur.svg){fig-align="center" width=85%}
+
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Pourquoi cet exercice
 
@@ -114,18 +116,24 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   Certains plongeurs donnent leur détendeur principal et prennent eux-mêmes l'octopus : le briefing doit le dire.
 -   Surveille ton manomètre pendant la plongée : la plupart des pannes d'air se préviennent.
 
+![Avant la plongée : repérer l'octopus de chacun, savoir ce que l'équipier donnera, surveiller son manomètre](../resources/images/reperer-l-octopus.svg){fig-align="center" width=85%}
+
 ### 3.3 / Pendant l'apnée
 
--   Souffle un mince filet de bulles, comme au [REEB]{.comment comment-text="Remonter en expirant, embout en bouche"} : ne bloque pas ta respiration.
+-   Souffle un mince filet de bulles, comme au REEB : ne bloque pas ta respiration.
 -   Va droit vers le donneur, à l'horizontale, sans remonter.
 -   Garde ton détendeur en main : si le donneur n'est pas prêt, tu peux le remettre en bouche (en exercice).
+
+![Pendant l'apnée : souffler un mince filet de bulles, aller droit vers le donneur, garder son détendeur en main](../resources/images/apnee-jusqu-au-donneur.svg){fig-align="center" width=85%}
 
 ### 3.4 / Sur l'octopus
 
 -   Laisse le donneur te présenter l'octopus, ou prends-le là où il est rangé, selon la consigne du briefing.
 -   Purge-le avant d'inspirer : en soufflant dedans, ou avec le bouton de surpression.
 -   Respire **lentement et profondément** : le stress fait accélérer la respiration.
--   Tiens-toi au donneur et laisse-le guider. Réponds à ses signes OK ?
+-   Tiens-toi au donneur et laisse-le guider. Réponds à ses signes OK[^ok] ?
+
+![Sur l'octopus : le prendre, le purger avant d'inspirer, respirer lentement, se tenir au donneur](../resources/images/respirer-sur-l-octopus.svg){fig-align="center" width=85%}
 
 ### 3.5 / Erreurs fréquentes
 
@@ -137,7 +145,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ### 3.6 / Lien avec les autres compétences
 
--   **[LRE]{.comment comment-text="Lâcher et reprendre l'embout"} (compétence 5)** et **REEB (compétence 6)** : l'expiration quand l'embout est hors de la bouche.
+-   **LRE (compétence 5)** et **REEB (compétence 6)** : l'expiration quand l'embout est hors de la bouche.
 -   **Signes (compétence 10a)** : le signe panne d'air et les signes OK pendant le déplacement.
 -   **Récupérer son détendeur (compétence 11)** : la source de secours est le repli si on ne le retrouve pas.
 -   **Source d'air de secours, en donneur (compétence 13)** : le même exercice, de l'autre côté.
@@ -157,3 +165,25 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^reeb]: Remonter en expirant, embout en bouche.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.

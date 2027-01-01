@@ -8,15 +8,22 @@
   On le modifie donc ici, une seule fois. Le signe dollar est reserve a
   Pandoc : l'ecrire en double.
 
-  - Sans compte garde dans ce navigateur, la page demande de se connecter :
-    c'est le cas a la premiere visite. Ensuite, plus rien n'est demande, sauf
-    apres « Se deconnecter » ou si le navigateur a efface ses donnees.
-  - Le mail part vers le service /api/lecteurs (conf/serveur.py), qui le
-    garde en base avec la date et l'heure de creation. Si le service ne
-    repond pas, le lecteur peut quand meme continuer sa lecture.
-  - L'avatar reste dans le navigateur. Le mail n'etant pas verifie, il ne
-    prouve pas l'identite du lecteur : le service ne renvoie donc rien.
-  - Ce n'est pas une protection : les pages restent des fichiers publics.
+  - La connexion est obligatoire : sans compte garde dans ce navigateur, la
+    page la demande et ne se lit pas. Ensuite, plus rien n'est demande, sauf
+    apres « Se deconnecter » ou si le navigateur a efface ses donnees. Un
+    lecteur deja connecte continue de lire meme si le service est en panne.
+    Page ouverte comme un simple fichier (sans serveur) : rien n'est demande.
+  - L'adresse est verifiee : le service y envoie un code, a saisir ici. Le
+    navigateur recoit alors un jeton, dans un cookie que les pages ne lisent
+    pas ; sans lui, le service ne rend ni ne modifie rien.
+  - Le service /api/lecteurs (conf/serveur.py) garde un fichier JSON par
+    lecteur : mail, date et heure de creation, accord pour les mails, avatar
+    et reglages.
+  - Les reglages restent lus et ecrits dans le navigateur par les pages ; ce
+    bloc les copie sur le serveur peu apres chaque changement, et les reprend
+    a la connexion sur un autre appareil. Un nouveau reglage memorise sous une
+    autre cle est a ajouter a REGLAGES, et a reglages_valides de serveur.py.
+  - Ce n'est pas une protection du contenu : les pages restent des fichiers publics.
 -->
 <style>
 .cpt-avatar{display:inline-flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box;width:28px;height:28px;border-radius:50%;background-color:var(--accent);background-size:cover;background-position:center;color:#fff;font:600 13px/1 var(--font-sans);text-transform:uppercase;user-select:none}
@@ -29,7 +36,10 @@
 .cpt .cpt-id{display:flex;align-items:center;gap:var(--space-3);min-width:0}
 .cpt .cpt-id strong{min-width:0;overflow-wrap:anywhere;font:600 14px/1.35 var(--font-sans);color:var(--ink)}
 .cpt :is(form,#cpt-profil){display:grid;gap:var(--space-4);margin:0}
-.cpt input[type="email"]{box-sizing:border-box;width:100%;height:40px;padding:0 var(--space-3);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:400 16px/1.2 var(--font-sans)}
+.cpt .cpt-etape{display:grid;gap:var(--space-4)}
+.cpt .cpt-suite{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-2)}
+.cpt #cpt-code{font-size:22px;letter-spacing:.3em;font-variant-numeric:tabular-nums}
+.cpt :is(#cpt-mail,#cpt-code){box-sizing:border-box;width:100%;height:40px;padding:0 var(--space-3);border:1px solid var(--rule-strong);border-radius:var(--radius-md);background:var(--page);color:var(--ink);font:400 16px/1.2 var(--font-sans)}
 .cpt .cpt-accord{display:flex;align-items:flex-start;gap:var(--space-2);font:400 14px/1.4 var(--font-sans);color:var(--ink);cursor:pointer}
 .cpt .cpt-accord input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:var(--accent)}
 .cpt .cpt-valider{justify-content:center;height:40px;border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
@@ -66,7 +76,7 @@
       <label class="cpt-accord"><input id="cpt-mails" type="checkbox"><span>Recevoir des mails au sujet du corpus de plongée</span></label>
       <p class="cpt-erreur" id="cpt-erreur2" role="alert" hidden></p>
       <div class="lsr-panel__foot"><button class="lsr-btn" id="cpt-sortir" type="button">Se déconnecter</button><button class="lsr-btn" id="cpt-supprimer" type="button">Supprimer mon compte</button></div>
-      <p>L'avatar reste dans ce navigateur : se déconnecter l'efface, mais votre compte est conservé.</p>
+      <p>Vos réglages et votre avatar vous suivent sur vos autres appareils. Se déconnecter les efface de ce navigateur, pas de votre compte.</p>
     </div>
   </section>
 </div>
@@ -74,14 +84,19 @@
 <dialog class="cpt" id="cpt-porte" aria-labelledby="cpt-bienvenue">
   <div class="lsr-panel">
     <h2 id="cpt-bienvenue">Bienvenue</h2>
-    <p>Pour votre première visite, indiquez votre adresse mail. Ce navigateur s'en souviendra ensuite.</p>
+    <p id="cpt-intro"></p>
     <form id="cpt-form" novalidate>
-      <div class="lsr-field"><label for="cpt-mail">Votre adresse mail</label><input id="cpt-mail" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="cpt-erreur"></div>
-      <label class="cpt-accord"><input id="cpt-accord" type="checkbox"><span>J'accepte de recevoir des mails au sujet du corpus de plongée (facultatif).</span></label>
+      <div class="cpt-etape" id="cpt-etape1">
+        <div class="lsr-field"><label for="cpt-mail">Votre adresse mail</label><input id="cpt-mail" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="cpt-erreur"></div>
+        <label class="cpt-accord"><input id="cpt-accord" type="checkbox"><span>J'accepte de recevoir des mails au sujet du corpus de plongée (facultatif).</span></label>
+      </div>
+      <div class="cpt-etape" id="cpt-etape2" hidden>
+        <div class="lsr-field"><label for="cpt-code">Code à 6 chiffres</label><input id="cpt-code" type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="12" aria-describedby="cpt-erreur"></div>
+      </div>
       <p class="cpt-erreur" id="cpt-erreur" role="alert" hidden></p>
-      <button class="lsr-btn cpt-valider" id="cpt-valider" type="submit">Se connecter</button>
-      <button class="lsr-btn" id="cpt-passer" type="button" style="justify-content:center" hidden>Continuer sans me connecter</button>
-      <p>Votre adresse est enregistrée avec la date et l'heure de création du compte. Nous ne vous écrirons que si vous cochez la case. Vous pourrez changer d'avis ou supprimer votre compte à tout moment.</p>
+      <button class="lsr-btn cpt-valider" id="cpt-valider" type="submit">Recevoir un code</button>
+      <div class="cpt-suite" id="cpt-suite" hidden><button class="lsr-btn" id="cpt-renvoyer" type="button">Renvoyer un code</button><button class="lsr-btn" id="cpt-changer" type="button">Changer d'adresse</button></div>
+      <p id="cpt-note">Le site enregistre votre adresse, la date et l'heure de création du compte, votre avatar et vos réglages de lecture. Nous ne vous écrirons que si vous cochez la case. Vous pourrez changer d'avis ou supprimer votre compte à tout moment.</p>
     </form>
   </div>
 </dialog>
@@ -89,18 +104,23 @@
 <script>
 (function () {
   'use strict';
-  var CLE = 'liseuse:v2:compte', PASSE = 'liseuse:v2:sans-compte', API = '/api/lecteurs';
+  var CLE = 'liseuse:v2:compte', VU = 'liseuse:v2:synchro', ATTENTE = 'liseuse:v2:code', API = '/api/lecteurs';
   var DESSINS = [['', 'Initiale'], ['🐠', 'Poisson'], ['🐢', 'Tortue'], ['🐙', 'Poulpe'], ['🐬', 'Dauphin'], ['🦈', 'Requin'],
     ['🐳', 'Baleine'], ['🦀', 'Crabe'], ['🐡', 'Poisson-globe'], ['🐚', 'Coquillage'], ['🤿', 'Masque et tuba'], ['⚓', 'Ancre']];
   var COULEURS = [['#0b6466', 'Turquoise'], ['#1f5fa8', 'Bleu'], ['#5b4a9e', 'Violet'], ['#a8231b', 'Rouge'], ['#a14f00', 'Orange'], ['#2e6b30', 'Vert']];
+  /* Reglages des pages : nom sur le serveur, cle dans le navigateur, et s'ils y sont en JSON. */
+  var REGLAGES = [['settings', 'liseuse:v1:settings', true], ['espacements', 'liseuse:v1:espacements', true], ['ascenseur', 'liseuse:v1:ascenseur', false]];
+  var EXIGE = /^https?:$$/.test(location.protocol) && !/\.localhost$$/.test(location.hostname);
   function el(id) { return document.getElementById(id); }
   var app = el('app'), panneau = el('compte'), porte = el('cpt-porte'), groupe = app && app.querySelector('.lsr-toolbar__group');
   if (!groupe) return;
   app.appendChild(panneau);
   try { localStorage.removeItem('liseuse:v1:compte'); } catch (e) {} /* ancienne version, sans base */
 
-  /* ---------- Etat : { mail, mails, dessin, couleur, photo } ou null ---------- */
-  function lire() {
+  /* ---------- Etat : { confirme, mail, mails, dessin, couleur, photo, envoye, version } ou null ----------
+     confirme : adresse verifiee dans ce navigateur, sinon il faut se connecter ;
+     envoye : empreinte de ce que le serveur a deja ; version : celle qu'il a donnee. */
+  function souvenir() {
     var c; try { c = JSON.parse(localStorage.getItem(CLE)); } catch (e) {}
     if (!c || typeof c.mail !== 'string' || !c.mail) return null;
     if (!DESSINS.some(function (d) { return d[0] === c.dessin; })) c.dessin = '';
@@ -108,14 +128,14 @@
     if (!/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$$/.test(c.photo || '')) c.photo = '';
     return c;
   }
+  function lire() { var c = souvenir(); return c && c.confirme ? c : null; }
   function ecrire(c) {
     try {
       if (c) localStorage.setItem(CLE, JSON.stringify(c)); else localStorage.removeItem(CLE);
       return true;
     } catch (e) { return false; }
   }
-  var compte = lire(), passe = false;
-  try { passe = sessionStorage.getItem(PASSE) === '1'; } catch (e) {}
+  var compte = lire();
 
   var bouton = document.createElement('button');
   bouton.type = 'button'; bouton.id = 'btn-compte'; bouton.className = 'lsr-iconbtn';
@@ -154,7 +174,7 @@
     bouton.title = compte ? 'Mon compte (' + compte.mail + ')' : 'Se connecter';
     bouton.setAttribute('aria-label', compte ? 'Mon compte, modifier l\'avatar' : 'Se connecter');
     /* app.inert : un document en plein ecran recouvre cette page, c'est lui qui demande. */
-    ouvrirPorte(!compte && !passe && !app.inert);
+    ouvrirPorte(EXIGE && !compte && !app.inert);
     if (!compte) { ouvrir(false); return; }
     peindre(el('cpt-apercu'), compte);
     el('cpt-adresse').textContent = compte.mail;
@@ -173,7 +193,7 @@
     var c = lire(); if (!c) { compte = null; afficher(); return; }
     Object.keys(m).forEach(function (k) { c[k] = m[k]; });
     if (!ecrire(c)) { erreur('cpt-erreur2', 'Votre navigateur n\'a pas pu enregistrer ce changement.'); return; }
-    erreur('cpt-erreur2'); compte = c; afficher();
+    erreur('cpt-erreur2'); compte = c; afficher(); surveiller();
   }
 
   /* ---------- Ouverture et fermeture du panneau ---------- */
@@ -186,18 +206,14 @@
   function ouvrirPorte(oui) {
     if (oui === porte.open) return;
     if (!oui) { porte.close(); return; }
-    erreur('cpt-erreur'); el('cpt-passer').hidden = true;
-    porte.showModal(); el('cpt-mail').focus();
+    erreur('cpt-erreur');
+    porte.showModal(); montrerEtape();
   }
   /* Echap ne dispense pas de se connecter ; certains navigateurs ferment
      quand meme la fenetre a la seconde pression, on la rouvre alors. */
   porte.addEventListener('cancel', function (e) { e.preventDefault(); });
-  porte.addEventListener('close', function () { if (!compte && !passe && !app.inert) ouvrirPorte(true); });
+  porte.addEventListener('close', function () { if (EXIGE && !compte && !app.inert) ouvrirPorte(true); });
   porte.addEventListener('keydown', function (e) { e.stopPropagation(); });
-  el('cpt-passer').addEventListener('click', function () {
-    passe = true; try { sessionStorage.setItem(PASSE, '1'); } catch (e) {}
-    ouvrirPorte(false);
-  });
   bouton.addEventListener('click', function () { if (compte) ouvrir(panneau.hidden); else ouvrirPorte(true); });
   el('cpt-fermer').addEventListener('click', function () { ouvrir(false); bouton.focus(); });
   ['pointerdown', 'focusin'].forEach(function (ev) {
@@ -212,58 +228,192 @@
   }, true);
   panneau.addEventListener('keydown', function (e) { e.stopPropagation(); });
 
-  /* ---------- Service d'enregistrement ----------
-     demande : { accord: true ou false } cree le compte ou change l'accord,
-     { supprimer: true } l'efface. */
-  function envoyer(mail, demande) {
+  /* ---------- Service des comptes (voir conf/serveur.py) ---------- */
+  function envoyer(mail, demande, fin) {
+    var arret = new AbortController(), t = setTimeout(function () { arret.abort(); }, 30000);
     demande.mail = mail;
-    var arret = new AbortController(), t = setTimeout(function () { arret.abort(); }, 10000);
     return fetch(API, {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: arret.signal,
-      body: JSON.stringify(demande)
+      keepalive: !!fin, body: JSON.stringify(demande)
     }).then(function (r) {
-      clearTimeout(t);
-      if (r.status !== 204) throw new Error(r.status === 400 ? 'adresse' : 'service');
-    }, function () { clearTimeout(t); throw new Error('service'); });
-  }
-  function texteErreur(e) {
-    return e.message === 'adresse' ? 'Cette adresse mail n\'est pas valide.'
-      : 'Le service de connexion ne répond pas. Rien n\'a été enregistré, réessayez plus tard.';
+      if (r.status === 204) return null;
+      if (r.status !== 200) throw new Error({ 400: 'adresse', 401: 'inconnu', 422: 'code', 429: 'trop', 502: 'mail' }[r.status] || 'service');
+      return r.json();
+    }).finally(function () { clearTimeout(t); });
   }
 
+  /* ---------- Reglages et avatar : copie sur le serveur ---------- */
+  function brut(cle) { try { return localStorage.getItem(cle); } catch (e) { return null; } }
+  function bruts() { return JSON.stringify(REGLAGES.map(function (g) { return brut(g[1]); })); }
+  function photographier(c) {
+    var t = bruts() + c.dessin + c.couleur + c.photo, h = 5381;
+    for (var i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0;
+    return t.length + '-' + h;
+  }
+  function objet(v) { return v && typeof v === 'object' && !Array.isArray(v) ? v : null; }
+  function reglages() {
+    var o = {};
+    REGLAGES.forEach(function (g) {
+      var v = brut(g[1]);
+      if (g[2]) { try { v = objet(JSON.parse(v)); } catch (e) { v = null; } } else v = v || null;
+      o[g[0]] = v;
+    });
+    return o;
+  }
+  /* Rend vrai si la page doit etre rechargee pour appliquer les reglages recus. */
+  function recevoir(c, d) {
+    var avant = bruts();
+    c.mails = !!d.accord;
+    if (d.avatar) { c.dessin = d.avatar.dessin; c.couleur = d.avatar.couleur; if (typeof d.avatar.photo === 'string') c.photo = d.avatar.photo; }
+    if (d.reglages) REGLAGES.forEach(function (g) {
+      var v = d.reglages[g[0]];
+      try { if (v) localStorage.setItem(g[1], g[2] ? JSON.stringify(v) : v); else localStorage.removeItem(g[1]); } catch (e) {}
+    });
+    c.version = d.version;
+    if (d.version) c.envoye = photographier(c); /* sinon le serveur n'a encore rien : il reste a lui envoyer */
+    return ecrire(c) && bruts() !== avant;
+  }
+  var enCours = false, minuterie;
+  function copier(fin) {
+    clearTimeout(minuterie);
+    var c = lire(); if (!c || !EXIGE || (enCours && !fin)) return Promise.resolve();
+    var vue = photographier(c); if (vue === c.envoye) return Promise.resolve();
+    enCours = true;
+    return envoyer(c.mail, { action: 'changer', avatar: { dessin: c.dessin, couleur: c.couleur, photo: c.photo }, reglages: reglages() }, fin).then(function (d) {
+      var n = lire(); if (!n || n.mail !== c.mail) return;
+      n.envoye = vue; n.version = d.version; if (ecrire(n)) compte = n;
+      enCours = false; if (photographier(n) !== vue) surveiller();
+    }).catch(function (x) { if (x.message === 'inconnu') perdu(); /* sinon : nouvel essai au prochain changement ou a la prochaine page */ })
+      .finally(function () { enCours = false; });
+  }
+  function surveiller() { clearTimeout(minuterie); minuterie = setTimeout(copier, 1200); }
+  /* Les pages enregistrent leurs reglages elles-memes : apres chaque geste, on
+     regarde si quelque chose a change. */
+  ['click', 'input', 'change', 'keyup', 'pointerup'].forEach(function (ev) { document.addEventListener(ev, surveiller, true); });
+  window.addEventListener('pagehide', function () { copier(true); });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') copier(true); });
+
+  /* Ce navigateur n'est plus connecte pour le serveur (compte efface ailleurs, ou
+     adresse jamais verifiee) : on redemande la connexion, sans rien effacer ici. */
+  function perdu() {
+    var c = souvenir(); if (c) { c.confirme = false; ecrire(c); }
+    compte = null; afficher();
+  }
+
+  /* A l'ouverture d'un onglet : un autre appareil a pu changer les reglages.
+     Un changement fait ici et pas encore envoye passe d'abord. */
+  function synchroniser() {
+    if (!compte || !EXIGE) return;
+    if (photographier(compte) !== compte.envoye && compte.version) { copier(); return; }
+    try { if (sessionStorage.getItem(VU)) { copier(); return; } } catch (e) {}
+    var mail = compte.mail;
+    envoyer(mail, { action: 'lire' }).then(function (d) {
+      try { sessionStorage.setItem(VU, '1'); } catch (e) { return; } /* sans memoire d'onglet, ne jamais recharger */
+      var c = lire(); if (!c || c.mail !== mail) return;
+      if (d.version && d.version !== c.version && (!c.version || photographier(c) === c.envoye)) {
+        if (recevoir(c, d)) { location.reload(); return; }
+      } else { c.mails = !!d.accord; ecrire(c); }
+      compte = c; afficher(); copier();
+    }).catch(function (x) { if (x.message === 'inconnu') perdu(); });
+  }
+
+  function texteErreur(e) {
+    return {
+      adresse: 'Cette adresse mail n\'est pas acceptée. Vérifiez-la.',
+      code: 'Ce code n\'est pas le bon, ou il n\'est plus valable. Vérifiez le dernier mail reçu, ou demandez un autre code.',
+      trop: 'Trop de demandes. Attendez un peu avant de réessayer.',
+      mail: 'Le mail n\'a pas pu être envoyé. Réessayez dans quelques minutes.'
+    }[e.message] || 'Le service de connexion ne répond pas. Rien n\'a été enregistré, réessayez dans quelques minutes.';
+  }
+
+  /* ---------- Connexion en deux temps : l'adresse, puis le code recu ----------
+     attente : { mail, accord, essai, fin } pendant la saisie du code. Gardee pour
+     l'onglet : sur un telephone, aller lire le mail peut recharger la page. */
+  var attente = null;
+  try { attente = JSON.parse(sessionStorage.getItem(ATTENTE)); } catch (e) {}
+  if (!attente || !attente.mail || !(attente.fin > Date.now())) attente = null;
+  function attendre(a) {
+    attente = a;
+    try { if (a) sessionStorage.setItem(ATTENTE, JSON.stringify(a)); else sessionStorage.removeItem(ATTENTE); } catch (e) {}
+    montrerEtape();
+  }
+  function montrerEtape() {
+    var deux = !!attente;
+    el('cpt-etape1').hidden = deux; el('cpt-etape2').hidden = !deux; el('cpt-suite').hidden = !deux; el('cpt-note').hidden = deux;
+    el('cpt-bienvenue').textContent = deux ? 'Saisissez votre code' : 'Bienvenue';
+    el('cpt-valider').textContent = deux ? 'Se connecter' : 'Recevoir un code';
+    el('cpt-intro').textContent = !deux ? 'Connectez-vous avec votre adresse mail pour lire le corpus. Vous recevrez un code pour confirmer qu\'elle est bien la vôtre, puis ce navigateur s\'en souviendra.'
+      : attente.essai ? 'Essai en local : aucun mail n\'est envoyé. Le code pour ' + attente.mail + ' est affiché dans la fenêtre noire du serveur.'
+      : 'Un mail vient d\'être envoyé à ' + attente.mail + '. Le code est valable 15 minutes. S\'il n\'arrive pas, regardez dans les courriers indésirables.';
+    el('cpt-code').value = '';
+    if (!deux && !el('cpt-mail').value) { var c = souvenir(); if (c) el('cpt-mail').value = c.mail; }
+    if (porte.open) el(deux ? 'cpt-code' : 'cpt-mail').focus();
+  }
+  function demanderCode(mail, accord) {
+    return envoyer(mail, { action: 'code' }).then(function (d) {
+      attendre({ mail: mail, accord: accord, essai: d.essai, fin: Date.now() + 15 * 60000 });
+      var b = el('cpt-renvoyer'); b.disabled = true; setTimeout(function () { b.disabled = false; }, 30000);
+    });
+  }
+  function confirmer(code) {
+    var mail = attente.mail;
+    return envoyer(mail, { action: 'confirmer', code: code, accord: attente.accord }).then(function (d) {
+      var avant = bruts(), a = souvenir(), c = { mail: mail, mails: false, dessin: '', couleur: COULEURS[0][0], photo: '' };
+      if (a && a.mail.toLowerCase() === mail.toLowerCase()) { c.dessin = a.dessin; c.couleur = a.couleur; c.photo = a.photo; }
+      else if (a) effacerReglages(); /* ils etaient ceux d'un autre lecteur */
+      c.confirme = true;
+      recevoir(c, d);
+      try { sessionStorage.setItem(VU, '1'); } catch (e) {}
+      attendre(null);
+      if (bruts() !== avant) { location.reload(); return; }
+      compte = lire() || c; /* stockage bloque : le compte vaudra pour cette page seulement */
+      el('cpt-mail').value = ''; el('cpt-accord').checked = false; afficher(); bouton.focus(); copier();
+    });
+  }
+  /* Une seule demande a la fois ; une erreur s'affiche sous le champ. */
+  function occuper(promesse) {
+    var b = el('cpt-valider'); b.disabled = true; erreur('cpt-erreur');
+    promesse.catch(function (x) { erreur('cpt-erreur', texteErreur(x)); if (attente) el('cpt-code').select(); })
+      .then(function () { b.disabled = false; });
+  }
   el('cpt-form').addEventListener('submit', function (e) {
     e.preventDefault();
-    var champ = el('cpt-mail'), mail = champ.value.trim(), accord = el('cpt-accord').checked, b = el('cpt-valider');
-    if (b.disabled) return;
-    erreur('cpt-erreur');
+    if (el('cpt-valider').disabled) return;
+    if (attente) {
+      var code = el('cpt-code').value.replace(/\D/g, '');
+      if (code.length !== 6) { erreur('cpt-erreur', 'Le code comporte 6 chiffres.'); el('cpt-code').focus(); return; }
+      occuper(confirmer(code)); return;
+    }
+    var champ = el('cpt-mail'), mail = champ.value.trim();
     if (!champ.checkValidity() || !/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$$/.test(mail)) {
       erreur('cpt-erreur', 'Saisissez une adresse mail complète, par exemple prenom@exemple.fr.');
       champ.focus(); return;
     }
-    b.disabled = true;
-    envoyer(mail, { accord: accord }).then(function () {
-      var c = { mail: mail, mails: accord, dessin: '', couleur: COULEURS[0][0], photo: '' };
-      ecrire(c); /* stockage bloque : le compte vaudra pour cette page seulement */
-      compte = c; champ.value = ''; el('cpt-accord').checked = false; afficher(); bouton.focus();
-    }).catch(function (x) { 
-      erreur('cpt-erreur', texteErreur(x));
-      if (x.message !== 'adresse') el('cpt-passer').hidden = false;
-    }).then(function () { b.disabled = false; });
+    occuper(demanderCode(mail, el('cpt-accord').checked));
   });
+  el('cpt-renvoyer').addEventListener('click', function () { if (attente) occuper(demanderCode(attente.mail, attente.accord)); });
+  el('cpt-changer').addEventListener('click', function () { erreur('cpt-erreur'); attendre(null); });
 
   el('cpt-mails').addEventListener('change', function () {
     var c = this, voulu = c.checked;
     c.disabled = true; erreur('cpt-erreur2');
-    envoyer(compte.mail, { accord: voulu }).then(function () { modifier({ mails: voulu }); }, function (x) {
+    envoyer(compte.mail, { action: 'changer', accord: voulu }).then(function () { modifier({ mails: voulu }); }, function (x) {
+      if (x.message === 'inconnu') { perdu(); return; }
       c.checked = !voulu; erreur('cpt-erreur2', texteErreur(x));
     }).then(function () { c.disabled = false; });
   });
 
+  /* Les reglages sont ceux du lecteur : le suivant repart de ceux d'origine. */
+  function effacerReglages() { REGLAGES.forEach(function (g) { try { localStorage.removeItem(g[1]); } catch (e) {} }); }
   function oublier() {
-    passe = false; try { sessionStorage.removeItem(PASSE); } catch (e) {}
-    ecrire(null); compte = null; afficher();
+    effacerReglages();
+    try { sessionStorage.removeItem(VU); } catch (e) {}
+    ecrire(null); compte = null; location.reload();
   }
-  el('cpt-sortir').addEventListener('click', oublier);
+  el('cpt-sortir').addEventListener('click', function () {
+    this.disabled = true;
+    copier(true).then(function () { return envoyer(compte.mail, { action: 'deconnexion' }); }).catch(function () {}).then(oublier);
+  });
 
   /* Supprimer demande deux clics : le premier arme le bouton. */
   var suppr = el('cpt-supprimer'), arme = false;
@@ -271,11 +421,11 @@
   suppr.addEventListener('click', function () {
     if (!arme) { armer(true); return; }
     suppr.disabled = true; erreur('cpt-erreur2');
-    envoyer(compte.mail, { supprimer: true }).then(oublier, function (x) { armer(false); erreur('cpt-erreur2', texteErreur(x)); })
+    envoyer(compte.mail, { action: 'supprimer' }).then(oublier, function (x) { armer(false); if (x.message === 'inconnu') { perdu(); return; } erreur('cpt-erreur2', texteErreur(x)); })
       .then(function () { suppr.disabled = false; });
   });
 
-  /* ---------- Photo : recadree au carre et reduite, elle ne quitte pas le navigateur ---------- */
+  /* ---------- Photo : recadree au carre et reduite ---------- */
   el('cpt-photo').addEventListener('click', function () { el('cpt-fichier').click(); });
   el('cpt-fichier').addEventListener('change', function () {
     var f = this.files[0]; this.value = ''; if (!f) return;
@@ -286,7 +436,9 @@
       x.fillStyle = '#fff'; x.fillRect(0, 0, 160, 160);
       x.drawImage(img, (img.naturalWidth - n) / 2, (img.naturalHeight - n) / 2, n, n, 0, 0, 160, 160);
       URL.revokeObjectURL(url);
-      modifier({ photo: c.toDataURL('image/jpeg', 0.85) });
+      var q = 0.85, photo; /* le service accepte 30 000 caracteres */
+      do { photo = c.toDataURL('image/jpeg', q); q -= 0.1; } while (photo.length > 30000 && q > 0.1);
+      modifier({ photo: photo });
     };
     img.onerror = function () { URL.revokeObjectURL(url); erreur('cpt-erreur2', 'Cette image n\'a pas pu être lue.'); };
     img.src = url;
@@ -298,5 +450,6 @@
   });
   window.addEventListener('pageshow', function (e) { if (e.persisted) { compte = lire(); afficher(); } });
   afficher();
+  synchroniser();
 })();
 </script>

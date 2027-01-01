@@ -13,20 +13,20 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/gilet-en-evolution.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T22:49:00"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / L'intitulé (manuel PA20, juillet 2024, p. 7)
+### 1.1 / L'intitulé (manuel PA20, juillet 2024, p.[^page] 7)
 
-Le module Évolution, en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}), s'ouvre sur cette règle :
+Le module Évolution, en espace aquatique ouvert (EAO[^eao]), s'ouvre sur cette règle :
 
-> Toutes les compétences acquises en [EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"} devront être également maitrisées en EAO.
+> Toutes les compétences acquises en EAR[^ear] devront être également maitrisées en EAO.
 
 Il ajoute la compétence 8b : « Gérer sa flottabilité - Maitrise du gilet en évolution dans la zone de 12 à 18m ». Le manuel n'en donne que l'intitulé.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Ce qui vient de la compétence 8a
 
@@ -34,7 +34,7 @@ Comme toutes les compétences de l'EAR doivent être maîtrisées en EAO, les at
 
 -   **Objectifs** : gérer son niveau d'immersion en évolution, contrôler sa flottabilité en surface, optimiser son équilibre et ses déplacements (prévention de l'essoufflement et préservation de l'environnement).
 -   **Thèmes évalués** : gérer le volume d'air à la remontée avec les purges ; se stabiliser (relativement) en pleine eau avec le gilet ; utiliser l'inflateur et les purges au bon moment et en bonne quantité.
--   **Prérequis** : la ventilation et le réflexe expiratoire ([REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}), le poumon-ballast, la connaissance du fonctionnement du gilet.
+-   **Prérequis** : la ventilation et le réflexe expiratoire (REEB[^reeb]), le poumon-ballast, la connaissance du fonctionnement du gilet.
 
 ### 1.3 / Ce que disent les compétences voisines
 
@@ -44,7 +44,7 @@ Le gilet revient dans d'autres compétences du module Évolution :
 -   **Compétence 15** (assister un plongeur en difficulté) : elle demande d'« initier la remontée à l'aide du gilet » et cite la « maitrise du gilet (purges) » en prérequis. Le départ de la remontée « doit se faire majoritairement au gilet ».
 -   **Compétence 16** (planifier et évoluer en autonomie) : elle demande la « maîtrise du niveau d'immersion » et le maintien d'un palier de sécurité entre 6 et 3 m.
 
-### 1.4 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.4 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 La compétence 7, « Maîtriser la stabilisation avec un système de stabilisation gonflable », reprend le même travail, dans la zone des 35 m. Elle ajoute un objectif : **juger de son adaptation à la profondeur**.
 
@@ -56,7 +56,7 @@ La compétence s'appelait 7b, « Maîtrise de la stabilisation avec un système 
 
 ### 1.6 / Dans les livrets de certification
 
-Le livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} et le livret Plongeur Niveau 2 placent la compétence au point 8b du module Évolution (EAO), sous l'intitulé « Gérer sa flottabilité - Maîtrise du gilet en évolution ». **Les livrets ne mentionnent pas la zone de 12 à 18 m**, que donne le manuel.
+Le livret PA20[^pa20] et le livret Plongeur Niveau 2 placent la compétence au point 8b du module Évolution (EAO), sous l'intitulé « Gérer sa flottabilité - Maîtrise du gilet en évolution ». **Les livrets ne mentionnent pas la zone de 12 à 18 m**, que donne le manuel.
 
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationPA20]*\
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationP2]*
@@ -88,11 +88,13 @@ Le livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans 
 +-------------------------+-------------------------------------------+--------------------------------------------+
 : Le gilet à chaque moment de la plongée {tbl-colwidths="[22, 39, 39]" tbl-align="center" width=95% .bordered .striped}
 
-Ce tableau est un repère général : il traduit la loi de Boyle-Mariotte et la poussée d'Archimède, que le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} aborde en théorie (thèmes 17 et 19).
+Ce tableau est un repère général : il traduit la loi de Boyle-Mariotte et la poussée d'Archimède, que le PA20 aborde en théorie (thèmes 17 et 19).
+
+![Le gilet pendant la plongée, de la descente à la surface](../resources/images/le-gilet-pendant-la-plongee.svg){fig-align="center" width=85%}
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Ce qui change par rapport à la piscine
 
@@ -147,3 +149,21 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^reeb]: Remonter en expirant, embout en bouche.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.

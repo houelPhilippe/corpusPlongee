@@ -13,17 +13,19 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/poumon-ballast.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T22:38:00"
 ---
+
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectifs (manuel PA20, juillet 2024, p. 4)
+### 1.1 / Objectifs (manuel PA20, juillet 2024, p.[^page] 4)
 
 -   Gérer son niveau d'immersion en évoluant.
 -   Se préparer à tenir le palier de principe et à se déplacer en palanquée.
 -   Affiner son lestage et son équilibre, pour éviter l'essoufflement.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]* ↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués
 
@@ -35,23 +37,23 @@ date-modified: "2026-12-16T22:20:44"
 
 -   La maîtrise de la ventilation et le réflexe expiratoire.
 -   La maîtrise des purges du gilet.
--   La remontée en expiration, embout en bouche ([REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}, compétence 6).
+-   La remontée en expiration, embout en bouche (REEB[^reeb], compétence 6).
 
 ### 1.4 / Conditions de réalisation
 
 -   Sur un fond de **6 m maximum**.
--   Dans le module Savoir-faire fondamentaux, en espace aquatique restreint ([EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}).
+-   Dans le module Savoir-faire fondamentaux, en espace aquatique restreint (EAR[^ear]).
 
-Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}).
+Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert (EAO[^eao]).
 
 ### 1.5 / Une base pour la suite du PA20
 
-Le manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} cite la maîtrise du poumon-ballast comme prérequis de deux compétences :
+Le manuel PA20[^pa20] cite la maîtrise du poumon-ballast comme prérequis de deux compétences :
 
 -   8a : gérer sa flottabilité avec le gilet, en EAR ;
 -   14 : remonter à la surface à vitesse contrôlée.
 
-### 1.6 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.6 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 Le poumon-ballast n'y est pas une compétence à part. La compétence 7, « Maîtriser la stabilisation avec un système de stabilisation gonflable », a deux thèmes : la stabilisation en pleine eau avec le gilet, et la maîtrise du poumon-ballast et de la ventilation. Elle se fait dans la zone des 35 m.
 
@@ -91,17 +93,19 @@ Le livret PA20 et le livret Plongeur Niveau 2 (septembre 2025) placent la compé
 +---------------------+-------------------------------------+--------------------------------+
 : Inspirer, expirer {tbl-colwidths="[24, 38, 38]" tbl-align="center" width=95% .bordered .striped}
 
-Ce tableau est un repère général : il traduit la poussée d'Archimède, que le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} aborde en théorie (thème 19, flottabilité).
+Ce tableau est un repère général : il traduit la poussée d'Archimède, que le PA20 aborde en théorie (thème 19, flottabilité).
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Le principe
 
 -   Les poumons contiennent quelques litres d'air. En gonflant ou en vidant la cage thoracique, on change son volume, donc sa flottabilité.
 -   L'effet arrive avec un petit retard : on attend une ou deux secondes avant de juger s'il faut corriger.
 -   Le poumon-ballast sert aux petites corrections. Les grandes, celles qui viennent de la profondeur, se font au gilet.
+
+![Le principe du poumon-ballast : le volume, le retard, puis poumons ou gilet](../resources/images/poumon-ballast-principe.svg){fig-align="center" width=85%}
 
 ### 3.2 / Le bon lestage
 
@@ -117,6 +121,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 4.  Trouve la respiration qui te tient juste au-dessus du fond, sans le toucher.
 
 Le moniteur peut ensuite demander de monter ou de descendre d'un mètre, ou de passer au-dessus d'un obstacle, en n'utilisant que la respiration.
+
+![Le décollage du fond : inspirer, expirer, se stabiliser, puis passer un obstacle](../resources/images/decollage-du-fond.svg){fig-align="center" width=85%}
 
 ### 3.4 / Garder une ventilation saine
 
@@ -135,6 +141,8 @@ Le moniteur peut ensuite demander de monter ou de descendre d'un mètre, ou de p
 -   Puis stabilise-toi en pleine eau, d'abord près du fond, ensuite à mi-hauteur.
 -   En milieu naturel, sers-toi du poumon-ballast pour les petites corrections pendant l'exploration et au palier.
 
+![S'entraîner au poumon-ballast : du décollage en piscine au palier en milieu naturel](../resources/images/s-entrainer-au-poumon-ballast.svg){fig-align="center" width=85%}
+
 ## 4\. / Pour te tester
 
 1.  Sais-tu expliquer pourquoi tu montes en inspirant et tu descends en expirant ?
@@ -150,3 +158,21 @@ Le moniteur peut ensuite demander de monter ou de descendre d'un mètre, ou de p
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^reeb]: Remonter en expirant, embout en bouche.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.

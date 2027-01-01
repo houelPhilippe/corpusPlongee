@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
   <title>info-cours-plongee</title>
   <id>tag:editeur-markdown,2026:info-cours-plongee/</id>
-  <updated>2026-12-17T21:37:14.946950900+00:00</updated>
+  <updated>2026-12-31T01:42:51.737413300+00:00</updated>
   <link rel="self" href="flux.xml"/>
   <link rel="alternate" type="text/html" href="index.html"/>
   <author><name>info-cours-plongee</name></author>
@@ -11,203 +11,210 @@
     <title>Niveau 2 (P2) FSGT — **compétences à acquérir, dans l'ordre**</title>
     <link rel="alternate" type="text/html" href="niveau2/00-niveau2-fsgt-competences-chronologie.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/00-niveau2-fsgt-competences-chronologie.md</id>
-    <updated>2026-12-16T21:20:44.878707+00:00</updated>
-    <summary>Licence FSGT (ou carte saisonnière de 4 mois) et certificat médical de moins d'un an. Autorisation signée du représentant légal pour les mineurs. Qualification remise dès 14 ans ; prérogatives d'autonomie à partir de 16 ans. Tests en espace aquatique restreint (EAR) avant la première plongée en…</summary>
+    <updated>2026-12-30T20:54:28.550061700+00:00</updated>
+    <summary>Licence FSGT[^fsgt] (ou carte saisonnière de 4 mois) et certificat médical de moins d'un an. Autorisation signée du représentant légal pour les mineurs. Qualification remise dès 14 ans ; prérogatives d'autonomie à partir de 16 ans. Tests en espace aquatique restreint (EAR[^ear]) avant la première…</summary>
+  </entry>
+  <entry>
+    <title>Certification PA20 (Open Water) FSGT — **les compétences, module par module**</title>
+    <link rel="alternate" type="text/html" href="niveau2/00b-certification-pa20-competences-par-module-niveau2-fsgt.html"/>
+    <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/00b-certification-pa20-competences-par-module-niveau2-fsgt.md</id>
+    <updated>2026-12-30T20:54:28.560417800+00:00</updated>
+    <summary>Où : à la surface et à la descente. Avant de commencer : nager 50 m et tenir 10 min en surface, sans palmes, masque ni tuba.</summary>
   </entry>
   <entry>
     <title>compétence 01 du niveau 2 FSGT - **Connaître l'équipement**</title>
     <link rel="alternate" type="text/html" href="niveau2/01-equipement-a-connaitre-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/01-equipement-a-connaitre-niveau2-fsgt.md</id>
-    <updated>2026-12-16T22:02:07.441578900+00:00</updated>
-    <summary>Connaître le matériel nécessaire à la plongée en autonomie et ses caractéristiques, savoir l'utiliser, le monter et le démonter seul (manuel PA20, juillet 2024, p. 2).</summary>
+    <updated>2026-12-31T00:15:55.296355600+00:00</updated>
+    <summary>Connaître le matériel nécessaire à la plongée en autonomie et ses caractéristiques, savoir l'utiliser, le monter et le démonter seul (manuel PA20[^pa20], juillet 2024, p.[^page] 2).</summary>
   </entry>
   <entry>
     <title>compétence 02 du niveau 2 FSGT - **Se mettre à l'eau et sortir**</title>
     <link rel="alternate" type="text/html" href="niveau2/02-se-mettre-a-leau-et-sortir-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/02-se-mettre-a-leau-et-sortir-niveau2-fsgt.md</id>
-    <updated>2026-12-17T21:15:03.126785600+00:00</updated>
+    <updated>2026-12-30T20:54:28.581983200+00:00</updated>
     <summary>Entrer dans l'eau et en sortir sans appréhension et sans risque, en utilisant le gilet en surface. Adapter sa technique au type d'embarcation et aux conditions du milieu. Assurer sa sécurité et celle du groupe.</summary>
   </entry>
   <entry>
     <title>compétence 03 du niveau 2 FSGT - **Maîtriser les techniques d'immersion**</title>
     <link rel="alternate" type="text/html" href="niveau2/03-maitriser-techniques-immersion-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/03-maitriser-techniques-immersion-niveau2-fsgt.md</id>
-    <updated>2026-12-17T21:13:15.893006400+00:00</updated>
+    <updated>2026-12-31T01:41:31.218666500+00:00</updated>
     <summary>Acquérir de l'aisance à l'immersion, en limitant le risque d'essoufflement en surface.</summary>
   </entry>
   <entry>
     <title>compétence 04 du niveau 2 FSGT  - **Se déplacer en capelé**</title>
     <link rel="alternate" type="text/html" href="niveau2/04-se-deplacer-en-capele-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/04-se-deplacer-en-capele-niveau2-fsgt.md</id>
-    <updated>2026-12-17T21:37:14.946950900+00:00</updated>
+    <updated>2026-12-31T01:42:51.737413300+00:00</updated>
     <summary>Palmer efficacement, sans chercher la performance, en gérant bien son effort.</summary>
   </entry>
   <entry>
     <title>compétence 05 du niveau 2 FSGT  - **Lâcher et reprendre l'embout (LRE)**</title>
     <link rel="alternate" type="text/html" href="niveau2/05-lacher-et-reprendre-l-embout-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/05-lacher-et-reprendre-l-embout-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:46.367340500+00:00</updated>
+    <updated>2026-12-30T20:54:28.602436700+00:00</updated>
     <summary>Prévenir le risque de remontée incontrôlée, et donc de surpression pulmonaire, quand on perd son embout sans l'avoir voulu. Préparer les exercices de panne d'air (compétences 12 et 13 : source d'air de secours en receveur puis en donneur).</summary>
   </entry>
   <entry>
     <title>compétence 06 du niveau 2 FSGT  - **Remonter en expirant, embout en bouche (REEB)**</title>
     <link rel="alternate" type="text/html" href="niveau2/06-remonter-en-expirant-embout-en-bouche-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/06-remonter-en-expirant-embout-en-bouche-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:46.644304100+00:00</updated>
+    <updated>2026-12-30T21:02:02.673051100+00:00</updated>
     <summary>Prévenir le risque de remontée incontrôlée, et donc de surpression pulmonaire. Garder une réaction contrôlée.</summary>
   </entry>
   <entry>
     <title>compétence 07 du niveau 2 FSGT  - **Gérer sa flottabilité avec le poumon-ballast**</title>
     <link rel="alternate" type="text/html" href="niveau2/07-gerer-sa-flottabilite-poumon-ballast-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/07-gerer-sa-flottabilite-poumon-ballast-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:46.928402600+00:00</updated>
+    <updated>2026-12-30T21:38:08.463053600+00:00</updated>
     <summary>Gérer son niveau d'immersion en évoluant. Se préparer à tenir le palier de principe et à se déplacer en palanquée. Affiner son lestage et son équilibre, pour éviter l'essoufflement.</summary>
   </entry>
   <entry>
     <title>compétence 08a du niveau 2 FSGT  - **Gérer sa flottabilité avec le gilet, en EAR**</title>
     <link rel="alternate" type="text/html" href="niveau2/08a-gerer-sa-flottabilite-gilet-ear-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/08a-gerer-sa-flottabilite-gilet-ear-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:47.246127800+00:00</updated>
+    <updated>2026-12-30T21:48:40.486386+00:00</updated>
     <summary>Gérer son niveau d'immersion en évoluant. Contrôler sa flottabilité en surface. Optimiser son équilibre et ses déplacements, pour éviter l'essoufflement et préserver l'environnement.</summary>
   </entry>
   <entry>
     <title>compétence 08b du niveau 2 FSGT  - **Gérer sa flottabilité avec le gilet, en évolution**</title>
     <link rel="alternate" type="text/html" href="niveau2/08b-gerer-sa-flottabilite-gilet-en-evolution-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/08b-gerer-sa-flottabilite-gilet-en-evolution-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:47.559816200+00:00</updated>
-    <summary>Le module Évolution, en espace aquatique ouvert (EAO), s'ouvre sur cette règle :</summary>
+    <updated>2026-12-30T21:48:40.494970800+00:00</updated>
+    <summary>Le module Évolution, en espace aquatique ouvert (EAO[^eao]), s'ouvre sur cette règle :</summary>
   </entry>
   <entry>
     <title>compétence 09a du niveau 2 FSGT  - Vider son masque après retrait (VDM), en EAR</title>
     <link rel="alternate" type="text/html" href="niveau2/09a-vider-son-masque-apres-retrait-ear-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/09a-vider-son-masque-apres-retrait-ear-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:47.859536100+00:00</updated>
+    <updated>2026-12-30T22:10:09.698495800+00:00</updated>
     <summary>Prévenir le risque de remontée incontrôlée, et donc de surpression pulmonaire, quand le masque se remplit sans prévenir, en continuant à respirer calmement.</summary>
   </entry>
   <entry>
     <title>compétence 09b du niveau 2 FSGT  - Vider son masque en évolution, après un remplissage sans retrait</title>
     <link rel="alternate" type="text/html" href="niveau2/09b-vider-son-masque-en-evolution-sans-retrait-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/09b-vider-son-masque-en-evolution-sans-retrait-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:48.193327600+00:00</updated>
-    <summary>Le module Évolution, en espace aquatique ouvert (EAO), s'ouvre sur cette règle :</summary>
+    <updated>2026-12-30T22:10:09.738796100+00:00</updated>
+    <summary>Le module Évolution, en espace aquatique ouvert (EAO[^eao]), s'ouvre sur cette règle :</summary>
   </entry>
   <entry>
     <title>compétence 10a du niveau 2 FSGT  - Interpréter les signes conventionnels, en EAR</title>
     <link rel="alternate" type="text/html" href="niveau2/10a-interpreter-les-signes-conventionnels-ear-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/10a-interpreter-les-signes-conventionnels-ear-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:48.478377100+00:00</updated>
+    <updated>2026-12-30T22:10:19.715616+00:00</updated>
     <summary>Connaître les signes, sans intervention directe demandée, sauf en cas de panne d'air. Être capable d'informer le moniteur du problème rencontré et de répondre à ses questions.</summary>
   </entry>
   <entry>
     <title>compétence 10b du niveau 2 FSGT  - Interpréter les signes conventionnels, en évolution</title>
     <link rel="alternate" type="text/html" href="niveau2/10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:48.808365900+00:00</updated>
-    <summary>Le module Évolution, en espace aquatique ouvert (EAO), s'ouvre sur cette règle :</summary>
+    <updated>2026-12-30T22:10:19.736018700+00:00</updated>
+    <summary>Le module Évolution, en espace aquatique ouvert (EAO[^eao]), s'ouvre sur cette règle :</summary>
   </entry>
   <entry>
     <title>compétence 11 du niveau 2 FSGT  - Récupérer son détendeur en immersion</title>
     <link rel="alternate" type="text/html" href="niveau2/11-recuperer-son-detendeur-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/11-recuperer-son-detendeur-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:49.088357600+00:00</updated>
+    <updated>2026-12-30T22:19:01.379362300+00:00</updated>
     <summary>Prévenir le risque de panique quand on perd son détendeur (le 2^e^ étage), à la suite d'un coup de palme ou d'autre chose.</summary>
   </entry>
   <entry>
     <title>compétence 12 du niveau 2 FSGT  - Utiliser une source d'air de secours, en receveur</title>
     <link rel="alternate" type="text/html" href="niveau2/12-utiliser-une-source-d-air-de-secours-receveur-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/12-utiliser-une-source-d-air-de-secours-receveur-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:49.396949300+00:00</updated>
+    <updated>2026-12-30T22:31:24.080621100+00:00</updated>
     <summary>Le receveur est le plongeur en panne d'air, qui prend l'air d'un autre. Le donneur est celui qui lui fournit cet air, avec sa source d'air de secours, en général son octopus (un second détendeur branché sur sa bouteille).</summary>
   </entry>
   <entry>
     <title>compétence 13 du niveau 2 FSGT  - Utiliser une source d'air de secours, en donneur</title>
     <link rel="alternate" type="text/html" href="niveau2/13-utiliser-une-source-d-air-de-secours-donneur-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/13-utiliser-une-source-d-air-de-secours-donneur-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:49.681379100+00:00</updated>
+    <updated>2026-12-30T22:38:27.807922900+00:00</updated>
     <summary>Le donneur est le plongeur qui fournit de l'air à un équipier en panne d'air, avec sa source d'air de secours, en général son octopus (un second détendeur branché sur sa bouteille). Le receveur est le plongeur en panne d'air.</summary>
   </entry>
   <entry>
     <title>compétence 14 du niveau 2 FSGT  - Remonter à la surface à vitesse contrôlée</title>
     <link rel="alternate" type="text/html" href="niveau2/14-remonter-a-vitesse-controlee-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/14-remonter-a-vitesse-controlee-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:50.000991+00:00</updated>
+    <updated>2026-12-30T22:47:27.164844100+00:00</updated>
     <summary>Gestion personnelle de la vitesse de remontée dans des conditions sécuritaires sans l'aide d'instrument.</summary>
   </entry>
   <entry>
     <title>compétence 15 du niveau 2 FSGT  - Assister un plongeur en difficulté et le remonter à vitesse contrôlée</title>
     <link rel="alternate" type="text/html" href="niveau2/15-assister-un-plongeur-en-difficulte-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/15-assister-un-plongeur-en-difficulte-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:46:10.253073800+00:00</updated>
+    <updated>2026-12-30T22:57:14.702785900+00:00</updated>
     <summary>Prendre en charge 1 équipier, victime d'un malaise ou d'un essoufflement, ou d'une panne d'air et le ramener jusqu'à la surface en évitant toute situation aggravante pour l'équipe.</summary>
   </entry>
   <entry>
     <title>compétence 16 du niveau 2 FSGT  - Planifier, organiser et évoluer de façon autonome</title>
     <link rel="alternate" type="text/html" href="niveau2/16-planifier-organiser-evoluer-en-autonomie-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/16-planifier-organiser-evoluer-en-autonomie-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:50.649292500+00:00</updated>
-    <summary>Le PA20 est un plongeur qui a acquis les compétences pour évoluer en autonomie, conformément aux directives du directeur de plongée et à la réglementation. Les plongées en autonomie sont réalisées :</summary>
+    <updated>2026-12-30T23:05:49.743661+00:00</updated>
+    <summary>Le PA20[^pa20] est un plongeur qui a acquis les compétences pour évoluer en autonomie, conformément aux directives du directeur de plongée et à la réglementation. Les plongées en autonomie sont réalisées :</summary>
   </entry>
   <entry>
     <title>thème 17 du niveau 2 FSGT  - Pression, compressibilité des gaz, sons et lumière</title>
     <link rel="alternate" type="text/html" href="niveau2/17-pression-compressibilite-sons-lumiere-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/17-pression-compressibilite-sons-lumiere-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:50.980117100+00:00</updated>
+    <updated>2026-12-30T20:54:28.701788200+00:00</updated>
     <summary>Le module Théorie, « à l'écrit ou à l'oral », s'ouvre sur le thème 17 :</summary>
   </entry>
   <entry>
     <title>thème 18 du niveau 2 FSGT  - Barotraumatismes (masque, oreilles, sinus, dents, surpression pulmonaire)</title>
     <link rel="alternate" type="text/html" href="niveau2/18-barotraumatismes-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/18-barotraumatismes-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:51.259955700+00:00</updated>
+    <updated>2026-12-30T20:54:28.707429100+00:00</updated>
     <summary>Le thème 18 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
   <entry>
     <title>thème 19 du niveau 2 FSGT  - Flottabilité (poussée d'Archimède, poids apparent)</title>
     <link rel="alternate" type="text/html" href="niveau2/19-flottabilite-archimede-poids-apparent-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/19-flottabilite-archimede-poids-apparent-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:51.575568100+00:00</updated>
+    <updated>2026-12-30T20:54:28.716360400+00:00</updated>
     <summary>Le thème 19 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
   <entry>
     <title>thème 20 du niveau 2 FSGT  - Désaturation (azote, courbe de sécurité, vitesse et paliers, tables et ordinateurs)</title>
     <link rel="alternate" type="text/html" href="niveau2/20-desaturation-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/20-desaturation-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:51.872270300+00:00</updated>
+    <updated>2026-12-30T20:54:28.723361400+00:00</updated>
     <summary>Le thème 20 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
   <entry>
     <title>thème 21 du niveau 2 FSGT  - Prévention des risques (essoufflement, froid, piqûres, ADD, stress, médicaments, drogues, alcool, narcose, hypercapnie, O2)</title>
     <link rel="alternate" type="text/html" href="niveau2/21-prevention-des-risques-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/21-prevention-des-risques-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:52.159540900+00:00</updated>
+    <updated>2026-12-30T20:54:28.731101+00:00</updated>
     <summary>Le thème 21 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
   <entry>
     <title>thème 22 du niveau 2 FSGT  - Déroulement d'une plongée d'exploration, avec procédures en cas de perte de palanquée</title>
     <link rel="alternate" type="text/html" href="niveau2/22-deroulement-plongee-exploration-perte-de-palanquee-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/22-deroulement-plongee-exploration-perte-de-palanquee-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:58:24.550752500+00:00</updated>
+    <updated>2026-12-30T20:54:28.738492900+00:00</updated>
     <summary>Le thème 22 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
   <entry>
     <title>thème 23 du niveau 2 FSGT  - Matériel du plongeur : hygiène et entretien</title>
     <link rel="alternate" type="text/html" href="niveau2/23-materiel-du-plongeur-hygiene-entretien-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/23-materiel-du-plongeur-hygiene-entretien-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:52.836249100+00:00</updated>
+    <updated>2026-12-30T20:54:28.747494300+00:00</updated>
     <summary>Le thème 23 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
   <entry>
     <title>thème 24 du niveau 2 FSGT  - Prérogatives du niveau et documents à fournir pour plonger</title>
     <link rel="alternate" type="text/html" href="niveau2/24-prerogatives-et-documents-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/24-prerogatives-et-documents-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:53.159996+00:00</updated>
+    <updated>2026-12-30T20:54:28.755493200+00:00</updated>
     <summary>Le thème 24 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
   <entry>
     <title>thème 25 du niveau 2 FSGT  - Découverte et préservation des petits fonds</title>
     <link rel="alternate" type="text/html" href="niveau2/25-decouverte-et-preservation-des-petits-fonds-niveau2-fsgt.html"/>
     <id>tag:editeur-markdown,2026:info-cours-plongee/niveau2/25-decouverte-et-preservation-des-petits-fonds-niveau2-fsgt.md</id>
-    <updated>2026-12-16T21:20:53.441889+00:00</updated>
+    <updated>2026-12-30T20:54:28.762689200+00:00</updated>
     <summary>Le thème 25 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :</summary>
   </entry>
 </feed>

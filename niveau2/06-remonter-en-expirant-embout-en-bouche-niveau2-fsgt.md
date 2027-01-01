@@ -13,16 +13,18 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/remonter-en-expirant.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T22:02:02"
 ---
+
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectifs (manuel PA20, juillet 2024, p. 4)
+### 1.1 / Objectifs (manuel PA20, juillet 2024, p.[^page] 4)
 
 -   Prévenir le risque de remontée incontrôlée, et donc de surpression pulmonaire.
 -   Garder une réaction contrôlée.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]* ↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf. Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thème évalué
 
@@ -30,7 +32,7 @@ date-modified: "2026-12-16T22:20:44"
 
 ### 1.3 / Prérequis
 
-Le réflexe expiratoire en statique, travaillé avec le [LRE]{.comment comment-text="Lâcher et reprendre l'embout"} (compétence 5).
+Le réflexe expiratoire en statique, travaillé avec le LRE[^lre] (compétence 5).
 
 ### 1.4 / Conditions de réalisation
 
@@ -38,11 +40,11 @@ Le réflexe expiratoire en statique, travaillé avec le [LRE]{.comment comment-t
 -   Remonter d'une profondeur de **3 à 5 m**.
 -   **Gilet vide.**
 
-La compétence fait partie du module Savoir-faire fondamentaux, en espace aquatique restreint ([EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}). Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}).
+La compétence fait partie du module Savoir-faire fondamentaux, en espace aquatique restreint (EAR[^ear]). Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert (EAO[^eao]).
 
 ### 1.5 / Une base pour la suite du PA20
 
-Le manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} cite la [REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}, ou le réflexe expiratoire qu'elle installe, comme prérequis de plusieurs compétences :
+Le manuel PA20[^pa20] cite la REEB[^reeb], ou le réflexe expiratoire qu'elle installe, comme prérequis de plusieurs compétences :
 
 -   7 : gérer sa flottabilité avec le poumon-ballast ;
 -   8a : gérer sa flottabilité avec le gilet, en EAR ;
@@ -51,7 +53,7 @@ Le manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans 
 
 La remontée à vitesse contrôlée (compétence 14) demande aussi le réflexe expiratoire.
 
-### 1.6 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.6 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 La REEB n'y est pas une compétence à part. Le réflexe expiratoire figure parmi les thèmes de la compétence 9, « Maîtriser la remontée à vitesse contrôlée de l'espace 0-40 m », avec la gestion de l'air du gilet, la régularité de la vitesse et l'approche de la surface.
 
@@ -59,7 +61,7 @@ La REEB n'y est pas une compétence à part. Le réflexe expiratoire figure parm
 
 ### 1.7 / Dans le manuel de 2012 (version 8)
 
--   **Au [PE12]{.comment comment-text="Plongeur encadré à 12 m"}**, la REEB était déjà une compétence à part : remonter en expiration, embout en bouche, d'une profondeur de 3 à 5 m, sur un fond de 6 m maximum.
+-   **Au PE12[^pe12]**, la REEB était déjà une compétence à part : remonter en expiration, embout en bouche, d'une profondeur de 3 à 5 m, sur un fond de 6 m maximum.
 -   **Au PA20**, elle était associée au LRE dans un seul savoir-faire : « Lâcher et reprise d'embout + remonter en expiration embout en bouche d'une profondeur de 3 à 5 m ».
 
 Depuis 2024, le LRE (5) et la REEB (6) sont deux compétences distinctes du PA20. Le gilet vide n'apparaissait pas dans les conditions de 2012.
@@ -92,7 +94,7 @@ Le livret PA20 et le livret Plongeur Niveau 2 (septembre 2025) placent la compé
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Pourquoi expirer en remontant
 
@@ -118,7 +120,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ### 3.4 / Déroulé courant de l'exercice
 
-1.  Le moniteur fait le signe de l'exercice. Tu réponds « OK ».
+1.  Le moniteur fait le signe de l'exercice. Tu réponds « OK[^ok] ».
 2.  Tu vérifies que ton gilet est vide.
 3.  Tu prends une inspiration normale, pas forcée.
 4.  Tu remontes en palmant doucement, en regardant ton moniteur, et tu expires lentement en continu : un filet de bulles régulier, par exemple en faisant un « ooo » ou un « aaa » dans le détendeur.
@@ -135,8 +137,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ### 3.6 / S'entraîner
 
--   Commence par le [LRE]{.comment comment-text="Lâcher et reprendre l'embout"}, qui installe le réflexe expiratoire sans bouger.
--   Fais la [REEB]{.comment comment-text="Remonter en expirant, embout en bouche"} d'abord depuis 3 m, puis depuis 5 m.
+-   Commence par le LRE, qui installe le réflexe expiratoire sans bouger.
+-   Fais la REEB d'abord depuis 3 m, puis depuis 5 m.
 -   Garde ce réflexe pour toutes les remontées : ne jamais bloquer sa respiration.
 
 ## 4\. / Pour te tester
@@ -154,3 +156,27 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^reeb]: Remonter en expirant, embout en bouche.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pe12]: Plongeur encadré à 12 m.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.

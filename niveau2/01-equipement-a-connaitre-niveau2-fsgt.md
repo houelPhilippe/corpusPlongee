@@ -14,10 +14,10 @@ date-modified: "2026-12-16T23:02:07"
 
 ### 1.1 / Objectif
 
-Connaître le matériel nécessaire à la plongée en autonomie et ses caractéristiques, savoir l'utiliser, le monter et le démonter seul (manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}, juillet 2024, p. 2). 
+Connaître le matériel nécessaire à la plongée en autonomie et ses caractéristiques, savoir l'utiliser, le monter et le démonter seul (manuel PA20[^pa20], juillet 2024, p.[^page] 2). 
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée Commission Formation – CFA Plongée [@PA20, p. 2]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}  [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée Commission Formation – CFA Plongée [@PA20, p. 2]*\
+↪ *Cf. FSGT[^fsgt]  [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués (manuel PA20, 2024)
 
@@ -38,7 +38,7 @@ La compétence s'intitule « Connaître et utiliser les équipements individuels
 +-------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Où                                        | Ce que cela ajoute                                                                                                                                                                                                                                                                                                                                                                                                                                |
 +===========================================+===================================================================================================================================================================================================================================================================================================================================================================================================================================================+
-| Théorie PA20, thème 23                    | « Matériel du plongeur » : hygiène et entretien. À comprendre avant la première plongée en [EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}.                                                                                                                                                                                                                                           |
+| Théorie PA20, thème 23                    | « Matériel du plongeur » : hygiène et entretien. À comprendre avant la première plongée en EAO[^eao].                                                                                                                                                                                                                                                                                                                                             |
 +-------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Compétence 2 (PA20)                       | S'entraîner à mettre et retirer le scaphandre sur le bateau et dans l'eau, récupérer son détendeur, actionner le système de largage du lestage en surface.                                                                                                                                                                                                                                                                                        |
 +-------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -61,7 +61,7 @@ Le livret de certification PA20 ne détaille pas non plus cette compétence : il
 
 ## 2\. / Le matériel à connaître
 
-La liste suivante se déduit des thèmes évalués par la [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Les remarques sur chaque élément sont des repères généraux.
+La liste suivante se déduit des thèmes évalués par la FSGT. Les remarques sur chaque élément sont des repères généraux.
 
 2.1 Liste détaillée, vue d'ensemble
 
@@ -98,16 +98,16 @@ La liste suivante se déduit des thèmes évalués par la [FSGT]{.comment commen
 
 ### 2.1 / Bloc (bouteille) et robinet
 
-![Bloc (bouteille)](../resources/images/bloc-de-plongee.svg){fig-align="center" width=75%}
+![Le bloc : ses parties, ses marquages, l'ouverture du robinet, les raccords étrier et DIN](../resources/images/bloc-de-plongee.svg){fig-align="center" width=85%}
 
 -   Savoir lire les marquages : volume, pression de service, dates de contrôle.
 -   Savoir qu'un bloc fait l'objet d'une inspection visuelle périodique et d'une requalification réglementaire.
 -   Connaître le robinet, son ouverture progressive et son sens de fermeture.
--   Connaître le type de raccord (étrier ou [DIN]{.comment comment-text="Du nom de l'institut allemand de normalisation : raccord où le détendeur se visse dans le robinet du bloc"}) et le sanglage du bloc au gilet.
+-   Connaître le type de raccord (étrier ou DIN[^din]) et le sanglage du bloc au gilet.
 
 ### 2.2 / Détendeur et octopus \[FSGT : octopus cité\]
 
-![Détendeur et octopus](../resources/images/detendeur.svg){fig-align="center" width=60%}
+![Le détendeur et l'octopus : les deux étages, les quatre flexibles, l'octopus, le bouchon avant le rinçage](../resources/images/detendeur.svg){fig-align="center" width=85%}
 
 -   Premier étage (fixé au robinet) et second étage (embout).
 -   Octopus : second détendeur, repérable et accessible, qu'on donne à un équipier en panne d'air.
@@ -116,7 +116,7 @@ La liste suivante se déduit des thèmes évalués par la [FSGT]{.comment commen
 
 ### 2.3 / Gilet stabilisateur \[FSGT : gilet cité pour le lestage et l'octopus, compétences 8a et 8b\]
 
-![Gilet stabilisateur](../resources/images/gilet-stabilisateur.svg){fig-align="center" width=60%}
+![Le gilet : gonfler, purger, la soupape de surpression, la sangle et les boucles](../resources/images/gilet-stabilisateur.svg){fig-align="center" width=85%}
 
 -   Gonflage à l'air comprimé, gonflage à la bouche, purges (haute et basse).
 -   Soupape de surpression.
@@ -125,14 +125,14 @@ La liste suivante se déduit des thèmes évalués par la [FSGT]{.comment commen
 
 ### 2.4 / Lestage \[FSGT\]
 
-![Lestage](../resources/images/lestage.svg){fig-align="center" width=60%}
+![Le lestage : la ceinture, les poches du gilet, larguer d'un seul geste, le remettre](../resources/images/lestage.svg){fig-align="center" width=85%}
 
 -   Ceinture ou poches de lest.
 -   Quand le lestage est à largage rapide, savoir le larguer d'un seul geste et le remettre, notamment en surface (compétence 2).
 
 ### 2.5 / Masque, tuba, palmes \[FSGT\]
 
-![Masque, tuba, palmes](../resources/images/masque-tuba-palmes.svg){fig-align="center" width=60%}
+![Masque, tuba, palmes : essayer le masque, respirer au tuba, choisir ses palmes, entretenir le masque](../resources/images/masque-tuba-palmes.svg){fig-align="center" width=85%}
 
 -   Masque adapté à son visage, étanche, entretenu (buée, désinfection).
 -   Tuba utilisé en surface.
@@ -140,17 +140,17 @@ La liste suivante se déduit des thèmes évalués par la [FSGT]{.comment commen
 
 ### 2.6 / Combinaison \[FSGT\]
 
-![Combinaison](../resources/images/combinaison.svg){fig-align="center" width=60%}
+![La combinaison : ses parties, comment elle tient chaud, la choisir selon l'eau, l'ajuster](../resources/images/combinaison.svg){fig-align="center" width=85%}
 
 -   Choix selon la température de l'eau, ajustement, entretien.
 
 ### 2.7 / Instruments de contrôle \[FSGT 2012 \]
 
-![Instruments de contrôle](../resources/images/instruments-de-plongee.svg){fig-align="center" width=60%}
+![Les instruments : le manomètre, la montre et le profondimètre, l'ordinateur, le parachute de palier](../resources/images/instruments-de-plongee.svg){fig-align="center" width=85%}
 
 -   Manomètre submersible : lecture de la pression restante.
 -   Moyen de mesurer la profondeur et la durée : montre et profondimètre, ou ordinateur de plongée.
--   Ordinateur de plongée : cité comme « éventuel » par le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"}. Le thème théorique « Matériel et ordinateur » figure dans le manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} de 2012.
+-   Ordinateur de plongée : cité comme « éventuel » par le manuel PE40[^pe40]. Le thème théorique « Matériel et ordinateur » figure dans le manuel PA20 de 2012.
 -   Parachute de palier : l'épreuve de synthèse du PA20 de 2012 en prévoit l'utilisation.
 
 ### 2.8 / Matériel de secours \[FSGT 2012\]
@@ -235,3 +235,19 @@ Si tu veux t'auto-évaluer avant l'évaluation :
 
 ::: {#refs}
 :::
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^din]: Du nom de l'institut allemand de normalisation : raccord où le détendeur se visse dans le robinet du bloc.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.

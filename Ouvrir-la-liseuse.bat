@@ -84,7 +84,7 @@ rem    --bind 127.0.0.1 evite l'alerte pare-feu Windows.
 rem    --directory : le repertoire courant reste celui du .bat (necessaire
 rem    pour lire settings.json ci-dessus), seule la racine web change.
 rem    conf\serveur.py fait la meme chose que "http.server", et enregistre en
-rem    plus les lecteurs qui se connectent (donnees\lecteurs.csv).
+rem    plus les lecteurs qui se connectent (un fichier JSON chacun, donnees\lecteurs).
 if exist "conf\serveur.py" (
   %PY% "conf\serveur.py" %PORT% "%SERVE_DIR%"
 ) else (

@@ -12,7 +12,7 @@ Modèle de commande HTML pour le fichier index.md
 
 ```
 pandoc {fichier} -f markdown -t html5 --standalone --template=conf/modele-accueil.template.html 
---metadata-file=conf/bibliotheque.yaml -o {sortie}
+--metadata-file=conf/bibliotheque.yaml --metadata-file=conf/nouveautes.yaml -o {sortie}
 ```
 
 ## Modèle de commande PDF

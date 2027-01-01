@@ -17,7 +17,7 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 19 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
@@ -25,28 +25,28 @@ Le thème 19 du module Théorie, « à l'écrit ou à l'oral », est formulé ai
 
 Comme pour le thème 17, le mot « élémentaires » compte : on attend que tu comprennes pourquoi tu flottes ou tu coules, et comment tu le règles, pas des calculs compliqués.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et évaluation
 
 -   **Finalité** du module : donner les connaissances de base pour comprendre les phénomènes propres à l'immersion.
 -   **Évaluation** : à l'écrit ou à l'oral ; l'oral de type questions / réponses simples est préconisé.
--   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"})**.
+-   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert (EAO[^eao])**.
 
 ### 1.3 / Le lien avec les compétences pratiques
 
-Trois compétences du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} s'intitulent « Gérer sa flottabilité » :
+Trois compétences du PA20[^pa20] s'intitulent « Gérer sa flottabilité » :
 
 -   **7** : maîtrise du poumon-ballast ;
--   **8a** : maîtrise du gilet en [EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"} ;
+-   **8a** : maîtrise du gilet en EAR[^ear] ;
 -   **8b** : maîtrise du gilet en évolution.
 
 La compétence 3 (techniques d'immersion) demande aussi un **lestage normal**, qui permet de tenir le palier à 3 m. Le thème 19 en est la théorie.
 
 ### 1.4 / Dans le manuel PE40 (septembre 2022)
 
-Le module Théorie du [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} ne reprend pas ce thème.
+Le module Théorie du PE40[^pe40] ne reprend pas ce thème.
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
@@ -84,7 +84,7 @@ Le tableau est un repère général : il n'est pas tiré du manuel.
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / La poussée d'Archimède
 
@@ -114,7 +114,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 ### 3.4 / Ce qui change le poids
 
 -   **Le lest** : des plombs, à la ceinture ou dans le gilet, compensent la flottabilité de la combinaison et du corps.
--   **L'air de la bouteille** : il pèse. Un bloc de 12 L gonflé à 200 bars contient environ 3 kg d'air. À la fin de la plongée, la bouteille presque vide est plus légère : le plongeur l'est aussi.
+-   **L'air de la bouteille** : il pèse. Un bloc de 12 L gonflé à 200 bars[^bar] contient environ 3 kg d'air. À la fin de la plongée, la bouteille presque vide est plus légère : le plongeur l'est aussi.
 
 ### 3.5 / Bien se lester
 
@@ -158,3 +158,21 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^bar]: Unité de pression : 1 bar correspond à peu près à la pression de l'air au niveau de la mer.

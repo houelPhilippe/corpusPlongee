@@ -13,15 +13,15 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/vidage-de-masque.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T22:57:00"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectif (manuel PA20, juillet 2024, p. 5)
+### 1.1 / Objectif (manuel PA20, juillet 2024, p.[^page] 5)
 
 Prévenir le risque de remontée incontrôlée, et donc de surpression pulmonaire, quand le masque se remplit sans prévenir, **en continuant à respirer calmement**.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]* ↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]* ↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués
 
@@ -34,17 +34,17 @@ Prévenir le risque de remontée incontrôlée, et donc de surpression pulmonair
 
 -   La dissociation bucco-nasale : respirer par la bouche sans inspirer par le nez.
 -   Le réflexe expiratoire.
--   La remontée en expiration, embout en bouche ([REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}, compétence 6).
+-   La remontée en expiration, embout en bouche (REEB[^reeb], compétence 6).
 
 ### 1.4 / Conditions de réalisation
 
-Dans l'espace proche ([EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}), l'élève retire son masque **lui-même, dès le signe du moniteur**, puis le remet et le vide.
+Dans l'espace proche (EAR[^ear]), l'élève retire son masque **lui-même, dès le signe du moniteur**, puis le remet et le vide.
 
-Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}).
+Comme toutes les compétences de l'EAR, elle doit être acquise en EAR avant d'être mise en œuvre en espace aquatique ouvert (EAO[^eao]).
 
 ### 1.5 / La suite : la compétence 9b, en EAO
 
-Le module Évolution du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} demande ensuite de vider son masque **en évoluant, après un remplissage sans retrait**. Les sources ne donnent pas la même zone de profondeur :
+Le module Évolution du PA20[^pa20] demande ensuite de vider son masque **en évoluant, après un remplissage sans retrait**. Les sources ne donnent pas la même zone de profondeur :
 
 -   le manuel PA20 (juillet 2024) indique la zone de **12 à 18 m** ;
 -   les livrets PA20 et Plongeur Niveau 2 (septembre 2025) indiquent la zone de **4 à 12 m**.
@@ -55,7 +55,7 @@ Voir la [fiche de la compétence 9b](09b-vider-son-masque-en-evolution-sans-retr
 
 ### 1.6 / Dans le manuel PE40 (septembre 2022)
 
-La compétence 6, « Réaliser un Vidage De Masque ([VDM]{.comment comment-text="Vidage de masque : évacuer l'eau entrée dans le masque"}) », reprend l'exercice dans la zone des 35 m, en pleine eau et sans changer de profondeur.
+La compétence 6, « Réaliser un Vidage De Masque (VDM[^vdm]) », reprend l'exercice dans la zone des 35 m, en pleine eau et sans changer de profondeur.
 
 -   **Objectifs** : prévenir les remontées incontrôlées lors d'un remplissage inopiné du masque, et juger de l'adaptation à la profondeur.
 -   **Thèmes évalués** : réaction contrôlée, vidage intégral, maîtrise de la ventilation, maintien de l'équilibre.
@@ -100,9 +100,11 @@ Le livret PA20 et le livret Plongeur Niveau 2 (septembre 2025) placent la compé
 
 Le tableau est un repère général : le manuel ne décrit pas les gestes.
 
+![Les quatre temps : retirer, respirer sans masque, remettre, vider](../resources/images/vidage-de-masque-quatre-temps.svg){fig-align="center" width=85%}
+
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Pourquoi cet exercice
 
@@ -115,6 +117,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   Elle se travaille d'abord en surface, visage dans l'eau, puis sur le fond.
 -   Si l'eau gêne, on peut souffler un peu par le nez à chaque expiration : l'eau ne peut pas entrer.
 
+![Sans masque : respirer par la bouche, jamais inspirer par le nez](../resources/images/respirer-sans-masque.svg){fig-align="center" width=85%}
+
 ### 3.3 / Vider son masque
 
 1.  Le masque est en place, la sangle derrière la tête.
@@ -122,6 +126,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 3.  Incline un peu la tête vers l'arrière.
 4.  Souffle doucement et longtemps par le nez : l'air prend la place de l'eau, qui sort par le bas.
 5.  Recommence si besoin, après une inspiration par la bouche.
+
+![Vider son masque : tenir le haut, incliner la tête, souffler par le nez](../resources/images/vider-son-masque.svg){fig-align="center" width=85%}
 
 ### 3.4 / Garder le contrôle
 
@@ -139,8 +145,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 ### 3.6 / Lien avec les autres compétences
 
 -   **Techniques d'immersion (compétence 3)** : la gestion du placage de masque utilise le même geste, souffler par le nez.
--   **[9b, en [EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}](09b-vider-son-masque-en-evolution-sans-retrait-niveau2-fsgt.md){target="_blank"}** : vider un masque rempli sans l'avoir retiré, en évoluant.
--   **[PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"}** : le même exercice vers 35 m, en pleine eau.
+-   **[9b, en EAO](09b-vider-son-masque-en-evolution-sans-retrait-niveau2-fsgt.md){target="_blank"}** : vider un masque rempli sans l'avoir retiré, en évoluant.
+-   **PE40[^pe40]** : le même exercice vers 35 m, en pleine eau.
 
 ## 4\. / Pour te tester
 
@@ -157,3 +163,23 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^reeb]: Remonter en expirant, embout en bouche.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^vdm]: Vidage de masque : évacuer l'eau entrée dans le masque.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.

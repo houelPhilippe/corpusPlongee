@@ -105,7 +105,7 @@ local function caption_of(block)
 end
 
 local function inline_to(inlines, format)
-  return pandoc.write(pandoc.Pandoc({ pandoc.Plain(inlines) }), format):gsub('%s+$', '')
+  return pandoc.write(pandoc.Pandoc({ pandoc.Plain(inlines) }), format):gsub('[ \t\r\n]+$', '')
 end
 
 local function xml_escape(text)

@@ -18,7 +18,7 @@ date-modified: "2026-12-16T22:58:24"
 
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 22 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
@@ -26,21 +26,21 @@ Le thème 22 du module Théorie, « à l'écrit ou à l'oral », est formulé ai
 
 Le manuel découpe donc la plongée en sept étapes, de la préparation aux actions après la plongée.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et évaluation
 
 -   **Finalité** du module : donner les connaissances de base pour comprendre les phénomènes propres à l'immersion.
 -   **Évaluation** : à l'écrit ou à l'oral ; l'oral de type questions / réponses simples est préconisé.
--   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"})**.
+-   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert (EAO[^eao])**.
 
 ### 1.3 / La pratique : la compétence 16 du PA20
 
 La compétence 16, « Planifier, organiser et évoluer de façon autonome », met ce thème en pratique. Ses préconisations pédagogiques citent notamment :
 
 -   les vérifications préliminaires sur soi-même et ses coéquipiers ;
--   la planification (temps, trajet, profondeur et profil sécuritaire) et le briefing, en prenant en compte les consignes du directeur de plongée ([DP]{.comment comment-text="Directeur de plongée : il organise la sortie et en fixe les consignes"}) ;
+-   la planification (temps, trajet, profondeur et profil sécuritaire) et le briefing, en prenant en compte les consignes du directeur de plongée (DP[^dp]) ;
 -   la surveillance mutuelle et la cohésion de la palanquée ;
 -   le contrôle régulier des paramètres : profondeur, autonomie en air et temps de plongée ;
 -   l'orientation en immersion, avec le milieu et éventuellement les instruments ;
@@ -50,7 +50,7 @@ La compétence 16, « Planifier, organiser et évoluer de façon autonome », me
 
 Elle est évaluée en fin de formation, dans la zone des 18 m.
 
-### 1.4 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.4 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 La compétence 10, « Maîtriser l'évolution en palanquée et les procédures de sécurité », cite la « connaissance des procédures de sécurité en cas de perte de la palanquée », la position dans la palanquée, la notion de binôme et la prise en compte des consignes du guide de palanquée.
 
@@ -62,7 +62,7 @@ Le même thème existait déjà, avec une formulation proche : « procédures en
 
 ### 1.6 / Dans les livrets de certification
 
--   **Livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}** (point 22) : le même intitulé que le manuel.
+-   **Livret PA20[^pa20]** (point 22) : le même intitulé que le manuel.
 -   **Livret Plongeur Niveau 2** (point 28) : le même intitulé. Le livret ajoute en pratique le point 22, « Maîtriser l'évolution en palanquée et les procédures de sécurité ».
 
 Le module se termine par des cases « Date » et « Tampon et signature ».
@@ -100,11 +100,11 @@ Le tableau est un repère général : il n'est pas tiré du manuel.
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des pratiques courantes, à vérifier avec ton club : la procédure de perte de palanquée en particulier varie d'une structure à l'autre.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des pratiques courantes, à vérifier avec ton club : la procédure de perte de palanquée en particulier varie d'une structure à l'autre.
 
 ### 3.1 / La préparation
 
--   **Le directeur de plongée ([DP]{.comment comment-text="Directeur de plongée : il organise la sortie et en fixe les consignes"})** organise la sortie : il forme les palanquées et fixe les paramètres maximum (profondeur, durée), le site, l'heure de retour et les consignes de sécurité.
+-   **Le directeur de plongée (DP)** organise la sortie : il forme les palanquées et fixe les paramètres maximum (profondeur, durée), le site, l'heure de retour et les consignes de sécurité.
 -   **Le briefing de palanquée** : on se met d'accord sur le trajet, la profondeur, la durée, la pression de retour et de remontée, les signes, la position de chacun et **la procédure en cas de perte**.
 -   **Le matériel** : chacun vérifie le sien, puis celui de son coéquipier : bouteille ouverte, pression, gilet qui gonfle et se purge, lest, détendeurs, instruments, parachute.
 -   **Soi-même** : être reposé, en forme, avoir bu de l'eau, ne pas plonger si l'on ne se sent pas bien.
@@ -113,7 +113,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 -   Gilet gonflé, détendeur en bouche, masque en place, une main sur le masque et les détendeurs.
 -   Selon le bateau : bascule arrière, saut droit ou mise à l'eau par l'échelle (voir la compétence 2).
--   Une fois à l'eau : s'écarter de la zone de mise à l'eau, faire le signe OK, **se regrouper** avant de descendre.
+-   Une fois à l'eau : s'écarter de la zone de mise à l'eau, faire le signe OK[^ok], **se regrouper** avant de descendre.
 
 ### 3.3 / La descente
 
@@ -156,7 +156,7 @@ Un parachute de palier gonflé pendant la remontée aide le bateau à te repére
 -   **Le débriefing** : ce qui s'est bien passé, ce qui a posé problème.
 -   **Noter la plongée** dans son carnet : date, site, profondeur, durée, coéquipiers, observations.
 -   **Rincer et ranger** son matériel (voir le thème 23).
--   **Surveiller les signes d'[ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}** dans les heures qui suivent ; pas d'effort violent, pas d'avion juste après (voir le thème 21).
+-   **Surveiller les signes d'ADD[^add]** dans les heures qui suivent ; pas d'effort violent, pas d'avion juste après (voir le thème 21).
 
 ### 3.8 / Lien avec les autres compétences
 
@@ -178,14 +178,14 @@ Un parachute de palier gonflé pendant la remontée aide le bateau à te repére
 
 **Réponses** : 
 
-1.  Le directeur de plongée ([DP]{.comment comment-text="Directeur de plongée : il organise la sortie et en fixe les consignes"}).
+1.  Le directeur de plongée (DP).
 2.  Le trajet, la profondeur, la durée, la pression de retour et de remontée, les signes, la position de chacun et la procédure en cas de perte.
 3.  Je m'écarte de la zone de mise à l'eau, je fais le signe OK et je me regroupe avec la palanquée.
 4.  Groupée, chacun à sa place, à la vitesse du plus lent, avec une surveillance mutuelle.
 5.  Je cherche environ une minute en faisant un tour d'horizon, puis je remonte lentement avec un palier de sécurité, je me signale en surface et je retrouve la palanquée.
 6.  Dès que le premier paramètre est atteint : temps, pression de remontée, ou demande d'un plongeur.
 7.  Un tour d'horizon : regarder et écouter s'il y a des bateaux, une main au-dessus de la tête.
-8.  Se signaler au DP, débriefer, noter la plongée, rincer son matériel, surveiller les signes d'[ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}.
+8.  Se signaler au DP, débriefer, noter la plongée, rincer son matériel, surveiller les signes d'ADD.
 
 {{< pagebreak >}}
 
@@ -193,3 +193,23 @@ Un parachute de palier gonflé pendant la remontée aide le bateau à te repére
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^dp]: Directeur de plongée : il organise la sortie et en fixe les consignes.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.
+
+[^add]: Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants.

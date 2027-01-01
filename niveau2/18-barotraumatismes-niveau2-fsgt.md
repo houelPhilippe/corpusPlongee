@@ -17,7 +17,7 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 18 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
@@ -25,28 +25,28 @@ Le thème 18 du module Théorie, « à l'écrit ou à l'oral », est formulé ai
 
 Pour chacun des cinq barotraumatismes, il faut donc savoir expliquer **quatre choses** : le mécanisme, les symptômes, la conduite à tenir et la prévention.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et évaluation
 
 -   **Finalité** du module : donner les connaissances de base pour comprendre les phénomènes propres à l'immersion.
 -   **Évaluation** : à l'écrit ou à l'oral ; l'oral de type questions / réponses simples est préconisé.
--   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"})**.
+-   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert (EAO[^eao])**.
 
-### 1.3 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.3 / Dans le manuel PE40[^pe40] (septembre 2022)
 
-Le thème 11 du module Théorie, « Prévention des accidents (barotraumatismes, essoufflement/froid, [ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}, narcose) », reprend les barotraumatismes sous l'angle de la prévention, en vue de l'évolution dans l'espace lointain.
+Le thème 11 du module Théorie, « Prévention des accidents (barotraumatismes, essoufflement/froid, ADD[^add], narcose) », reprend les barotraumatismes sous l'angle de la prévention, en vue de l'évolution dans l'espace lointain.
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
 ### 1.4 / Dans le manuel PA20 de 2012 (version 8)
 
-Les barotraumatismes entraient dans deux thèmes plus larges : « Accidents de plongée (causes, mécanismes, symptômes et prévention) » et « Notion de physiologie (appareils ventilatoire, circulatoire et [ORL]{.comment comment-text="Oto-rhino-laryngologie : spécialité des oreilles, du nez et de la gorge"}) ». Le savoir-faire « Descente en pleine eau » visait déjà la maîtrise des barotraumatismes liés à la descente.
+Les barotraumatismes entraient dans deux thèmes plus larges : « Accidents de plongée (causes, mécanismes, symptômes et prévention) » et « Notion de physiologie (appareils ventilatoire, circulatoire et ORL[^orl]) ». Le savoir-faire « Descente en pleine eau » visait déjà la maîtrise des barotraumatismes liés à la descente.
 
 ### 1.5 / Dans les livrets de certification
 
-Le livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} (point 18) et le livret Plongeur Niveau 2 (point 24) reprennent l'intitulé du manuel. Le module se termine par des cases « Date » et « Tampon et signature ».
+Le livret PA20[^pa20] (point 18) et le livret Plongeur Niveau 2 (point 24) reprennent l'intitulé du manuel. Le module se termine par des cases « Date » et « Tampon et signature ».
 
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationPA20]*\
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationP2]*
@@ -78,7 +78,7 @@ Le tableau est un repère général : il n'est pas tiré du manuel.
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur. Elle ne remplace pas un avis médical.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur. Elle ne remplace pas un avis médical.
 
 ### 3.1 / Le mécanisme commun
 
@@ -101,7 +101,7 @@ Un barotraumatisme est une **lésion causée par une différence de pression** e
 
 -   **Mécanisme** : l'oreille moyenne, derrière le tympan, est une cavité d'air reliée à la gorge par la **trompe d'Eustache**. À la descente, si on ne compense pas, le tympan est aspiré vers l'intérieur.
 -   **Symptômes** : douleur, oreille bouchée, bourdonnements, baisse d'audition, vertiges. Si le tympan se déchire, de l'eau froide entre dans l'oreille moyenne et provoque un fort vertige.
--   **Conduite à tenir** : si ça ne passe pas, **remonter d'un ou deux mètres**, compenser de nouveau, et renoncer à la plongée si nécessaire. En cas de douleur persistante, de vertige ou de saignement : arrêter et consulter un médecin [ORL]{.comment comment-text="Oto-rhino-laryngologie : spécialité des oreilles, du nez et de la gorge"}.
+-   **Conduite à tenir** : si ça ne passe pas, **remonter d'un ou deux mètres**, compenser de nouveau, et renoncer à la plongée si nécessaire. En cas de douleur persistante, de vertige ou de saignement : arrêter et consulter un médecin ORL.
 -   **Prévention** :
     -   compenser **dès la surface**, puis **tous les mètres**, avant d'avoir mal ;
     -   **ne jamais forcer** : un effort violent peut blesser l'oreille interne ;
@@ -131,12 +131,12 @@ C'est le barotraumatisme **le plus grave**.
 -   **Mécanisme** : à la remontée, l'air des poumons se dilate. Si le plongeur **bloque sa respiration** (panique, apnée, toux, remontée trop rapide), les poumons se distendent et peuvent se déchirer. L'air peut alors passer dans le sang et aller jusqu'au cerveau.
 -   Elle peut survenir **même sur quelques mètres**, et même en piscine, puisque les variations de volume sont les plus fortes près de la surface.
 -   **Symptômes** : douleur dans la poitrine, toux, crachats mousseux ou sanglants, difficulté à respirer ; parfois des troubles nerveux (paralysie, troubles de la parole, perte de connaissance).
--   **Conduite à tenir** : c'est une **urgence**. Sortir le plongeur de l'eau, donner l'alerte (112, ou le [CROSS]{.comment comment-text="Centre régional opérationnel de surveillance et de sauvetage : il coordonne les secours en mer"} au 196 en mer), lui donner de l'**oxygène** au masque, le surveiller et le faire évacuer vers un centre hyperbare. C'est le directeur de plongée qui organise les secours ; ton rôle est d'alerter et d'aider.
+-   **Conduite à tenir** : c'est une **urgence**. Sortir le plongeur de l'eau, donner l'alerte (112, ou le CROSS[^cross] au 196 en mer), lui donner de l'**oxygène** au masque, le surveiller et le faire évacuer vers un centre hyperbare. C'est le directeur de plongée qui organise les secours ; ton rôle est d'alerter et d'aider.
 -   **Prévention** :
     -   **ne jamais bloquer sa respiration** en remontant, respirer normalement ou expirer ;
     -   respecter la vitesse de remontée ;
     -   gérer son air pour ne pas tomber en panne ;
-    -   ne pas remonter en panique : le [LRE]{.comment comment-text="Lâcher et reprendre l'embout"}, le [REEB]{.comment comment-text="Remonter en expirant, embout en bouche"} et la source d'air de secours servent à l'éviter ;
+    -   ne pas remonter en panique : le LRE[^lre], le REEB[^reeb] et la source d'air de secours servent à l'éviter ;
     -   avoir un certificat médical à jour : certaines maladies des poumons (asthme, par exemple) demandent un avis médical.
 
 ### 3.7 / Lien avec les autres thèmes et compétences
@@ -175,3 +175,27 @@ C'est le barotraumatisme **le plus grave**.
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^add]: Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants.
+
+[^orl]: Oto-rhino-laryngologie : spécialité des oreilles, du nez et de la gorge.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^cross]: Centre régional opérationnel de surveillance et de sauvetage : il coordonne les secours en mer.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^reeb]: Remonter en expirant, embout en bouche.

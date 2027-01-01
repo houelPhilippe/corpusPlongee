@@ -18,7 +18,7 @@ date-modified: "2026-12-16T22:20:44"
 
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le module Théorie, « à l'écrit ou à l'oral », s'ouvre sur le thème 17 :
 
@@ -26,18 +26,18 @@ Le module Théorie, « à l'écrit ou à l'oral », s'ouvre sur le thème 17 :
 
 Le mot « élémentaires » compte : on attend que tu comprennes les phénomènes et leurs conséquences en plongée, pas des calculs compliqués.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et évaluation
 
 -   **Finalité** du module : donner les connaissances de base pour comprendre les phénomènes propres à l'immersion.
 -   **Évaluation** : à l'écrit ou à l'oral ; l'oral de type questions / réponses simples est préconisé.
--   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"})**.
+-   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert (EAO[^eao])**.
 
 ### 1.3 / Dans le manuel PE40 (septembre 2022)
 
-Le module Théorie du [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} ne reprend pas ce thème. Il porte sur la prévention des accidents (barotraumatismes, essoufflement, froid, [ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}, narcose), les prérogatives du niveau et l'environnement.
+Le module Théorie du PE40[^pe40] ne reprend pas ce thème. Il porte sur la prévention des accidents (barotraumatismes, essoufflement, froid, ADD[^add], narcose), les prérogatives du niveau et l'environnement.
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
@@ -47,7 +47,7 @@ La physique formait le thème 15 : « Lois physiques et leurs applications à la
 
 ### 1.5 / Dans les livrets de certification
 
--   **Livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}** : point 17 du module Théorie, avec le même intitulé que le manuel.
+-   **Livret PA20[^pa20]** : point 17 du module Théorie, avec le même intitulé que le manuel.
 -   **Livret Plongeur Niveau 2** : point 23 du module Théorie, réduit à la pression et à la compressibilité des gaz. **Les sons et la lumière n'y figurent pas.**
 
 Le module se termine par des cases « Date » et « Tampon et signature ».
@@ -82,11 +82,11 @@ Le tableau est un repère général : il n'est pas tiré du manuel.
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Les trois pressions
 
--   **Pression atmosphérique** : le poids de l'air au-dessus de nous. Au niveau de la mer, elle vaut environ **1 bar**. Elle baisse en altitude : c'est pourquoi la plongée en lac de montagne demande des précautions.
+-   **Pression atmosphérique** : le poids de l'air au-dessus de nous. Au niveau de la mer, elle vaut environ **1 bar[^bar]**. Elle baisse en altitude : c'est pourquoi la plongée en lac de montagne demande des précautions.
 -   **Pression hydrostatique** (ou relative) : le poids de l'eau au-dessus du plongeur. Elle augmente de **1 bar tous les 10 m** d'eau de mer.
 -   **Pression ambiante** (ou absolue) : la somme des deux. C'est elle qui agit sur le plongeur et sur l'air qu'il respire.
 
@@ -105,7 +105,7 @@ Les liquides et les solides ne se compriment presque pas : le corps humain, fait
 ### 3.3 / Ce que la compressibilité change pour le plongeur
 
 -   **Oreilles et masque** : à la descente, il faut compenser (souffler par le nez) pour remettre de l'air dans les espaces qui se compriment. Voir le thème 18, les barotraumatismes.
--   **Poumons** : à la remontée, l'air des poumons se dilate. **Ne bloque jamais ta respiration en remontant** : c'est le risque de surpression pulmonaire, la raison du [LRE]{.comment comment-text="Lâcher et reprendre l'embout"} et du [REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}.
+-   **Poumons** : à la remontée, l'air des poumons se dilate. **Ne bloque jamais ta respiration en remontant** : c'est le risque de surpression pulmonaire, la raison du LRE[^lre] et du REEB[^reeb].
 -   **Gilet et combinaison** : à la descente, ils perdent du volume et on coule plus vite ; à la remontée, il faut purger le gilet pour ne pas être emporté vers la surface.
 -   **Consommation** : le détendeur fournit l'air à la pression ambiante. À 20 m, chaque inspiration prend 3 fois plus d'air qu'en surface : la bouteille se vide 3 fois plus vite.
 
@@ -162,3 +162,25 @@ Les liquides et les solides ne se compriment presque pas : le corps humain, fait
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^add]: Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^bar]: Unité de pression : 1 bar correspond à peu près à la pression de l'air au niveau de la mer.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^reeb]: Remonter en expirant, embout en bouche.

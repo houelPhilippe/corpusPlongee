@@ -127,7 +127,7 @@ local function escape(text)
 end
 
 local function shorten(text)
-  text = text:gsub('%s+', ' '):gsub('^ ', ''):gsub(' $', '')
+  text = text:gsub('[ \t\r\n]+', ' '):gsub('^ ', ''):gsub(' $', '')
   if utf8.len(text) and utf8.len(text) > MAX then
     text = text:sub(1, utf8.offset(text, MAX) - 1) .. '…'
   end

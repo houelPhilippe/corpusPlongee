@@ -13,21 +13,21 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/se-deplacer-en-capele.svg
-date-modified: "2026-12-17T22:17:28"
+date-modified: "2026-12-31T02:42:51"
 ---
 
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectif (manuel PA20, juillet 2024, p. 3)
+### 1.1 / Objectif (manuel PA20, juillet 2024, p.[^page] 3)
 
 Palmer efficacement, sans chercher la performance, en gérant bien son effort.
 
 « Capelé » veut dire équipé de son scaphandre : bloc, détendeur et gilet.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
-### 1.2 / [Thèmes évalués]{style="background-color: #cdeccd"}
+### 1.2 / [Thèmes évalués]{style="background-color: #cdeccd; color: #201e1d"}
 
 1.  **En immersion** : se déplacer au sein d'une palanquée sans s'essouffler.
 2.  **En surface** : se déplacer en groupe pour revenir au bateau en toute sécurité.
@@ -68,7 +68,7 @@ Le temps n'était pas chronométré. Le jury devait quand même apprécier l'eff
 
 ### 1.7 / Dans le livret de certification
 
-Le livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} et le livret Plongeur Niveau 2 (tous deux de septembre 2025) placent la compétence au point 4 du module Surface, sous le même intitulé : « Savoir se déplacer en capelé ». Aucun des deux ne parle du tuba. Le module se termine par des cases « Date » et « Tampon et signature », remplies par l'enseignant qui le valide. Les conditions de réalisation renvoient au manuel du moniteur.
+Le livret PA20[^pa20] et le livret Plongeur Niveau 2 (tous deux de septembre 2025) placent la compétence au point 4 du module Surface, sous le même intitulé : « Savoir se déplacer en capelé ». Aucun des deux ne parle du tuba. Le module se termine par des cases « Date » et « Tampon et signature », remplies par l'enseignant qui le valide. Les conditions de réalisation renvoient au manuel du moniteur.
 
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationPA20]*   \
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationP2]*
@@ -94,7 +94,7 @@ Le livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans 
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Le palmage
 
@@ -136,24 +136,24 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 -   Restez groupés, chacun à côté de son binôme.
 -   Gardez un repère commun : le bateau, ou le point de sortie.
--   Échangez le signe « OK » avec le bateau quand le directeur de plongée le demande.
+-   Échangez le signe « OK[^ok] » avec le bateau quand le directeur de plongée le demande.
 
 ![Se déplacer en groupe, en surface](../resources/images/groupe-surface.svg){fig-align="center" width=85%}
 
 ### 3.6 / S'entraîner
 
--   Nage avec palmes, masque et tuba ([PMT]{.comment comment-text="Palmes, masque et tuba"}) en piscine, pour travailler le palmage et la respiration au tuba.
+-   Nage avec palmes, masque et tuba (PMT[^pmt]) en piscine, pour travailler le palmage et la respiration au tuba.
 -   Nage capelée en piscine, puis en milieu naturel sur des distances croissantes.
 -   Les prérequis (50 m de nage libre, 10 minutes en surface) se travaillent sans matériel.
 
-## 4\. / [Pour te tester]{style="background-color: #ffd9d2"}
+## 4\. / [[Pour te tester]{style="color: #201e1d"}]{style="background-color: #ffd9d2"}
 
 1.  Peux-tu nager environ 50 m en nage libre et te maintenir 10 minutes en surface, sans matériel ?
 2.  Peux-tu parcourir environ 100 m en surface, capelé, tuba en bouche, sans t'essouffler ?
 3.  Sais-tu garder la direction du bateau et rester avec ton groupe en surface ?
 4.  Sais-tu reconnaître le début d'un essoufflement et réagir (arrêt, gilet, détendeur, expiration) ?
 5.  Sais-tu palmer en immersion à côté de ton binôme, sans t'essouffler et sans toucher le fond ?
-6.  Pour le [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} : peux-tu faire le même retour en surface sur environ 250 m ?
+6.  Pour le PE40[^pe40] : peux-tu faire le même retour en surface sur environ 250 m ?
 
 {{< pagebreak >}}
 
@@ -161,3 +161,19 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.
+
+[^pmt]: Palmes, masque et tuba.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.

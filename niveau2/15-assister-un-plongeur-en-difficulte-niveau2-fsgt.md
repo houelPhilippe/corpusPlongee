@@ -13,17 +13,17 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/assister-un-plongeur.svg
-date-modified: "2026-12-16T22:46:09"
+date-modified: "2026-12-30T23:58:00"
 ---
 
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectif (manuel PA20, juillet 2024, p. 7)
+### 1.1 / Objectif (manuel PA20, juillet 2024, p.[^page] 7)
 
 > Prendre en charge 1 équipier, victime d'un malaise ou d'un essoufflement, ou d'une panne d'air et le ramener jusqu'à la surface en évitant toute situation aggravante pour l'équipe.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués
 
@@ -37,8 +37,8 @@ date-modified: "2026-12-16T22:46:09"
 
 ### 1.3 / Prérequis (p. 8)
 
--   Le réflexe expiratoire et le lâcher-reprise d'embout ([LRE]{.comment comment-text="Lâcher et reprendre l'embout"}, compétences 5 et 6).
--   Le rôle de donneur d'air en [EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"} (compétence 13).
+-   Le réflexe expiratoire et le lâcher-reprise d'embout (LRE[^lre], compétences 5 et 6).
+-   Le rôle de donneur d'air en EAR[^ear] (compétence 13).
 -   La maîtrise du gilet et de ses purges (compétences 8a et 8b).
 
 ### 1.4 / Conditions de réalisation (p. 8)
@@ -62,8 +62,8 @@ Le savoir-faire 12, « Assister un plongeur en difficulté et le remonter jusqu'
 
 ### 1.6 / Dans le manuel PE40 et les livrets
 
--   **[PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"}** : pas de compétence équivalente ; le plongeur encadré n'a pas à remonter un équipier.
--   **Livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}** (point 15) : « Assister un plongeur en difficulté et le remonter jusqu'à la surface à vitesse contrôlée ».
+-   **PE40[^pe40]** : pas de compétence équivalente ; le plongeur encadré n'a pas à remonter un équipier.
+-   **Livret PA20[^pa20]** (point 15) : « Assister un plongeur en difficulté et le remonter jusqu'à la surface à vitesse contrôlée ».
 -   **Livret Plongeur Niveau 2** (point 15) : « Assister un plongeur en difficulté jusqu'à la surface à vitesse contrôlée ».
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*\
@@ -100,9 +100,11 @@ Le tableau est un repère général : le manuel ne décrit pas les gestes.
 
 ![Assister un plongeur en difficulté : les six temps, du fond à la surface](../resources/images/assister-un-plongeur-six-temps.svg){fig-align="center" width=85%}
 
+![L'assistance en six temps : repérer, intervenir, rassurer, partir, remonter, se signaler en surface](../resources/images/l-assistance-en-six-temps.svg){fig-align="center" width=85%}
+
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des pratiques courantes, à vérifier avec ton instructeur : les techniques de prise varient d'une structure à l'autre.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des pratiques courantes, à vérifier avec ton instructeur : les techniques de prise varient d'une structure à l'autre.
 
 ### 3.1 / Repérer la difficulté
 
@@ -118,6 +120,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   **Malaise** : prendre l'équipier en charge et remonter.
 -   **Incident matériel** : aider à régler le problème si c'est simple, sinon remonter.
 
+![Réagir selon la situation : essoufflement, panne d'air, crampe, malaise](../resources/images/reagir-selon-la-situation.svg){fig-align="center" width=85%}
+
 ### 3.3 / Tenir son équipier
 
 -   Une prise courante : **face à face**, une main qui tient fermement l'équipier par une sangle de son gilet ou au niveau de l'épaule.
@@ -132,12 +136,16 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   **Surveille l'équipier** : il doit expirer pendant la remontée. Ses bulles le montrent.
 -   **Arrêt à 3 m**, tour d'horizon, puis approche lente de la surface.
 
+![Tenir son équipier et remonter à deux : face à face, départ au gilet, vitesse contrôlée, arrêt à 3 m](../resources/images/tenir-son-equipier-et-remonter-a-deux.svg){fig-align="center" width=85%}
+
 ### 3.5 / En surface
 
 -   **Gonfle le gilet de l'équipier**, puis le tien : il doit flotter sans effort.
 -   Garde son **visage hors de l'eau** et surveille sa respiration.
 -   **Signale-toi** au bateau. Le signe de détresse courant : un bras tendu, agité de haut en bas.
 -   **Regroupe la palanquée** et préviens le directeur de plongée.
+
+![En surface avec son équipier : gonfler les gilets, garder son visage hors de l'eau, se signaler au bateau, regrouper la palanquée](../resources/images/en-surface-avec-son-equipier.svg){fig-align="center" width=85%}
 
 ### 3.6 / Erreurs fréquentes
 
@@ -151,7 +159,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   **[Utiliser une source d'air de secours, en donneur (compétence 13)](13-utiliser-une-source-d-air-de-secours-donneur-niveau2-fsgt.md){target="_blank"}** : la panne d'air.
 -   **[Gilet en évolution (compétence 8b)](08b-gerer-sa-flottabilite-gilet-en-evolution-niveau2-fsgt.md){target="_blank"}** et **[remonter à vitesse contrôlée (compétence 14)](14-remonter-a-vitesse-controlee-niveau2-fsgt.md){target="_blank"}** : la même remontée, à deux.
 -   **[Signes en évolution (compétence 10b)](10b-interpreter-les-signes-conventionnels-en-evolution-niveau2-fsgt.md){target="_blank"}** : repérer la difficulté.
--   **[Prévention des risques (thème 21)](21-prevention-des-risques-niveau2-fsgt.md){target="_blank"}** : essoufflement, froid, [ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}.
+-   **[Prévention des risques (thème 21)](21-prevention-des-risques-niveau2-fsgt.md){target="_blank"}** : essoufflement, froid, ADD[^add].
 
 ## 4\. / Pour te tester
 
@@ -168,3 +176,21 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^add]: Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants.

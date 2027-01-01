@@ -13,18 +13,18 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/remontee-vitesse-controlee.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-30T23:48:00"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectif (manuel PA20, juillet 2024, p. 7)
+### 1.1 / Objectif (manuel PA20, juillet 2024, p.[^page] 7)
 
 > Gestion personnelle de la vitesse de remontée dans des conditions sécuritaires sans l'aide d'instrument.
 
 Le plongeur gère **lui-même** sa vitesse, **sans regarder son ordinateur ni son profondimètre**.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués
 
@@ -44,10 +44,10 @@ Le plongeur gère **lui-même** sa vitesse, **sans regarder son ordinateur ni so
 ### 1.4 / Conditions de réalisation
 
 -   **Départ entre 16 et 20 m**, posé sur un fond ou stabilisé en pleine eau.
--   **Stabilisation à 3 m, tour d'horizon et OK surface.**
+-   **Stabilisation à 3 m, tour d'horizon et OK[^ok] surface.**
 -   « L'utilisation du gilet en tant que moteur principal de la remontée est déconseillée. »
 
-### 1.5 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.5 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 La compétence 9, « Maîtriser la remontée à vitesse contrôlée de l'espace 0-40m », reprend les mêmes thèmes, dans la zone des 35 m. Elle ne précise pas « sans l'aide d'instrument ».
 
@@ -59,7 +59,7 @@ Le savoir-faire 11 s'intitulait « Remonter à vitesse contrôlée (sans instrum
 
 ### 1.7 / Dans les livrets de certification
 
--   **Livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}** : point 14 du module Évolution ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}), « Remonter à la surface à vitesse contrôlée ».
+-   **Livret PA20[^pa20]** : point 14 du module Évolution (EAO[^eao]), « Remonter à la surface à vitesse contrôlée ».
 -   **Livret Plongeur Niveau 2** : le même point 14, et le point 21 du module Adaptation 0-40 m, « Maîtriser la remontée à vitesse contrôlée de l'espace 0-40m ».
 
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationPA20]*\
@@ -91,9 +91,11 @@ Le savoir-faire 11 s'intitulait « Remonter à vitesse contrôlée (sans instrum
 
 Le tableau est un repère général : le manuel ne décrit pas les gestes.
 
+![La remontée en cinq temps : partir, remonter jusqu'à 3 m, s'arrêter, faire un tour d'horizon, approcher la surface](../resources/images/la-remontee-en-cinq-temps.svg){fig-align="center" width=85%}
+
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Pourquoi remonter lentement
 
@@ -114,6 +116,8 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   **Les sensations** : si tu sens que tu accélères sans palmer, c'est que l'air de ton gilet se dilate. Purge.
 -   L'ordinateur reste utile pour vérifier après coup : il signale une remontée trop rapide.
 
+![Juger sa vitesse sans instrument : suivre ses petites bulles, regarder ses repères, écouter ses sensations, vérifier après coup](../resources/images/juger-sa-vitesse-sans-instrument.svg){fig-align="center" width=85%}
+
 ### 3.4 / Gérer l'air pendant la remontée
 
 -   **Expire normalement** pendant toute la remontée, sans bloquer ta respiration.
@@ -121,12 +125,16 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   **Le gilet ne sert pas de moteur** : tu remontes en palmant doucement. Si tu dois freiner, purge et arrête de palmer.
 -   Plus tu approches de la surface, plus il faut purger souvent.
 
+![Gérer l'air pendant la remontée : expirer normalement, purger régulièrement, palmer sans se servir du gilet comme moteur, purger plus souvent près de la surface](../resources/images/gerer-l-air-pendant-la-remontee.svg){fig-align="center" width=85%}
+
 ### 3.5 / L'arrêt à 3 m et l'approche de la surface
 
 -   **Stabilise-toi à 3 m** : c'est aussi l'exercice du palier de sécurité (compétence 16).
 -   **Tour d'horizon** : tourne-toi lentement, regarde vers le haut, écoute s'il y a des moteurs.
 -   **Lève une main** au-dessus de la tête pour la protéger, puis approche la surface **très lentement**.
 -   **En surface** : gonfle ton gilet, fais le signe OK surface, regroupe-toi avec ta palanquée.
+
+![L'arrêt à 3 m et l'approche de la surface : se stabiliser, faire un tour d'horizon, lever une main, gonfler son gilet en surface](../resources/images/arret-a-3-m-et-approche-de-la-surface.svg){fig-align="center" width=85%}
 
 ### 3.6 / Erreurs fréquentes
 
@@ -157,3 +165,19 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.

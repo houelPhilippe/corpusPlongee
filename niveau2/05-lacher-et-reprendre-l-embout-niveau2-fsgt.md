@@ -17,13 +17,13 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Objectifs (manuel PA20, juillet 2024, p. 3)
+### 1.1 / Objectifs (manuel PA20, juillet 2024, p.[^page] 3)
 
 -   Prévenir le risque de remontée incontrôlée, et donc de surpression pulmonaire, quand on perd son embout sans l'avoir voulu.
 -   Préparer les exercices de panne d'air (compétences 12 et 13 : source d'air de secours en receveur puis en donneur).
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Thèmes évalués
 
@@ -34,14 +34,14 @@ date-modified: "2026-12-16T22:20:44"
 ### 1.3 / Prérequis
 
 -   Le réflexe expiratoire.
--   Une notion d'apnée, travaillée avec le canard en palmes, masque et tuba ([PMT]{.comment comment-text="Palmes, masque et tuba"}).
+-   Une notion d'apnée, travaillée avec le canard en palmes, masque et tuba (PMT[^pmt]).
 
 ### 1.4 / Conditions de réalisation
 
 -   Sur un fond de **6 m maximum**.
--   Dans le module Savoir-faire fondamentaux, en espace aquatique restreint ([EAR]{.comment comment-text="Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde"}) : piscine, fosse ou zone abritée.
+-   Dans le module Savoir-faire fondamentaux, en espace aquatique restreint (EAR[^ear]) : piscine, fosse ou zone abritée.
 
-Comme toutes les compétences de l'EAR, le [LRE]{.comment comment-text="Lâcher et reprendre l'embout"} doit être acquis en EAR avant d'être mis en œuvre en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"}).
+Comme toutes les compétences de l'EAR, le LRE[^lre] doit être acquis en EAR avant d'être mis en œuvre en espace aquatique ouvert (EAO[^eao]).
 
 ### 1.5 / Dans le manuel PE40 (septembre 2022)
 
@@ -51,13 +51,13 @@ Le LRE devient la compétence 5 du module Adaptation 0-40 m.
 -   **Thèmes évalués** : réaction contrôlée ; expiration sans embout pendant au moins 5 secondes.
 -   **Conditions** : dans la zone des 35 m, en pleine eau, en gardant le même niveau d'immersion.
 
-Les deux techniques de reprise ne sont plus citées : elles sont censées être acquises depuis le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}.
+Les deux techniques de reprise ne sont plus citées : elles sont censées être acquises depuis le PA20[^pa20].
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
 ### 1.6 / Dans le manuel PA20 de 2012 (version 8)
 
-Le LRE et la remontée en expiration ([REEB]{.comment comment-text="Remonter en expirant, embout en bouche"}) formaient un seul savoir-faire : « Lâcher et reprise d'embout + remonter en expiration embout en bouche d'une profondeur de 3 à 5 m ». Les thèmes étaient les mêmes qu'aujourd'hui, avec la REEB en plus. L'exercice se faisait sur un fond de 6 m maximum, au début de la formation.
+Le LRE et la remontée en expiration (REEB[^reeb]) formaient un seul savoir-faire : « Lâcher et reprise d'embout + remonter en expiration embout en bouche d'une profondeur de 3 à 5 m ». Les thèmes étaient les mêmes qu'aujourd'hui, avec la REEB en plus. L'exercice se faisait sur un fond de 6 m maximum, au début de la formation.
 
 Depuis 2024, ce sont deux compétences distinctes : le LRE (5) et la REEB (6).
 
@@ -71,13 +71,13 @@ Le livret PA20 et le livret Plongeur Niveau 2 (septembre 2025) placent la compé
 ### 1.8 / Ce que les documents ne précisent pas
 
 -   Le déroulé de l'exercice : qui donne le signal, qui retire l'embout, dans quel ordre on fait les deux techniques.
--   La position : à genoux sur le fond ou stabilisé en pleine eau (le [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} précise « en pleine eau », pas le PA20).
+-   La position : à genoux sur le fond ou stabilisé en pleine eau (le PE40[^pe40] précise « en pleine eau », pas le PA20).
 -   La façon de montrer que l'on expire : le filet de bulles n'est pas cité.
 -   Les critères de réussite au-delà des 5 secondes d'expiration.
 
 ## 2\. / Les deux techniques de reprise
 
-Les noms des techniques viennent du manuel [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Le détail des gestes est un repère général.
+Les noms des techniques viennent du manuel FSGT. Le détail des gestes est un repère général.
 
 +-------------------------+----------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------+
 | Technique               | Comment                                                                                                        | Quand la choisir                                            |
@@ -90,7 +90,7 @@ Les noms des techniques viennent du manuel [FSGT]{.comment comment-text="Fédér
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Pourquoi expirer sans embout
 
@@ -100,7 +100,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ### 3.2 / Déroulé courant de l'exercice
 
-1.  Le moniteur fait le signe de l'exercice. Tu réponds « OK ».
+1.  Le moniteur fait le signe de l'exercice. Tu réponds « OK[^ok] ».
 2.  Tu prends une inspiration normale, pas forcée.
 3.  Tu retires l'embout et tu le tiens à portée de main, sur le côté droit.
 4.  Tu expires lentement, en petit filet de bulles, pendant au moins 5 secondes.
@@ -126,10 +126,10 @@ Le moniteur peut demander les deux techniques l'une après l'autre.
 
 ### 3.5 / Lien avec les autres compétences
 
--   **[REEB]{.comment comment-text="Remonter en expirant, embout en bouche"} (compétence 6)** : remonter en expirant, avec cette fois l'embout en bouche.
+-   **REEB (compétence 6)** : remonter en expirant, avec cette fois l'embout en bouche.
 -   **Récupérer son détendeur en immersion (compétence 11)** : retrouver un détendeur qui n'est plus à portée de main.
--   **Source d'air de secours (compétences 12 et 13)** : le [LRE]{.comment comment-text="Lâcher et reprendre l'embout"} en est le premier pas, d'après le manuel.
--   **[PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"}** : le même exercice, vers 35 m et en pleine eau.
+-   **Source d'air de secours (compétences 12 et 13)** : le LRE en est le premier pas, d'après le manuel.
+-   **PE40** : le même exercice, vers 35 m et en pleine eau.
 
 ### 3.6 / S'entraîner
 
@@ -146,7 +146,7 @@ Le moniteur peut demander les deux techniques l'une après l'autre.
 3.  Sais-tu le reprendre en utilisant la purge ?
 4.  Sais-tu choisir la bonne technique selon l'air qui te reste ?
 5.  Restes-tu stable, sans chercher à remonter, pendant tout l'exercice ?
-6.  Pour le [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} : peux-tu faire le même exercice vers 35 m, en pleine eau ?
+6.  Pour le PE40 : peux-tu faire le même exercice vers 35 m, en pleine eau ?
 
 {{< pagebreak >}}
 
@@ -154,3 +154,27 @@ Le moniteur peut demander les deux techniques l'une après l'autre.
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^pmt]: Palmes, masque et tuba.
+
+[^ear]: Espace aquatique restreint : piscine, fosse ou eau calme et peu profonde.
+
+[^lre]: Lâcher et reprendre l'embout.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^reeb]: Remonter en expirant, embout en bouche.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.

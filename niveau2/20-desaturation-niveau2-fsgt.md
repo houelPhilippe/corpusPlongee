@@ -17,30 +17,30 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 20 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
 > Notions de désaturation : mécanismes de saturation et désaturation d'azote, courbe de sécurité, vitesse de remontée et paliers, utilisation des tables de plongée et/ou d'un ordinateur.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et évaluation
 
 -   **Finalité** du module : donner les connaissances de base pour comprendre les phénomènes propres à l'immersion.
 -   **Évaluation** : à l'écrit ou à l'oral ; l'oral de type questions / réponses simples est préconisé.
--   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"})**.
+-   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert (EAO[^eao])**.
 
 ### 1.3 / Pourquoi ce thème compte pour un PA20
 
 -   **Définition du niveau** : le plongeur autonome plonge jusqu'à 20 m, **sans palier de décompression obligatoire**, avec une assistance de surface.
--   **Compétence 14** (remonter à vitesse contrôlée) : respect et régularité de la vitesse de remontée, sans instrument ; stabilisation à 3 m, tour d'horizon et OK surface ; bien distinguer la remontée jusqu'à 3 m de l'approche de la surface.
+-   **Compétence 14** (remonter à vitesse contrôlée) : respect et régularité de la vitesse de remontée, sans instrument ; stabilisation à 3 m, tour d'horizon et OK[^ok] surface ; bien distinguer la remontée jusqu'à 3 m de l'approche de la surface.
 -   **Compétence 16** (planifier, organiser et évoluer de façon autonome) : contrôle des paramètres (profondeur, air, temps), maintien d'un **palier de sécurité entre 6 et 3 m** avec un parachute, et « connaissance et respect des procédures de dé-saturation (pas de plongée avec décompression obligatoire) ».
 
-### 1.4 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.4 / Dans le manuel PE40[^pe40] (septembre 2022)
 
--   Le thème 11 du module Théorie, « Prévention des accidents », cite l'**[ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"}** (accident de désaturation).
+-   Le thème 11 du module Théorie, « Prévention des accidents », cite l'**ADD[^add]** (accident de désaturation).
 -   La compétence 10 (évolution en palanquée) demande la « connaissance et le respect des procédures de dé-saturation (vitesse de remontée, palier, approche surface) ».
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
@@ -53,7 +53,7 @@ La désaturation relevait du thème des lois physiques (Henry) et du thème « P
 
 Les deux livrets ne reprennent pas tout à fait l'intitulé du manuel :
 
--   **Livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}** (point 20) : « mécanismes de saturation et désaturation d'azote, **paliers et courbe sans palier**, vitesse de remontée, utilisation des tables de plongée **et** d'un ordinateur » ;
+-   **Livret PA20[^pa20]** (point 20) : « mécanismes de saturation et désaturation d'azote, **paliers et courbe sans palier**, vitesse de remontée, utilisation des tables de plongée **et** d'un ordinateur » ;
 -   **Livret Plongeur Niveau 2** (point 26) : « mécanismes de saturation et désaturation d'azote, courbe de sécurité, vitesse de remontée et paliers ». **Les tables et l'ordinateur n'y figurent pas.**
 
 Le module se termine par des cases « Date » et « Tampon et signature ».
@@ -90,7 +90,7 @@ Le tableau est un repère général : il n'est pas tiré du manuel.
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur. Les valeurs exactes dépendent de la table ou de l'ordinateur utilisé dans ton club.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur. Les valeurs exactes dépendent de la table ou de l'ordinateur utilisé dans ton club.
 
 ### 3.1 / La saturation
 
@@ -103,7 +103,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 -   À la remontée, la pression baisse : l'azote ressort des tissus, passe dans le sang et s'élimine par les poumons.
 -   Si la remontée est **trop rapide**, l'azote n'a pas le temps de s'éliminer : il forme des **bulles** dans le corps, comme dans une bouteille de soda que l'on ouvre d'un coup.
--   Ces bulles provoquent l'**accident de désaturation ([ADD]{.comment comment-text="Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants"})**, aussi appelé accident de décompression.
+-   Ces bulles provoquent l'**accident de désaturation (ADD)**, aussi appelé accident de décompression.
 -   La désaturation continue **plusieurs heures après la plongée** : c'est pourquoi on évite l'effort, l'apnée, l'altitude et l'avion juste après.
 
 ### 3.3 / La courbe de sécurité
@@ -111,7 +111,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 -   Pour chaque profondeur, une durée maximale permet de remonter **sans palier obligatoire** : c'est la **courbe de sécurité** (ou courbe sans palier).
 -   Plus on est profond, plus cette durée est courte.
 -   Au-delà, la table ou l'ordinateur impose des **paliers de décompression** : des arrêts obligatoires pour laisser l'azote s'éliminer.
--   Le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} plonge **en restant dans la courbe** : sans palier obligatoire.
+-   Le PA20 plonge **en restant dans la courbe** : sans palier obligatoire.
 
 ### 3.4 / La vitesse de remontée
 
@@ -129,7 +129,7 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ### 3.6 / Les tables et l'ordinateur
 
--   **Les tables** donnent, pour une profondeur maximale et une durée de plongée, les paliers à faire. On prend toujours la **profondeur et la durée immédiatement supérieures** à celles de la plongée. En France, beaucoup de clubs utilisent les tables [MN90]{.comment comment-text="Tables de plongée de la Marine nationale publiées en 1990"} de la Marine nationale.
+-   **Les tables** donnent, pour une profondeur maximale et une durée de plongée, les paliers à faire. On prend toujours la **profondeur et la durée immédiatement supérieures** à celles de la plongée. En France, beaucoup de clubs utilisent les tables MN90[^mn90] de la Marine nationale.
 -   **L'ordinateur** calcule en continu selon le profil réel de la plongée. Il affiche la profondeur, la durée, le **temps restant sans palier**, la vitesse de remontée et les paliers éventuels.
 -   Bonnes pratiques avec un ordinateur :
     -   un ordinateur **par plongeur**, que l'on garde pendant toute la série de plongées ;
@@ -157,7 +157,7 @@ Les signes de l'ADD et la conduite à tenir relèvent du thème 21 (prévention 
 1.  Pourquoi l'azote se dissout-il davantage dans le corps en profondeur ?
 2.  Que se passe-t-il si l'on remonte trop vite ?
 3.  Qu'est-ce que la courbe de sécurité ?
-4.  Un plongeur autonome [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} peut-il faire une plongée avec palier obligatoire ?
+4.  Un plongeur autonome PA20 peut-il faire une plongée avec palier obligatoire ?
 5.  À quelle profondeur fait-on le palier de sécurité ?
 6.  Où la vitesse de remontée doit-elle être la plus lente ?
 7.  Dans une palanquée, quel ordinateur suit-on ?
@@ -180,3 +180,23 @@ Les signes de l'ADD et la conduite à tenir relèvent du thème 21 (prévention 
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^add]: Accident de désaturation, aussi appelé accident de décompression : bulles d'azote formées dans l'organisme après une remontée trop rapide ou sans paliers suffisants.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^mn90]: Tables de plongée de la Marine nationale publiées en 1990.

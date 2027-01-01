@@ -7,7 +7,7 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/techniques-d-immersion.svg
-date-modified: "2026-12-17T21:53:05"
+date-modified: "2026-12-31T02:41:31"
 ---
 
 ## 1\. / Ce que demande la FSGT \[FSGT\]
@@ -16,8 +16,8 @@ date-modified: "2026-12-17T21:53:05"
 
 Acquérir de l'aisance à l'immersion, en limitant le risque d'essoufflement en surface.
 
-*↪ [Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-*↪ Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+*↪ Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+*↪ Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / [Thèmes évalués]{style="background-color: #cdeccd"}
 
@@ -40,7 +40,7 @@ Acquérir de l'aisance à l'immersion, en limitant le risque d'essoufflement en 
 
 À travailler en amont :
 
--   une préparation à la [PMT]{.comment comment-text="Palmes, masque et tuba"} (pratique en palmes, masque et tuba) ;
+-   une préparation à la PMT[^pmt] (pratique en palmes, masque et tuba) ;
 -   la manœuvre de Valsalva, ou une technique équivalente de compensation ;
 -   le contrôle de l'expiration ;
 -   la maîtrise du lestage ;
@@ -48,11 +48,11 @@ Acquérir de l'aisance à l'immersion, en limitant le risque d'essoufflement en 
 
 ### 1.4 / Conditions de réalisation
 
-**Lestage normal.** Le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} précise qu'il s'agit d'un lest permettant de tenir le palier à 3 m. Le manuel [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} de 2012 donne la même définition.
+**Lestage normal.** Le manuel PE40[^pe40] précise qu'il s'agit d'un lest permettant de tenir le palier à 3 m. Le manuel PA20[^pa20] de 2012 donne la même définition.
 
 ### 1.5 / Dans le livret de certification
 
-Le livret [P2]{.comment comment-text="Plongeur niveau 2 : PA20 et PE40 acquis"} (septembre 2025) indique seulement l'intitulé de la compétence. Il prévoit des cases « Date » et « Tampon et signature » à la fin du module Surface, signées par l'enseignant qui valide le module. Les conditions de réalisation renvoient au manuel du moniteur.
+Le livret P2[^p2] (septembre 2025) indique seulement l'intitulé de la compétence. Il prévoit des cases « Date » et « Tampon et signature » à la fin du module Surface, signées par l'enseignant qui valide le module. Les conditions de réalisation renvoient au manuel du moniteur.
 
 ↪ *Cf. Commission FORMATION PLONGÉE FSGT [@CertificationPA20]*
 
@@ -92,7 +92,7 @@ Les sauts et bascules équipés figurent dans la compétence 2, pas dans la comp
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des repères courants en plongée, à vérifier avec ton instructeur.
 
 ### 3.1 / Les deux immersions
 
@@ -141,7 +141,7 @@ Les descriptions varient d'un enseignant à l'autre.
 -   Garder un contact visuel avec l'équipier et le moniteur.
 -   Signaler tout problème (oreilles, masque, essoufflement) et remonter si besoin.
 
-## 4\. / [Pour te tester]{style="background-color: #ffd9d2"}
+## 4\. / [[Pour te tester]{style="color: #201e1d"}]{style="background-color: #ffd9d2"}
 
 1.  Sais-tu faire un phoque capelé, avec une expiration contrôlée ?
 2.  Sais-tu faire un canard capelé ?
@@ -157,3 +157,17 @@ Les descriptions varient d'un enseignant à l'autre.
 
 ::: {#refs}
 :::
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^pmt]: Palmes, masque et tuba.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^p2]: Plongeur niveau 2 : PA20 et PE40 acquis.

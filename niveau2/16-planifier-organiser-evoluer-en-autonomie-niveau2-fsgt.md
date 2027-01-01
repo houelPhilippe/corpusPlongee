@@ -13,13 +13,13 @@ numbering: document
 lof: false
 lot: false
 photo: ../resources/images/planifier-evoluer-en-autonomie.svg
-date-modified: "2026-12-16T22:20:44"
+date-modified: "2026-12-31T00:08:00"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / L'autonomie du PA20 (manuel PA20, juillet 2024, p. 1)
+### 1.1 / L'autonomie du PA20 (manuel PA20, juillet 2024, p.[^page] 1)
 
-Le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} est un plongeur qui a acquis les compétences pour **évoluer en autonomie**, conformément aux directives du directeur de plongée et à la réglementation. Les plongées en autonomie sont réalisées :
+Le PA20[^pa20] est un plongeur qui a acquis les compétences pour **évoluer en autonomie**, conformément aux directives du directeur de plongée et à la réglementation. Les plongées en autonomie sont réalisées :
 
 -   jusqu'à une profondeur maximale de **20 m** ;
 -   sur des **sites connus** ;
@@ -29,12 +29,12 @@ Le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadra
 
 Le manuel permet de faire valoir ces prérogatives **à partir de 16 ans** ; le livret PA20 de septembre 2025 dit **18 ans**. À vérifier avec ton club.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et thèmes évalués (p. 8)
 
--   **Finalité** : « Prévoir et décider du profil et des procédures de la plongée en prenant en compte les directives du Directeur de Plongée ([DP]{.comment comment-text="Directeur de plongée : il organise la sortie et en fixe les consignes"}) et le contexte environnemental, matériel et humain (co-équipiers). »
+-   **Finalité** : « Prévoir et décider du profil et des procédures de la plongée en prenant en compte les directives du Directeur de Plongée (DP[^dp]) et le contexte environnemental, matériel et humain (co-équipiers). »
 -   **Thèmes évalués** : la gestion des paramètres de plongée, de l'orientation et des procédures de sécurité dans le cadre de l'autonomie ; la capacité à prévenir et à intervenir lors d'incidents.
 
 ### 1.3 / Préconisations pédagogiques
@@ -61,7 +61,7 @@ Le manuel liste quatorze points :
 -   **Prérequis** : maintenir le palier entre 6 et 3 m **en utilisant un parachute** ; être capable d'utiliser un **compas** (suivre un cap et déterminer le cap retour).
 -   **Conditions** : évaluation **en fin de formation**, dans la **zone des 18 m**.
 
-### 1.5 / Dans le manuel [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (septembre 2022)
+### 1.5 / Dans le manuel PE40[^pe40] (septembre 2022)
 
 La compétence 10, « Maîtriser l'évolution en palanquée et les procédures de sécurité », est l'équivalent pour le plongeur encadré : évoluer dans l'espace lointain sans remettre en cause la sécurité, en respectant les consignes du guide de palanquée. Elle cite la maîtrise du niveau d'immersion (palier à 3 m), la communication, la notion de binôme, le contrôle des instruments, la position dans la palanquée, les procédures en cas de perte de palanquée et les procédures de désaturation.
 
@@ -103,13 +103,15 @@ Le savoir-faire 14 s'intitulait « Planifier et organiser sa plongée ; évoluer
 
 Le tableau est un repère général : il résume les préconisations du manuel. Le [thème 22](22-deroulement-plongee-exploration-perte-de-palanquee-niveau2-fsgt.md){target="_blank"} en détaille chaque étape.
 
+![La plongée autonome, du briefing au débriefing : avant, pendant, la fin, après](../resources/images/du-briefing-au-debriefing.svg){fig-align="center" width=85%}
+
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des pratiques courantes, à vérifier avec ton club et ton directeur de plongée.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des pratiques courantes, à vérifier avec ton club et ton directeur de plongée.
 
 ### 3.1 / Planifier avec le directeur de plongée
 
--   **Le [DP]{.comment comment-text="Directeur de plongée : il organise la sortie et en fixe les consignes"} fixe le cadre** : le site, la profondeur maximale, la durée maximale, l'heure de retour, les consignes de sécurité. La palanquée ne les dépasse jamais.
+-   **Le DP fixe le cadre** : le site, la profondeur maximale, la durée maximale, l'heure de retour, les consignes de sécurité. La palanquée ne les dépasse jamais.
 -   **La palanquée choisit son plan** dans ce cadre : le trajet, la profondeur réellement visée, la durée, le profil.
 -   **Le profil sécuritaire** : on va au plus profond en début de plongée, puis on remonte progressivement ; pas de profil « en yoyo ».
 -   **Le plan s'adapte à la palanquée** : le moins expérimenté, le plus frileux, celui qui consomme le plus.
@@ -126,12 +128,16 @@ On se met d'accord, avant de s'équiper, sur :
 -   la procédure en cas de perte de palanquée ;
 -   qui lance le parachute.
 
+![Préparer sa plongée et son briefing : le cadre du DP, le plan, la palanquée, les sept points du briefing](../resources/images/preparer-sa-plongee-et-son-briefing.svg){fig-align="center" width=85%}
+
 ### 3.3 / Pendant la plongée
 
--   **Surveillance mutuelle** : regarder ses équipiers régulièrement, échanger des « OK ? ».
+-   **Surveillance mutuelle** : regarder ses équipiers régulièrement, échanger des « OK[^ok] ? ».
 -   **Paramètres** : consulter profondeur, temps et pression ; le premier paramètre atteint décide de la suite.
 -   **Orientation** : le relief, la lumière, le sens du courant, et le compas. Pour revenir, le cap retour est le cap aller plus ou moins 180°.
 -   **Environnement** : bien stabilisé, sans toucher le fond ni les êtres vivants.
+
+![Pendant la plongée : surveiller ses équipiers, contrôler ses paramètres, s'orienter, respecter le milieu](../resources/images/pendant-la-plongee-autonome.svg){fig-align="center" width=85%}
 
 ### 3.4 / Le parachute de palier
 
@@ -140,6 +146,8 @@ On se met d'accord, avant de s'équiper, sur :
 -   On le gonfle avec le détendeur de secours ou à la bouche, en petite quantité : il monte seul.
 -   Pendant le palier, il aide à rester à la bonne profondeur, en gardant la ligne tendue sans tirer dessus.
 -   Demande à ton instructeur la technique utilisée dans ton club.
+
+![Lancer son parachute de palier : prévenir, sortir, gonfler, laisser monter, tenir le palier](../resources/images/lancer-son-parachute-de-palier.svg){fig-align="center" width=85%}
 
 ### 3.5 / Après la plongée
 
@@ -166,8 +174,8 @@ Cette compétence rassemble toutes les autres :
 
 ## 4\. / Pour te tester
 
-1.  Connais-tu les conditions de la plongée en autonomie du [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} ?
-2.  Sais-tu préparer une plongée dans le cadre fixé par le [DP]{.comment comment-text="Directeur de plongée : il organise la sortie et en fixe les consignes"} ?
+1.  Connais-tu les conditions de la plongée en autonomie du PA20 ?
+2.  Sais-tu préparer une plongée dans le cadre fixé par le DP ?
 3.  Sais-tu mener un briefing complet, pressions de demi-tour et de remontée comprises ?
 4.  Vérifies-tu ton matériel et celui de tes équipiers avant la mise à l'eau ?
 5.  Surveilles-tu tes équipiers et tes paramètres pendant toute la plongée ?
@@ -179,3 +187,19 @@ Cette compétence rassemble toutes les autres :
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^dp]: Directeur de plongée : il organise la sortie et en fixe les consignes.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^ok]: « Tout va bien » ou « d'accord ». Sous l'eau, le signe se fait en joignant le pouce et l'index.

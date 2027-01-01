@@ -17,7 +17,7 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 23 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
@@ -25,18 +25,18 @@ Le thème 23 du module Théorie, « à l'écrit ou à l'oral », est formulé ai
 
 C'est le dernier thème que le manuel demande de comprendre avant la première plongée en milieu naturel.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Finalité et évaluation
 
 -   **Finalité** du module : donner les connaissances de base pour comprendre les phénomènes propres à l'immersion.
 -   **Évaluation** : à l'écrit ou à l'oral ; l'oral de type questions / réponses simples est préconisé.
--   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert ([EAO]{.comment comment-text="Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel"})**.
+-   **Calendrier** : les thèmes 17 à 23 doivent être compris **avant la première plongée en espace aquatique ouvert (EAO[^eao])**.
 
 ### 1.3 / La pratique : la compétence 1 du PA20
 
-La compétence 1, « Connaître l'équipement », vise l'« autonomie pour l'utilisation, le montage et démontage des équipements nécessaires ». Son dernier thème d'évaluation est l'« Entretien courant et règles d'hygiène ». Le [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} reprend la même formule dans sa compétence 1.
+La compétence 1, « Connaître l'équipement », vise l'« autonomie pour l'utilisation, le montage et démontage des équipements nécessaires ». Son dernier thème d'évaluation est l'« Entretien courant et règles d'hygiène ». Le PE40[^pe40] reprend la même formule dans sa compétence 1.
 
 ↪ *Cf. Commission Formation – CFA Plongée [@PE40]*
 
@@ -46,7 +46,7 @@ Le thème s'intitulait « Matériel utilisé par le plongeur (notion d'entretien
 
 ### 1.5 / Dans les livrets de certification
 
--   **Livret [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"}** (point 23) : le même intitulé que le manuel.
+-   **Livret PA20[^pa20]** (point 23) : le même intitulé que le manuel.
 -   **Livret Plongeur Niveau 2** (point 29) : le même intitulé.
 
 Le module se termine par des cases « Date » et « Tampon et signature ».
@@ -85,7 +85,7 @@ Le tableau est un repère général : il n'est pas tiré du manuel.
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des pratiques courantes, à vérifier avec ton club et dans la notice de chaque matériel.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des pratiques courantes, à vérifier avec ton club et dans la notice de chaque matériel.
 
 ### 3.1 / Pourquoi entretenir son matériel
 
@@ -179,3 +179,17 @@ Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédér
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^eao]: Espace aquatique ouvert : mer, lac, carrière, c'est-à-dire le milieu naturel.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.

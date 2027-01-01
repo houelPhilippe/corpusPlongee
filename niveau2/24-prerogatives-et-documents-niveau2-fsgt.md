@@ -17,7 +17,7 @@ date-modified: "2026-12-16T22:20:44"
 ---
 ## 1\. / Ce que demande la FSGT \[FSGT\]
 
-### 1.1 / Le thème (manuel PA20, juillet 2024, p. 9)
+### 1.1 / Le thème (manuel PA20, juillet 2024, p.[^page] 9)
 
 Le thème 24 du module Théorie, « à l'écrit ou à l'oral », est formulé ainsi :
 
@@ -25,12 +25,12 @@ Le thème 24 du module Théorie, « à l'écrit ou à l'oral », est formulé ai
 
 Dans le manuel, les thèmes 24 et 25 sont séparés des thèmes 17 à 23 par un trait : ils ne font pas partie des connaissances à comprendre avant la première plongée en milieu naturel.
 
-↪ *[Cf.]{.comment comment-text="Du latin « confer » : se reporter à"} Commission Formation – [CFA]{.comment comment-text="Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée"} Plongée [@PA20]*\
-↪ *Cf. [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"} [@ManuelsLivrets]*
+↪ *Cf.[^cf] Commission Formation – CFA[^cfa] Plongée [@PA20]*\
+↪ *Cf. FSGT[^fsgt] [@ManuelsLivrets]*
 
 ### 1.2 / Les prérogatives du PA20 (manuel PA20, p. 1)
 
-Le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} (Open Water, Autonomous Diver 20m, [ISO]{.comment comment-text="Organisation internationale de normalisation"} 24801-2, [CMAS]{.comment comment-text="Confédération mondiale des activités subaquatiques. Les étoiles indiquent le niveau de certification équivalent"}\*) est un plongeur qui a acquis les compétences pour **évoluer en autonomie**, conformément aux directives du directeur de plongée et à la réglementation. Les plongées en autonomie sont réalisées :
+Le PA20[^pa20] (Open Water, Autonomous Diver 20m, ISO[^iso] 24801-2, CMAS[^cmas]\*) est un plongeur qui a acquis les compétences pour **évoluer en autonomie**, conformément aux directives du directeur de plongée et à la réglementation. Les plongées en autonomie sont réalisées :
 
 -   jusqu'à une profondeur maximale de **20 m** ;
 -   sur des **sites connus** ;
@@ -42,7 +42,7 @@ Le [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadra
 
 ### 1.3 / Les prérogatives du PE40 (manuel PE40, septembre 2022, p. 1)
 
-Le [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} (Supervised Deep Diver 40m) est un plongeur confirmé capable d'évoluer en sécurité dans l'espace aquatique ouvert profond, **sous le contrôle direct d'un guide de palanquée** :
+Le PE40[^pe40] (Supervised Deep Diver 40m) est un plongeur confirmé capable d'évoluer en sécurité dans l'espace aquatique ouvert profond, **sous le contrôle direct d'un guide de palanquée** :
 
 -   dans le respect du Code du sport ;
 -   avec une assistance de surface ;
@@ -75,7 +75,7 @@ Pour le PE40 et le Niveau 2, il faut aussi un **carnet de plongée** à jour : a
 
 -   **Manuel PE40** (thème 12) : le même intitulé.
 -   **Livret PA20** (point 24) et **livret Plongeur Niveau 2** (point 30) : le même intitulé.
--   **Manuel de 2012** : le même intitulé existait pour d'autres niveaux ([PE12]{.comment comment-text="Plongeur encadré à 12 m"}, PI et PE40). Pour le PA20, le thème le plus proche était « Connaissances de la réglementation en vigueur et notions sur les institutions sportives liées à la plongée ».
+-   **Manuel de 2012** : le même intitulé existait pour d'autres niveaux (PE12[^pe12], PI[^pi] et PE40). Pour le PA20, le thème le plus proche était « Connaissances de la réglementation en vigueur et notions sur les institutions sportives liées à la plongée ».
 
 ### 1.7 / Ce que les documents ne précisent pas
 
@@ -100,7 +100,7 @@ Le tableau résume les définitions des manuels et livrets. Dans tous les cas : 
 
 ## 3\. / Repères généraux
 
-Cette section n'est pas tirée des manuels [FSGT]{.comment comment-text="Fédération sportive et gymnique du travail"}. Ce sont des pratiques courantes, à vérifier avec ton club et dans la réglementation en vigueur.
+Cette section n'est pas tirée des manuels FSGT. Ce sont des pratiques courantes, à vérifier avec ton club et dans la réglementation en vigueur.
 
 ### 3.1 / Ce que veut dire « prérogatives »
 
@@ -128,7 +128,7 @@ Renseigne-toi avant de partir : chaque structure a ses exigences.
 
 ### 3.4 / Les équivalences
 
--   Les mentions **[ISO]{.comment comment-text="Organisation internationale de normalisation"}** et **[CMAS]{.comment comment-text="Confédération mondiale des activités subaquatiques. Les étoiles indiquent le niveau de certification équivalent"}** sur ta carte permettent de faire reconnaître ton niveau dans d'autres structures, en France et à l'étranger.
+-   Les mentions **ISO** et **CMAS** sur ta carte permettent de faire reconnaître ton niveau dans d'autres structures, en France et à l'étranger.
 -   Les équivalences avec les autres fédérations et organismes existent, mais leurs règles varient : demande à ton club et à la structure qui t'accueille.
 
 ### 3.5 / Lien avec les autres thèmes et compétences
@@ -138,9 +138,9 @@ Renseigne-toi avant de partir : chaque structure a ses exigences.
 
 ## 4\. / Pour te tester
 
-1.  Jusqu'à quelle profondeur un [PA20]{.comment comment-text="Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface"} peut-il plonger en autonomie ?
+1.  Jusqu'à quelle profondeur un PA20 peut-il plonger en autonomie ?
 2.  Quelles sont les autres conditions de la plongée en autonomie ?
-3.  Que peut faire un [PE40]{.comment comment-text="Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée"} ?
+3.  Que peut faire un PE40 ?
 4.  Que peut faire un Plongeur Niveau 2 ?
 5.  Un plongeur de 17 ans peut-il plonger en autonomie ?
 6.  Le directeur de plongée peut-il réduire tes prérogatives ?
@@ -153,3 +153,23 @@ Renseigne-toi avant de partir : chaque structure a ses exigences.
 
 ::: {#refs}
 :::
+
+[^page]: Page.
+
+[^cf]: Du latin « confer » : se reporter à.
+
+[^cfa]: Commission fédérale d'activité : à la FSGT, le collectif qui organise une activité, ici la plongée.
+
+[^fsgt]: Fédération sportive et gymnique du travail.
+
+[^pa20]: Plongeur autonome à 20 m : plonge sans encadrant, sur des sites connus, sans palier de décompression obligatoire et avec assistance de surface.
+
+[^iso]: Organisation internationale de normalisation.
+
+[^cmas]: Confédération mondiale des activités subaquatiques. Les étoiles indiquent le niveau de certification équivalent.
+
+[^pe40]: Plongeur encadré à 40 m : plonge jusqu'à 40 m sous la direction d'un guide de palanquée.
+
+[^pe12]: Plongeur encadré à 12 m.
+
+[^pi]: Plongeur niveau I, d'après le manuel du moniteur FSGT de 2012.

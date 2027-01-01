@@ -1,17 +1,15 @@
 # Évolutions prévues
 
-Liste des évolutions envisagées après la version 1.0.0. Quand une évolution est réalisée, on la retire d'ici et on la note dans [conf/nouveautes.yaml](conf/nouveautes.yaml), version « à venir ».
+Liste des évolutions envisagées après la version 1.1.0. Quand une évolution est réalisée, on la retire d'ici et on la note dans [conf/nouveautes.yaml](conf/nouveautes.yaml), version « à venir ».
 
 ## À corriger
 
 - [ ] Fiche 21 : le 2 de CO2 s'affiche barré.
-- [ ] Fiche 24 : confirmer le sens du sigle « PI », resté sans explication.
-- [ ] PDF : les régénérer tous. Ils datent du 16 et du 21 décembre, avant les explications de sigles et les animations des fiches 05 et 06.
+- [ ] PDF : une case vide remplace la flèche ↪ devant les références, la police Calibri ne contient pas ce signe.
 
 ## Site
 
-- [ ] Afficher les nouveautés de chaque version sur la page d'accueil, à partir de `conf/nouveautes.yaml`.
-- [ ] Envoyer des mails aux lecteurs qui l'ont accepté, avec confirmation de l'adresse et lien de désinscription.
+- [ ] Envoyer des mails aux lecteurs qui l'ont accepté, avec lien de désinscription (l'adresse est déjà confirmée à la connexion).
 
 ## Contenu
 
